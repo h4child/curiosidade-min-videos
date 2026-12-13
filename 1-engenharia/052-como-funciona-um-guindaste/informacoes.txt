@@ -1,0 +1,53 @@
+Como funciona um guindaste?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:03  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 052 - Como funciona um guindaste.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Por que o guindaste de obra não tomba? 🏗️ Contrapeso, um computador que trava antes do limite, uma torre que sobe sozinha e uma lança que gira livre como cata-vento à noite. E no fim, um guindaste menor desmonta o grande! Você já viu um sendo montado?
+
+#engenharia #guindaste #construcaocivil #obra #engenhariacivil #maquinas #curiosidades #ciencia #seguranca #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona um guindaste?
+
+HASHTAGS (separadas)
+#engenharia #guindaste #construcaocivil #obra #engenhariacivil #maquinas #curiosidades #ciencia #seguranca #aprendanoinsta
+
+FONTES
+- Guindaste de torre: torre, lança, contra-lança com contrapeso, carrinho e gancho; limitador de momento de carga reduz a carga máxima conforme o raio (HSE, Reino Unido; norma EN 14439)
+- Ascensão (telescopagem): gaiola hidráulica eleva a parte de cima e uma seção nova de torre é encaixada (Liebherr; Construction Plant-hire Association, CPA)
+- Fora de serviço, o freio de giro é liberado para a lança girar a favor do vento ("weathervaning") (HSE, safety bulletin "Tower crane slew brakes"; CPA TIN 038)
+- Sistemas anticolisão em canteiros com vários guindastes e câmeras no gancho (CPA; fabricantes)
+- Lança basculante (luffing jib) usada em cidades apertadas por ocupar menos espaço aéreo (HSE)
+- Desmontagem no topo de prédios com guindastes menores (derricks), peças descidas pelo elevador da obra (relatos de obras de arranha-céus)
+
+O QUE É APROXIMADO
+- "Com rajadas fortes, a operação para": o limite varia por modelo, em geral cerca de 70 km/h (20 m/s) em serviço
+- Os números do painel (distância e carga máxima) são ilustrativos
+- A base pode ser um bloco enterrado ou lastros sobre a laje; o vídeo mostra só o bloco
+- Nem sempre há um segundo guindaste menor: às vezes basta um
+
+ROTEIRO (narração, cena por cena)
+1. OBRAS E MÁQUINAS · COMO FUNCIONA UM GUINDASTE?: Como funciona um guindaste de obra? Ele levanta toneladas a dezenas de metros de altura, e não tomba.
+2. COMO É HOJE · AS PARTES: Ele tem uma torre, uma lança comprida e, do outro lado, uma lança curta com blocos de concreto. Um carrinho corre pela lança e leva o gancho até onde precisa.
+3. O PROBLEMA · NÃO TOMBAR: O primeiro problema é tombar. A carga puxa a lança para baixo, como uma gangorra. Os blocos de concreto do outro lado equilibram essa força.
+4. A SOLUÇÃO · O LIMITE DE CARGA: Mas quanto mais longe o carrinho vai, menos peso o guindaste aguenta. Por isso, um computador mede o peso e a distância, e trava o movimento antes do limite.
+5. COMO É HOJE · A BASE: E a base? A torre fica presa num bloco de concreto enterrado, como a raiz de uma árvore.
+6. O PROBLEMA · O PRÉDIO CRESCE: Outro problema: o prédio cresce, e o guindaste fica baixo. A solução é ele subir sozinho. Um macaco hidráulico levanta o topo, e uma nova peça da torre é encaixada embaixo.
+7. SEGURANÇA · O VENTO: O vento é o maior inimigo. Com rajadas fortes, a operação para. No fim do dia, o freio do giro é solto, e a lança gira livre como um cata-vento, de costas para o vento.
+8. O PROBLEMA · O OPERADOR NÃO VÊ: O operador fica numa cabine lá em cima, e muitas vezes não enxerga a carga. Por isso, um sinaleiro guia tudo pelo rádio, e câmeras no gancho mostram o que está embaixo.
+9. SEGURANÇA · VÁRIOS GUINDASTES: Em obras com vários guindastes, as lanças se cruzam. Sensores avisam e freiam antes de uma bater na outra.
+10. A EVOLUÇÃO · A LANÇA QUE SE ERGUE: Em cidades apertadas, uma lança reta passaria por cima dos vizinhos. Então surgiu a lança que se inclina para cima, e ocupa muito menos espaço.
+11. CURIOSIDADE · E PARA DESCER?: E como se tira um guindaste do alto de um prédio pronto? Um guindaste menor desmonta o grande, e às vezes um ainda menor desmonta esse, até as peças descerem pelo elevador.
+12. JUNTANDO TUDO · JUNTANDO TUDO: Junta a torre, o contrapeso, o computador de carga, o macaco hidráulico e o sinaleiro.
+13. PRONTO · O GUINDASTE: E pronto: toneladas no céu, sem tombar.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

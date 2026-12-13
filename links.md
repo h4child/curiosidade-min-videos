@@ -30,6 +30,25 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 035 Como se cria um metrô?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/035-como-se-cria-um-metro/video.mp4
 - 036 Como se cria um satélite?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/036-como-se-cria-um-satelite/video.mp4
 - 037 Como se cria um foguete?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/037-como-se-cria-um-foguete/video.mp4
+## Engenharia: Como funciona hoje
+
+- 038 Como funciona a máquina de lavar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/038-como-funciona-a-maquina-de-lavar/video.mp4
+- 039 Como funciona o aspirador de pó?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/039-como-funciona-o-aspirador-de-po/video.mp4
+- 040 Como funciona a máquina de café expresso?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/040-como-funciona-a-maquina-de-cafe-expresso/video.mp4
+- 041 Como funciona o carro elétrico?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/041-como-funciona-o-carro-eletrico/video.mp4
+- 042 Como funciona um computador por dentro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/042-como-funciona-um-computador-por-dentro/video.mp4
+- 043 Como funciona um processador?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/043-como-funciona-um-processador/video.mp4
+- 044 Como funciona o SSD e o disco rígido?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/044-como-funciona-o-ssd-e-o-disco-rigido/video.mp4
+- 045 Como funciona o GPS?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/045-como-funciona-o-gps/video.mp4
+- 046 Como funciona o Wi-Fi?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/046-como-funciona-o-wi-fi/video.mp4
+- 047 Como funciona a antena 5G?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/047-como-funciona-a-antena-5g/video.mp4
+- 048 Como a internet atravessa o oceano?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/048-como-a-internet-atravessa-o-oceano/video.mp4
+- 049 Como funciona uma usina nuclear?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/049-como-funciona-uma-usina-nuclear/video.mp4
+- 050 Como funciona a rede elétrica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/050-como-funciona-a-rede-eletrica/video.mp4
+- 051 Como funciona o tratamento de água?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/051-como-funciona-o-tratamento-de-agua/video.mp4
+- 052 Como funciona um guindaste?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/052-como-funciona-um-guindaste/video.mp4
+- 053 Como funciona uma escavadeira?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/053-como-funciona-uma-escavadeira/video.mp4
+- 054 Como funciona uma eclusa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/054-como-funciona-uma-eclusa/video.mp4
 ## Geologia
 
 - 012 Por que a Terra treme?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/012-por-que-a-terra-treme/video.mp4

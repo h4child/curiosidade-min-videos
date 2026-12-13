@@ -1,0 +1,48 @@
+Como se cria um celular?
+Série: Engenharia  |  Duração: 1:49  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 008 - Como se cria um celular.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Por que se chama CELULAR? 📱 A cidade foi dividida em células, cada uma com sua torre. Do tijolão de 1973 ao smartphone: 50 anos de engenharia no seu bolso.
+
+#engenharia #celular #smartphone #tecnologia #curiosidades #eletronica #telecomunicacoes #historia #ciencia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um celular?
+
+HASHTAGS (separadas)
+#engenharia #celular #smartphone #tecnologia #curiosidades #eletronica #telecomunicacoes #historia #ciencia #aprendanoinsta
+
+FONTES
+- Britannica: protótipo DynaTAC de 1973 pesava 1,1 kg; ~30 a 35 min de conversa; 10 h para recarregar
+- ETHW (IEEE): sistema de células com várias estações-base para reaproveitar frequências
+
+O QUE É APROXIMADO
+- "uns trinta minutos": as fontes variam entre 20 e 35 minutos
+- "bilhões de transistores": chips de celulares recentes têm de 10 a 20 bilhões
+- gerações (3ª internet, 4ª vídeo, 5ª baixa latência) é um resumo simplificado
+
+ROTEIRO (narração, cena por cena)
+- OBRA DE ENGENHARIA · COMO SE CRIA UM CELULAR?: Como se cria um celular? Ele é um rádio, um computador e uma câmera, tudo no seu bolso.
+- O PROBLEMA · PRESO NO FIO: Primeiro, um problema: o telefone vivia preso a um fio. Para falar sem fio, a resposta foi o rádio.
+- PEÇA 1 · A ANTENA: O microfone transforma a sua voz em sinal elétrico. E a antena transforma esse sinal em ondas de rádio, que viajam pelo ar.
+- PEÇA 2 · AS CÉLULAS: Mas uma única antena gigante atendia pouca gente ao mesmo tempo. A solução foi dividir a cidade em células, cada uma com a sua torre. Por isso o nome: celular.
+- O PRIMEIRO · O TIJOLÃO DE 1973: O primeiro celular de mão é de mil novecentos e setenta e três. Pesava cerca de um quilo, e a bateria aguentava uns trinta minutos de conversa.
+- POR QUE MUDOU · DO ANALÓGICO AO DIGITAL: A primeira geração era analógica: chiava, e era fácil de grampear. Na segunda geração, a voz virou números, e chegou a mensagem de texto.
+- PEÇA 3 · O PROCESSADOR: O cérebro é um chip menor que uma unha, com bilhões de transistores. Cada transistor é um interruptor microscópico, que liga e desliga sem parar.
+- PEÇA 4 · A BATERIA DE LÍTIO: As baterias antigas eram pesadas, e guardavam pouca energia. Na de lítio, os íons vão para um lado quando ela carrega, e voltam quando você usa.
+- PEÇA 5 · A TELA DE TOQUE: Depois, os botões sumiram, e a tela virou o teclado. Uma grade invisível sente a eletricidade do seu dedo, e descobre onde você tocou.
+- A EVOLUÇÃO · CADA GERAÇÃO MAIS RÁPIDA: Cada nova geração da rede trouxe mais velocidade. Na terceira, a internet no bolso. Na quarta, o vídeo. Na quinta, respostas quase instantâneas.
+- PEÇA 6 · OS SENSORES: Lá dentro ainda tem câmera, bússola, e um sensor que percebe quando você gira o aparelho.
+- MONTAGEM · JUNTANDO TUDO: Junta a tela, a placa, a bateria, as antenas e a câmera.
+- PRONTO · O CELULAR: E pronto: cinquenta anos de engenharia, na palma da sua mão.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

@@ -1,0 +1,49 @@
+Como se cria uma lâmpada?
+Série: Engenharia  |  Duração: 1:46  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 007 - Como se cria uma lâmpada.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Do fio que brilha a mais de 2.000 °C ao LED do tamanho de um grão de pimenta: mais de 100 anos de engenharia dentro de uma lâmpada. 💡 Você ainda tem alguma incandescente em casa?
+
+#engenharia #lampada #led #eletricidade #ciencia #curiosidades #fisica #tecnologia #engenhariaeletrica #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria uma lâmpada?
+
+HASHTAGS (separadas)
+#engenharia #lampada #led #eletricidade #ciencia #curiosidades #fisica #tecnologia #engenhariaeletrica #aprendanoinsta
+
+FONTES
+- DOE Energy Saver: incandescente ≈ 90% vira calor; LED usa pelo menos 75% menos energia e dura até 25× mais; LED do tamanho de um grão de pimenta (energy.gov/energysaver/led-lighting)
+- DOE: fluorescente compacta usa ≈ 75% menos energia que a incandescente (guia de iluminação eficiente)
+- Nobel de Física 2014: LED azul eficiente (Akasaki, Amano, Nakamura)
+
+O QUE É APROXIMADO
+- "mais de 2.000 graus": filamentos de tungstênio trabalham por volta de 2.500 a 3.000 °C
+- "noventa/dez por cento": valores arredondados do DOE
+- "mais de cem anos": Edison patenteou a lâmpada de filamento de carvão em 1879/1880
+
+ROTEIRO (narração, cena por cena)
+- OBRA DE ENGENHARIA · COMO SE CRIA UMA LÂMPADA?: Como se cria uma lâmpada? Parece simples, mas levou mais de cem anos de engenharia.
+- O PROBLEMA · ELETRICIDADE VIRANDO LUZ: Primeiro, um problema: como transformar eletricidade em luz? A primeira ideia foi esquentar um fio até ele brilhar.
+- PEÇA 1 · O FILAMENTO: Quando a corrente passa por um fio bem fino, ele esquenta a mais de dois mil graus. E, de tão quente, brilha.
+- PEÇA 2 · O BULBO DE VIDRO: Mas, no ar, o fio queima rápido, por causa do oxigênio. Por isso, ele fica preso dentro de um bulbo de vidro, sem oxigênio.
+- PEÇA 3 · DO CARVÃO AO TUNGSTÊNIO: Os primeiros filamentos eram de carvão, e duravam pouco. Depois veio o tungstênio, um metal que aguenta muito calor.
+- POR QUE MUDOU · QUENTE DEMAIS: Só que a lâmpada incandescente desperdiça energia. Cerca de noventa por cento vira calor, e só uns dez por cento vira luz.
+- A SOLUÇÃO · A LÂMPADA FLUORESCENTE: A solução seguinte foi a lâmpada fluorescente. Dentro do tubo, vapor de mercúrio solta luz ultravioleta, e um pó branco a transforma em luz visível.
+- POR QUE MUDOU · ECONÔMICA, MAS TÓXICA: Gastava uns setenta e cinco por cento menos energia. Mas tinha mercúrio, que é tóxico.
+- A EVOLUÇÃO · O LED: Aí chegou o LED: um chip do tamanho de um grão de pimenta. Os elétrons atravessam o chip e soltam luz direto, sem esquentar fio nenhum.
+- PEÇA 4 · O LED AZUL: Mas faltava um LED azul eficiente, que só chegou nos anos noventa, e ganhou o Nobel. A luz branca vem de um LED azul, coberto por um pó amarelo.
+- PEÇA 5 · CIRCUITO E DISSIPADOR: Na base, um circuito adapta a energia da tomada para o chip. E uma peça de alumínio espalha o calor, para ele durar mais.
+- MONTAGEM · JUNTANDO TUDO: Junta a rosca, o circuito, o alumínio, os LEDs e a cúpula.
+- PRONTO · A LÂMPADA: E pronto: a mesma luz, com pelo menos setenta e cinco por cento menos energia, durando até vinte e cinco vezes mais.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

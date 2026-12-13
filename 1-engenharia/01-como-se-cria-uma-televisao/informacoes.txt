@@ -1,0 +1,51 @@
+Como se cria uma televisão?
+Série: Engenharia  |  Duração: 1:41  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 01 - Como se cria uma televisão.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Como se cria uma televisão? 📺 Do tubo de raios catódicos que passava de 100 kg ao OLED, em que cada pixel acende sozinho: quase 100 anos de engenharia numa tela fina na sua sala. Você ainda lembra da TV de tubo?
+
+#engenharia #televisao #tv #oled #tecnologia #comofunciona #curiosidades #historiadatecnologia #reels #aprendanoreels
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria uma televisão?
+
+HASHTAGS (separadas)
+#engenharia #televisao #tv #oled #tecnologia #comofunciona #curiosidades #historiadatecnologia #reels #aprendanoreels
+
+FONTES
+- Tubo de raios catódicos (CRT): canhão de elétrons e bobinas de deflexão varrem a tela linha por linha; fósforos vermelho, verde e azul formam a cor.
+- TV analógica: cerca de 30 quadros por segundo no NTSC (EUA, 29,97) e no PAL-M (Brasil).
+- TVs de tubo gigantes: a Sony KX-45ED1 (45 polegadas, 1989) passava de 200 kg.
+- 4K UHD = 3840 × 2160 = 8.294.400 pixels (ITU-R BT.2020).
+- OLED: pixels emissivos, sem luz de fundo; por isso o preto é total.
+
+O QUE É APROXIMADO
+- "Trinta imagens por segundo": é o valor do padrão analógico (NTSC/PAL-M); o padrão europeu PAL usa 25.
+- "Sessenta vezes por segundo": taxa de atualização comum; há telas de 120 Hz ou mais.
+- "Quase cem anos": as primeiras demonstrações de TV são de 1926-1928.
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UMA TELEVISÃO?: Como se cria uma televisão? Ela é uma das maiores obras de engenharia dentro da sua casa.
+2. O PROBLEMA · MANDAR UMA IMAGEM PELO AR: Primeiro, um problema: como mandar uma imagem pelo ar? A solução foi cortar a imagem em linhas, e enviar uma linha de cada vez.
+3. PEÇA 1 · O TUBO DE RAIOS CATÓDICOS: Para desenhar essas linhas, criaram o tubo de raios catódicos. Um canhão dispara elétrons, e bobinas magnéticas desviam o feixe pela tela, linha por linha.
+4. PEÇA 2 · A TELA DE FÓSFORO: Quando o elétron bate no fósforo da tela, ele brilha. Trinta imagens por segundo enganam o seu olho, e parece movimento.
+5. PEÇA 3 · VERMELHO, VERDE E AZUL: Para ter cor, usaram três fósforos: vermelho, verde e azul. Misturando os três, dá para formar quase qualquer cor.
+6. POR QUE MUDOU · GRANDE DEMAIS, PESADA DEMAIS: Mas o tubo tinha um problema: quanto maior a tela, mais fundo e pesado ele ficava. Uma TV de tubo gigante podia passar de cem quilos.
+7. A SOLUÇÃO · ACHATAR TUDO: O LCD: A solução foi achatar tudo. No LCD, cristais líquidos viram milhões de janelinhas, que abrem e fecham para deixar a luz passar.
+8. POR QUE MUDOU · DE LÂMPADA PARA LED: Só que o cristal não brilha sozinho. A luz de fundo era feita com lâmpadas fluorescentes, depois trocadas por LEDs, que gastam menos energia e afinaram a TV.
+9. PEÇA 4 · MILHÕES DE PIXELS: Cada pixel tem três subpixels: vermelho, verde e azul. Uma tela de quatro ká tem mais de oito milhões de pixels.
+10. A EVOLUÇÃO · OLED: O PIXEL QUE BRILHA: No OLED, cada pixel acende sozinho. Sem luz de fundo, o preto fica preto de verdade.
+11. PEÇA 5 · O CÉREBRO DA TV: Atrás da tela, um processador recebe o sinal, e calcula a cor de cada pixel, sessenta vezes por segundo.
+12. MONTAGEM · JUNTANDO TUDO: Junta o painel, a luz, a placa, os alto-falantes e a moldura.
+13. PRONTO · A TELEVISÃO: E pronto: quase cem anos de engenharia, numa tela fina na sua sala.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

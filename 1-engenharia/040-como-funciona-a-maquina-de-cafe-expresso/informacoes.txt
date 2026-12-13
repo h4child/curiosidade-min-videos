@@ -1,0 +1,53 @@
+Como funciona a máquina de café expresso?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:11  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 040 - Como funciona a máquina de café expresso.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Seu expresso é feito com 9 vezes a pressão do ar ☕ Bomba que vibra 60 vezes por segundo, água entre 90 e 96 °C e um inimigo escondido: o calcário. Do vapor à alavanca, da alavanca à cápsula: como essa máquina foi evoluindo. Você prefere expresso ou capuchino?
+
+#engenharia #cafe #expresso #cafeexpresso #barista #coffee #curiosidades #ciencia #cozinha #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona a máquina de café expresso?
+
+HASHTAGS (separadas)
+#engenharia #cafe #expresso #cafeexpresso #barista #coffee #curiosidades #ciencia #cozinha #aprendanoinsta
+
+FONTES
+- Pressão de extração de cerca de 9 bar e temperatura de 90 a 96 °C (Specialty Coffee Association; Istituto Nazionale Espresso Italiano)
+- Alavanca com mola de Achille Gaggia (1948) e o surgimento da crema (Gaggia, gaggia.com; home-barista.com)
+- Bombas vibratórias oscilam na frequência da rede elétrica (50 ou 60 Hz) e usam válvula de alívio (OPV) (Seattle Coffee Gear)
+- Calcário (carbonato de cálcio) se deposita em caldeiras e exige descalcificação (manuais de fabricantes)
+- Cápsulas de café porcionado chegaram ao mercado nos anos 1980 (Nestlé Nespresso)
+
+O QUE É APROXIMADO
+- "nove vezes maior que a do ar": 9 bar equivalem a cerca de 9 atmosferas
+- "uns vinte e cinco segundos": a faixa usual é de 25 a 30 segundos
+- "sessenta vezes por segundo": no Brasil a rede é de 60 Hz; na Europa, 50 Hz
+- "nos anos quarenta": a patente e a máquina de Gaggia são de 1947 e 1948
+- A temperatura ideal varia entre referências: o instituto italiano fala em 88 °C na saída do grupo
+
+ROTEIRO (narração, cena por cena)
+1. COMO FUNCIONA · A MÁQUINA DE EXPRESSO: Como funciona uma máquina de café expresso? Ela empurra água quente pelo café moído, com uma pressão nove vezes maior que a do ar.
+2. POR DENTRO · AS PEÇAS: Tem um reservatório, uma bomba, um aquecedor e o porta-filtro, onde fica o café. Em uns vinte e cinco segundos, sai uma dose pequena e bem concentrada.
+3. O PROBLEMA · SÓ VAPOR: As primeiras máquinas usavam só o vapor da caldeira para empurrar a água. A pressão era baixa, e a água muito quente deixava o café com gosto de queimado.
+4. A SOLUÇÃO · A ALAVANCA: Nos anos quarenta, veio a alavanca com mola, que apertava a água com muito mais força. Foi aí que apareceu a crema, aquela espuma dourada em cima do café.
+5. A BOMBA · A BOMBA QUE VIBRA: Hoje, quem faz essa força é uma bomba elétrica. Nas máquinas de casa, ela vibra sessenta vezes por segundo, como um pistão, e uma válvula solta o excesso de pressão.
+6. A TEMPERATURA · NEM FERVENDO: A água precisa estar entre noventa e noventa e seis graus. Fervendo, ela queima o café. Por isso o aquecedor tem termostato, e as melhores máquinas corrigem a temperatura o tempo todo.
+7. O LIMITE · A MOAGEM: O café moído também faz parte da máquina. Moído grosso, a água passa rápido e o café sai aguado. Fino demais, a água quase não passa, e ele fica amargo.
+8. A EVOLUÇÃO · A CÁPSULA: As cápsulas resolveram a parte difícil: o café já vem moído, dosado e fechado. Em troca, cada dose custa mais, e sobra uma embalagem para reciclar.
+9. O INIMIGO · O CALCÁRIO: O maior inimigo da máquina é o calcário, que vem dissolvido na água. Ele forma uma crosta no aquecedor e nos canos. Por isso é preciso descalcificar de tempos em tempos.
+10. SEGURANÇA · PRESSÃO CONTROLADA: Como tem água quente sob pressão, a máquina tem válvula de segurança e fusível térmico. Se algo travar, ela solta a pressão ou desliga sozinha.
+11. O VAPOR · A ESPUMA DO LEITE: Para o leite, a máquina usa vapor, que é ainda mais quente que a água do café. O bico de vapor esquenta o leite e enche de bolhinhas, fazendo a espuma do capuchino.
+12. MONTAGEM · JUNTANDO TUDO: Junta a bomba, o aquecedor, o porta-filtro, as válvulas e o bico de vapor.
+13. PRONTO · O EXPRESSO: E pronto: um cafezinho forte, em menos de meio minuto.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

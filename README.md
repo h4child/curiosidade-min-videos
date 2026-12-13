@@ -1,12 +1,12 @@
 # Curiosidade MIN: vídeos prontos para postar
 
-Reels verticais 9:16 (1080x1920), pt-BR, 22 vídeos em 4 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
+Reels verticais 9:16 (1080x1920), pt-BR, 37 vídeos em 4 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
 ## Como encontrar
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 023), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 038), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -32,6 +32,21 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 009 | Como se cria uma usina hidrelétrica? | 1:56 | [009-como-se-cria-uma-usina-hidreletrica](1-engenharia/009-como-se-cria-uma-usina-hidreletrica/) |
 | 010 | Como se cria um túnel? | 1:53 | [010-como-se-cria-um-tunel](1-engenharia/010-como-se-cria-um-tunel/) |
 | 011 | Como se cria uma fibra óptica? | 2:00 | [011-como-se-cria-uma-fibra-optica](1-engenharia/011-como-se-cria-uma-fibra-optica/) |
+| 023 | Como se cria um relógio mecânico? | 1:58 | [023-como-se-cria-um-relogio-mecanico](1-engenharia/023-como-se-cria-um-relogio-mecanico/) |
+| 024 | Como se cria uma bicicleta? | 1:58 | [024-como-se-cria-uma-bicicleta](1-engenharia/024-como-se-cria-uma-bicicleta/) |
+| 025 | Como se cria um submarino? | 2:04 | [025-como-se-cria-um-submarino](1-engenharia/025-como-se-cria-um-submarino/) |
+| 026 | Como se cria uma turbina eólica? | 1:56 | [026-como-se-cria-uma-turbina-eolica](1-engenharia/026-como-se-cria-uma-turbina-eolica/) |
+| 027 | Como se cria um trem-bala? | 1:59 | [027-como-se-cria-um-trem-bala](1-engenharia/027-como-se-cria-um-trem-bala/) |
+| 028 | Como se cria um painel solar? | 2:05 | [028-como-se-cria-um-painel-solar](1-engenharia/028-como-se-cria-um-painel-solar/) |
+| 029 | Como se cria uma bateria de lítio? | 2:02 | [029-como-se-cria-uma-bateria-de-litio](1-engenharia/029-como-se-cria-uma-bateria-de-litio/) |
+| 030 | Como se cria um micro-ondas? | 1:54 | [030-como-se-cria-um-micro-ondas](1-engenharia/030-como-se-cria-um-micro-ondas/) |
+| 031 | Como se cria um ar-condicionado? | 2:03 | [031-como-se-cria-um-ar-condicionado](1-engenharia/031-como-se-cria-um-ar-condicionado/) |
+| 032 | Como se cria uma impressora 3D? | 1:57 | [032-como-se-cria-uma-impressora-3d](1-engenharia/032-como-se-cria-uma-impressora-3d/) |
+| 033 | Como se cria um arranha-céu? | 2:01 | [033-como-se-cria-um-arranha-ceu](1-engenharia/033-como-se-cria-um-arranha-ceu/) |
+| 034 | Como se cria uma barragem? | 1:57 | [034-como-se-cria-uma-barragem](1-engenharia/034-como-se-cria-uma-barragem/) |
+| 035 | Como se cria um metrô? | 1:53 | [035-como-se-cria-um-metro](1-engenharia/035-como-se-cria-um-metro/) |
+| 036 | Como se cria um satélite? | 2:04 | [036-como-se-cria-um-satelite](1-engenharia/036-como-se-cria-um-satelite/) |
+| 037 | Como se cria um foguete? | 2:00 | [037-como-se-cria-um-foguete](1-engenharia/037-como-se-cria-um-foguete/) |
 
 ## Geologia
 

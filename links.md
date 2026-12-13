@@ -15,6 +15,21 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 009 Como se cria uma usina hidrelétrica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/009-como-se-cria-uma-usina-hidreletrica/video.mp4
 - 010 Como se cria um túnel?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/010-como-se-cria-um-tunel/video.mp4
 - 011 Como se cria uma fibra óptica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/011-como-se-cria-uma-fibra-optica/video.mp4
+- 023 Como se cria um relógio mecânico?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/023-como-se-cria-um-relogio-mecanico/video.mp4
+- 024 Como se cria uma bicicleta?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/024-como-se-cria-uma-bicicleta/video.mp4
+- 025 Como se cria um submarino?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/025-como-se-cria-um-submarino/video.mp4
+- 026 Como se cria uma turbina eólica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/026-como-se-cria-uma-turbina-eolica/video.mp4
+- 027 Como se cria um trem-bala?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/027-como-se-cria-um-trem-bala/video.mp4
+- 028 Como se cria um painel solar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/028-como-se-cria-um-painel-solar/video.mp4
+- 029 Como se cria uma bateria de lítio?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/029-como-se-cria-uma-bateria-de-litio/video.mp4
+- 030 Como se cria um micro-ondas?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/030-como-se-cria-um-micro-ondas/video.mp4
+- 031 Como se cria um ar-condicionado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/031-como-se-cria-um-ar-condicionado/video.mp4
+- 032 Como se cria uma impressora 3D?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/032-como-se-cria-uma-impressora-3d/video.mp4
+- 033 Como se cria um arranha-céu?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/033-como-se-cria-um-arranha-ceu/video.mp4
+- 034 Como se cria uma barragem?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/034-como-se-cria-uma-barragem/video.mp4
+- 035 Como se cria um metrô?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/035-como-se-cria-um-metro/video.mp4
+- 036 Como se cria um satélite?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/036-como-se-cria-um-satelite/video.mp4
+- 037 Como se cria um foguete?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/037-como-se-cria-um-foguete/video.mp4
 ## Geologia
 
 - 012 Por que a Terra treme?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/012-por-que-a-terra-treme/video.mp4

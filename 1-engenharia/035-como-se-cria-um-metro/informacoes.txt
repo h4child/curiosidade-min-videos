@@ -1,0 +1,51 @@
+Como se cria um metrô?
+Série: Engenharia  |  Duração: 1:53  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 035 - Como se cria um metrô.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O primeiro metrô do mundo era a VAPOR 🚂💨 De Londres em 1863 aos trens sem condutor de São Paulo: como se coloca um trem embaixo da cidade sem atrapalhar quem está em cima?
+
+#engenharia #metro #metrosp #trem #engenhariacivil #mobilidade #curiosidades #historia #transporte #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um metrô?
+
+HASHTAGS (separadas)
+#engenharia #metro #metrosp #trem #engenhariacivil #mobilidade #curiosidades #historia #transporte #aprendanoinsta
+
+FONTES
+- Metropolitan Railway (Londres, 1863): primeiro metrô do mundo, com locomotivas a vapor e túneis feitos pelo método "cavar e cobrir" (Transport for London; London Transport Museum)
+- City and South London Railway (1890): primeira linha subterrânea profunda com trens elétricos (London Transport Museum)
+- Linha 4-Amarela do Metrô de São Paulo: operação sem condutor (CBTC) desde 2010 (ViaQuatro/Motiva; Banco Mundial)
+- Xangai passou de 900 km de rede de metrô em dezembro de 2025 (Governo de Xangai, english.shanghai.gov.cn)
+- Sistemas de sinalização modernos (CBTC) permitem intervalos de cerca de 90 segundos
+
+O QUE É APROXIMADO
+- "noventa segundos" é o intervalo mínimo de projeto em linhas modernas, não o de todas as linhas
+- A Linha 4 começou a operar em 2010; a frase resume a operação automática desde o início
+- Pequim tem rede de tamanho parecido; os rankings mudam a cada ano
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM METRÔ?: Como se cria um metrô? É colocar um trem embaixo da cidade, sem atrapalhar quem está em cima.
+2. O PROBLEMA · RUAS ENTUPIDAS: Primeiro, um problema: no século dezenove, as ruas de Londres viviam entupidas de carroças. Não cabia mais nada em cima. A solução foi descer.
+3. PEÇA 1 · VAPOR NO SUBSOLO: Em mil oitocentos e sessenta e três, Londres abriu o primeiro metrô do mundo. Com locomotivas a vapor, e túneis cheios de fumaça.
+4. POR QUE MUDOU · O TREM ELÉTRICO: Fumaça embaixo da terra não dava certo. Em mil oitocentos e noventa, chegaram os trens elétricos, limpos e sem fumaça.
+5. PEÇA 2 · CAVAR E COBRIR: O jeito mais simples de fazer o túnel é abrir uma vala na rua, construir o túnel, e cobrir de novo. É rápido, mas fecha a rua por meses.
+6. PEÇA 3 · O TATUZÃO: Por isso, nas partes mais fundas, entra a tuneladora, que cava sem abrir a rua. Lá em cima, a cidade segue normal.
+7. PEÇA 4 · O TERCEIRO TRILHO: A energia vem de um terceiro trilho eletrificado, ou de um cabo no teto. O trem encosta nele e puxa a eletricidade enquanto anda.
+8. PEÇA 5 · A ESTAÇÃO: As estações são caixas enormes enterradas, com escadas rolantes, ventilação e saídas de emergência. Algumas têm portas de vidro na plataforma, que só abrem quando o trem para.
+9. PEÇA 6 · O SINAL: Para os trens não baterem, a linha é dividida em trechos, e só um trem ocupa cada trecho. Hoje, computadores controlam tudo, e um trem pode passar a cada noventa segundos.
+10. A EVOLUÇÃO · SEM CONDUTOR: Em São Paulo, a linha quatro amarela funciona sem condutor desde dois mil e dez. Os trens aceleram, freiam e abrem as portas sozinhos.
+11. RECORDE · XANGAI, CHINA: O maior metrô do mundo fica em Xangai, na China, com mais de novecentos quilômetros de linhas.
+12. MONTAGEM · JUNTANDO TUDO: Junta os túneis, os trilhos, a energia, as estações e os sinais.
+13. PRONTO · O METRÔ: E pronto: uma cidade inteira, atravessada por baixo da terra.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

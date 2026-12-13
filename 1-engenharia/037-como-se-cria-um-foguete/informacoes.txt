@@ -1,0 +1,53 @@
+Como se cria um foguete?
+Série: Engenharia  |  Duração: 2:00  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 037 - Como se cria um foguete.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O primeiro foguete de combustível líquido voou só 2,5 segundos 🚀 Hoje alguns voltam e pousam de pé! Ação e reação, oxigênio líquido a -183 °C e estágios que se soltam: a engenharia de ir ao espaço.
+
+#engenharia #foguete #espaco #nasa #ciencia #fisica #curiosidades #astronomia #tecnologia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um foguete?
+
+HASHTAGS (separadas)
+#engenharia #foguete #espaco #nasa #ciencia #fisica #curiosidades #astronomia #tecnologia #aprendanoinsta
+
+FONTES
+- Primeiros foguetes de pólvora na China (flechas de fogo, cerca de 1232) (NASA, "Brief History of Rockets")
+- Terceira lei de Newton: ação e reação (NASA Glenn Research Center)
+- Robert Goddard, 16/3/1926: primeiro foguete de combustível líquido, voo de 2,5 s, em Auburn, Massachusetts (NASA)
+- Oxigênio líquido ferve a cerca de -183 °C
+- Saturno V: 110,6 m de altura (NASA)
+- Falcon 9: primeiro pouso de um primeiro estágio orbital em dezembro de 2015 (SpaceX)
+
+O QUE É APROXIMADO
+- "há uns oitocentos anos": registros das flechas de fogo chinesas são do século 13
+- "quase noventa por cento": a fração de propelente fica entre 85% e 90% na maioria dos lançadores
+- "prédio de trinta andares": 110 m equivalem a cerca de 35 andares
+- "várias vezes por segundo": computadores de voo corrigem a rota dezenas de vezes por segundo
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM FOGUETE?: Como se cria um foguete? É vencer a gravidade, empurrando gás para baixo com uma força gigantesca.
+2. O PROBLEMA · A GRAVIDADE: Primeiro, um problema: tudo que sobe, desce. Para chegar ao espaço e ficar lá, é preciso andar a quase vinte e oito mil quilômetros por hora.
+3. PEÇA 1 · PÓLVORA NA CHINA: Os primeiros foguetes nasceram na China, há uns oitocentos anos. Um tubo cheio de pólvora, preso numa flecha, que voava ao ser aceso.
+4. PEÇA 2 · AÇÃO E REAÇÃO: E como ele anda no espaço, onde não tem nada para empurrar? Ele joga gás para trás, bem rápido, e o gás empurra o foguete para a frente. É a terceira lei de Newton.
+5. POR QUE MUDOU · COMBUSTÍVEL LÍQUIDO: A pólvora queima de uma vez, e não dá para controlar. Em mil novecentos e vinte e seis, Robert Goddard lançou o primeiro foguete de combustível líquido. Voou só dois segundos e meio.
+6. PEÇA 3 · O OXIGÊNIO: No espaço não tem ar, e o fogo precisa de oxigênio. Por isso, o foguete leva dois tanques: um de combustível, e outro de oxigênio líquido, a quase duzentos graus negativos.
+7. PEÇA 4 · O MOTOR: No motor, bombas empurram os dois líquidos para a câmara, onde eles queimam. E o bocal em forma de sino acelera o gás a milhares de quilômetros por hora.
+8. PEÇA 5 · OS ESTÁGIOS: Quase noventa por cento do peso de um foguete é combustível. Por isso ele vem em estágios: quando um tanque esvazia, ele é solto, e o foguete fica mais leve.
+9. PEÇA 6 · O CONTROLE: Para não sair da rota, o motor gira um pouquinho, como um leme. E computadores corrigem a direção várias vezes por segundo.
+10. RECORDE · SATURNO V: O Saturno cinco, que levou astronautas à Lua, tinha cento e dez metros de altura. Mais alto que um prédio de trinta andares.
+11. A EVOLUÇÃO · O FOGUETE QUE VOLTA: Antes, cada foguete era jogado fora depois de um voo. Desde dois mil e quinze, alguns primeiros estágios voltam e pousam de pé, para voar de novo.
+12. MONTAGEM · JUNTANDO TUDO: Junta os tanques, o oxigênio, o motor, os estágios e o controle.
+13. PRONTO · O FOGUETE: E pronto: uma torre de fogo, rumo ao espaço.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

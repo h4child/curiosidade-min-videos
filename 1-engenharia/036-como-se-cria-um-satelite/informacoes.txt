@@ -1,0 +1,52 @@
+Como se cria um satélite?
+Série: Engenharia  |  Duração: 2:04  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 036 - Como se cria um satélite.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Um satélite está CAINDO o tempo todo 🛰️ Só que anda de lado tão rápido que nunca chega ao chão. Manta dourada, painéis solares, rodas internas e testes de chacoalhar: tudo para funcionar lá em cima.
+
+#engenharia #satelite #espaco #astronomia #gps #ciencia #curiosidades #tecnologia #fisica #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um satélite?
+
+HASHTAGS (separadas)
+#engenharia #satelite #espaco #astronomia #gps #ciencia #curiosidades #tecnologia #fisica #aprendanoinsta
+
+FONTES
+- Sputnik 1 (4/10/1957): esfera de 58 cm, 83,6 kg, quatro antenas, transmitia "bipes" de rádio (NASA)
+- Velocidade em órbita baixa: cerca de 7,8 km/s (~28.000 km/h) (NASA)
+- Temperaturas no espaço perto da Terra: cerca de +120 °C ao sol e -150 °C na sombra (NASA)
+- Órbita geoestacionária a 35.786 km: uma volta por dia, parece parada no céu (ESA)
+- GPS: constelação de cerca de 31 satélites; o receptor precisa de pelo menos 4 (gps.gov)
+
+O QUE É APROXIMADO
+- "tamanho de uma bola de praia": o Sputnik tinha 58 cm de diâmetro
+- "trinta e seis mil quilômetros" arredonda 35.786 km
+- "cerca de trinta satélites": o número operacional varia entre 24 e 31
+- A manta dourada (isolamento multicamadas) nem sempre é dourada; muitas são prateadas
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM SATÉLITE?: Como se cria um satélite? É uma máquina que fica caindo em volta da Terra, sem nunca chegar ao chão.
+2. O PROBLEMA · O HORIZONTE: Primeiro, um problema: uma antena no chão só alcança até o horizonte. Para falar com o outro lado do mundo, era preciso algo lá no alto.
+3. PEÇA 1 · O PRIMEIRO BIPE: Em mil novecentos e cinquenta e sete, a União Soviética lançou o Sputnik. Uma bola de metal do tamanho de uma bola de praia, com quatro antenas, que só fazia bipe.
+4. POR QUE NÃO CAI · CAINDO PARA O LADO: Mas por que ele não cai? Ele cai, sim. Só que anda de lado tão rápido, a quase vinte e oito mil quilômetros por hora, que a Terra se curva embaixo dele.
+5. PEÇA 2 · ENERGIA DO SOL: Lá em cima não tem tomada. Painéis solares abrem como asas e captam a luz do Sol. Baterias guardam energia para quando ele passa pela sombra da Terra.
+6. PEÇA 3 · A MANTA DOURADA: No espaço, o lado no Sol passa de cem graus, e o lado na sombra fica abaixo de cem graus negativos. Por isso, ele é embrulhado numa manta dourada, que protege do calor e do frio.
+7. PEÇA 4 · AS ANTENAS: As antenas recebem os sinais da Terra e mandam de volta. É assim que chegam a televisão, a internet e a previsão do tempo.
+8. PEÇA 5 · APONTAR CERTO: O satélite precisa ficar apontado sempre para o lugar certo. Rodas que giram dentro dele viram o satélite, e pequenos jatos corrigem a órbita.
+9. PEÇA 6 · O TESTE: Antes de subir, ele é chacoalhado numa mesa que imita o lançamento. E passa dias numa câmara sem ar, entre frio e calor extremos, como no espaço.
+10. A EVOLUÇÃO · PARADO NO CÉU: A trinta e seis mil quilômetros de altura, um satélite leva um dia inteiro para dar a volta. Como a Terra também gira, ele parece parado no céu. Por isso a antena parabólica fica sempre virada para o mesmo lado.
+11. NO SEU BOLSO · O GPS: E o gê pê ésse do celular? São cerca de trinta satélites, e o celular precisa de pelo menos quatro para saber onde você está.
+12. MONTAGEM · JUNTANDO TUDO: Junta o corpo, os painéis solares, a manta dourada, as antenas e os propulsores.
+13. PRONTO · O SATÉLITE: E pronto: uma estrela feita por gente, passando sobre a sua cabeça.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

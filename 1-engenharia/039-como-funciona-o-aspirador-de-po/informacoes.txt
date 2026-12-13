@@ -1,0 +1,53 @@
+Como funciona o aspirador de pó?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:17  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 039 - Como funciona o aspirador de pó.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O aspirador NÃO puxa a sujeira 🌪️ Ele tira o ar de dentro e o ar de fora empurra a poeira pra lá. Saco que entope, ciclone, filtros finos, motores de mais de 100 mil rpm e robôs que voltam sozinhos pra base. Mais watts quer dizer mais sucção? Assiste até o fim!
+
+#engenharia #aspirador #limpeza #casa #robotaspirador #curiosidades #ciencia #tecnologia #fisica #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona o aspirador de pó?
+
+HASHTAGS (separadas)
+#engenharia #aspirador #limpeza #casa #robotaspirador #curiosidades #ciencia #tecnologia #fisica #aprendanoinsta
+
+FONTES
+- James Dyson fez 5.127 protótipos até chegar ao primeiro aspirador sem saco (Dyson, dyson.com)
+- Filtro HEPA: retém pelo menos 99,97% das partículas de 0,3 mícron (padrão do Departamento de Energia dos EUA; EPA)
+- Fio de cabelo humano tem cerca de 50 a 100 mícrons de espessura (EPA)
+- Motores sem escova de aspiradores atuais passam de 100 mil rpm (fabricantes, ex.: Dyson Hyperdymium)
+- Robôs aspiradores usam sensores infravermelhos de queda (cliff sensors) e mapeamento para navegar
+
+O QUE É APROXIMADO
+- "mais de cinco mil protótipos": foram 5.127
+- "centenas de vezes menores que um fio de cabelo": 0,3 mícron contra 50 a 100 mícrons
+- "poucos minutos no modo máximo": depende do modelo, em geral entre 5 e 15 minutos
+- "mais potência não quer dizer mais sucção": a potência elétrica (W) mede o consumo, não a força de sucção
+
+ROTEIRO (narração, cena por cena)
+1. COMO FUNCIONA · O ASPIRADOR DE PÓ: Como funciona um aspirador de pó? Ele não puxa a sujeira: ele tira o ar de dentro, e o ar de fora empurra a poeira para lá.
+2. POR DENTRO · MOTOR E VENTILADOR: Um motor gira um ventilador muito rápido, que joga o ar para fora pela traseira. Lá dentro, a pressão fica mais baixa, e o ar entra correndo pelo bocal, levando a poeira.
+3. O PROBLEMA · O SACO ENTUPIDO: Por muitos anos, a poeira ficava num saco de papel ou de pano, que também era o filtro. Só que os furinhos do saco entopem, e o aspirador perde força antes mesmo de encher.
+4. A SOLUÇÃO · O CICLONE: A solução foi o ciclone: o ar gira dentro de um cone, como um redemoinho. A poeira é jogada contra a parede e cai, e o ar segue. James Dyson fez mais de cinco mil protótipos até acertar.
+5. O PROBLEMA · A POEIRA FINA: Mas a poeira mais fina e o pólen passavam, e voltavam para o ar da casa. Por isso vieram os filtros finos, que seguram partículas centenas de vezes menores que um fio de cabelo.
+6. O BOCAL · A ESCOVA QUE GIRA: No bocal, uma escova gira e bate no tapete, soltando a sujeira grudada. O problema é o cabelo, que enrola nela. Os modelos novos têm escovas feitas para não enrolar.
+7. A EVOLUÇÃO · O MOTOR: Os motores antigos tinham escovas de carvão, que gastavam e soltavam faíscas. Os motores sem escova de hoje são menores, e passam de cem mil rotações por minuto.
+8. MITO · MAIS WATTS?: E mais potência não quer dizer mais sucção. Um aspirador bem vedado, sem vazar ar, limpa melhor gastando menos energia.
+9. O LIMITE · SEM FIO: Sem o fio, a bateria de lítio virou o limite. No modo máximo, muitos duram só alguns minutos. Por isso eles economizam força no chão liso.
+10. A EVOLUÇÃO · O ROBÔ: Os robôs aspiradores usam sensores para não cair da escada, e mapas para não se perder. Quando a bateria está acabando, eles voltam sozinhos para a base.
+11. SEGURANÇA · MOTOR PROTEGIDO: Se o tubo entope, o ar para de resfriar o motor. Por isso existe um protetor térmico, que desliga o aparelho antes de ele queimar.
+12. MANUTENÇÃO · CUIDADOS: Esvaziar o depósito, lavar o filtro e tirar o cabelo da escova mantêm a força de sucção.
+13. MONTAGEM · JUNTANDO TUDO: Junta o motor, o ciclone, o filtro, a escova e a bateria.
+14. PRONTO · CASA LIMPA: E pronto: a casa limpa, e o ar também.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

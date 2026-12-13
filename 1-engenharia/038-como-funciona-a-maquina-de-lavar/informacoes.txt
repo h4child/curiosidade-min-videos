@@ -1,0 +1,52 @@
+Como funciona a máquina de lavar?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:13  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 038 - Como funciona a máquina de lavar.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Tem um BLOCO DE CONCRETO dentro da sua máquina de lavar 🧱🌀 Ele segura o balanço quando o tambor passa de mil rotações por minuto. Agitador, motor sem correia, trava da porta, filtro da bomba: o que mudou e por quê. Você limpa o filtro da sua?
+
+#engenharia #maquinadelavar #lavanderia #eletrodomesticos #casa #curiosidades #ciencia #tecnologia #dicasdecasa #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona a máquina de lavar?
+
+HASHTAGS (separadas)
+#engenharia #maquinadelavar #lavanderia #eletrodomesticos #casa #curiosidades #ciencia #tecnologia #dicasdecasa #aprendanoinsta
+
+FONTES
+- Contrapesos de concreto de cerca de 25 kg e centrifugação de 1.200 a 1.400 rpm (Whitegoods Help, whitegoodshelp.co.uk)
+- Máquinas de abertura frontal usam menos água que as de agitador (Choice, Austrália; Consumer NZ)
+- Aquecer a água é a maior parte da energia gasta numa lavagem quente (ENERGY STAR / Departamento de Energia dos EUA)
+- Motores inverter de acionamento direto (direct drive) dispensam a correia (fabricantes como LG e Samsung)
+- Trava da porta e aterramento: exigências de segurança para aparelhos elétricos com água (IEC 60335-2-7)
+
+O QUE É APROXIMADO
+- "passa de mil rotações": as frontais comuns centrifugam entre 1.000 e 1.400 rpm; as de cesto vertical giram menos
+- "uns vinte e cinco quilos": o peso total dos contrapesos varia por modelo (de 10 a 30 kg)
+- "bem menos água": a economia depende do modelo e do ciclo
+- Muitas lavadoras de cesto vertical ainda têm agitador ou impulsor; o vídeo compara os dois jeitos de lavar, não diz que o agitador sumiu
+
+ROTEIRO (narração, cena por cena)
+1. COMO FUNCIONA · A MÁQUINA DE LAVAR: Como funciona a máquina de lavar de hoje? Ela mistura água, sabão e movimento. E no final, gira tão rápido que a roupa sai quase seca.
+2. POR DENTRO · TAMBOR E TANQUE: Por dentro, tem um tambor cheio de furinhos que gira, dentro de um tanque fechado que segura a água. Uma válvula deixa a água entrar, e um sensor de pressão avisa quando ela chegou no nível certo.
+3. O PROBLEMA · O AGITADOR: Muitas máquinas batiam a roupa com um agitador no meio do cesto. Funcionava, mas gastava muita água e desgastava os tecidos.
+4. A SOLUÇÃO · SOBE E CAI: Nas máquinas de abertura frontal, o tambor gira e a roupa sobe e cai, como uma onda. Assim ela lava com bem menos água, porque a roupa não precisa ficar boiando.
+5. O MOTOR · SEM CORREIA: O motor também mudou. Antes, ele girava o tambor por uma correia, que esticava e gastava. Hoje, muitas têm motor inverter ligado direto no tambor: menos barulho e menos peças para quebrar.
+6. O PROBLEMA · A CENTRIFUGAÇÃO: Na centrifugação, o tambor passa de mil rotações por minuto. Se a roupa embola de um lado, a máquina chacoalha e pode até andar pela lavanderia.
+7. A SOLUÇÃO · UM BLOCO DE CONCRETO: A solução parece estranha: blocos de concreto, com uns vinte e cinco quilos, presos no tanque. Com molas e amortecedores, eles seguram o balanço. E um sensor espalha a roupa antes de acelerar.
+8. A BOMBA · ÁGUA PARA O RALO: No fim, uma bomba joga a água suja para o ralo. Ela tem um filtro que segura moedas, grampos e botões, e que precisa ser limpo de vez em quando.
+9. SEGURANÇA · A TRAVA DA PORTA: A porta tem uma trava que não abre enquanto tem água ou o tambor gira. E o fio terra é obrigatório: é água e eletricidade no mesmo lugar.
+10. O CUSTO · ÁGUA QUENTE: O que mais gasta energia não é o motor: é esquentar a água. Por isso, lavar na água fria economiza muito, e os sabões de hoje funcionam bem assim.
+11. MANUTENÇÃO · OS LIMITES: A borracha da porta guarda umidade e pode criar mofo. Deixe a porta aberta depois de lavar. E não encha demais: a roupa precisa de espaço para cair, senão sai suja.
+12. MONTAGEM · JUNTANDO TUDO: Junta o tambor, o motor, o concreto, a bomba e a placa eletrônica.
+13. PRONTO · ROUPA LIMPA: E pronto: roupa limpa, quase sem você mexer um dedo.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

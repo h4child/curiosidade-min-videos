@@ -1,0 +1,51 @@
+Como se cria um relógio mecânico?
+Série: Engenharia  |  Duração: 1:58  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 023 - Como se cria um relógio mecânico.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Sem pilha e sem chip: só uma mola, um escape e um balancim que vai e volta várias vezes por segundo. ⏱️ Do relógio de torre de 1300 ao relógio de pulso. Você já ouviu o tique-taque de um relógio mecânico de perto?
+
+#engenharia #relogio #relogiomecanico #mecanica #curiosidades #ciencia #historia #fisica #relojoaria #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um relógio mecânico?
+
+HASHTAGS (separadas)
+#engenharia #relogio #relogiomecanico #mecanica #curiosidades #ciencia #historia #fisica #relojoaria #aprendanoinsta
+
+FONTES
+- Wikipédia: Relógio mecânico e Escapamento (relógios de torre na Europa a partir de ≈ 1300, escape de verga e foliot)
+- Wikipédia: Relógio de pêndulo (Christiaan Huygens, 1656; erro cai de ≈ 15 min/dia para ≈ 15 s/dia)
+- Wikipédia: Mola real e Balancim/espiral (Huygens/Hooke, ≈ 1675)
+- Wikipédia: Joia (relojoaria): rubis sintéticos nos mancais desde o início do séc. XX
+- UK Parliament – Great Clock: pêndulo de ≈ 3,9 m (período de 2 s); ajuste com moedas antigas de um penny (cada moeda adianta ≈ 0,4 s por dia)
+
+O QUE É APROXIMADO
+- "erravam até quinze minutos por dia": valor típico citado para relógios de verga e foliot
+- "o erro caiu para segundos": os primeiros relógios de pêndulo de Huygens tinham erro de ≈ 15 s/dia
+- "quase quatro metros": 3,9 m
+- O cientista holandês é Christiaan Huygens (o nome foi omitido na narração para o TTS não errar a pronúncia)
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM RELÓGIO MECÂNICO?: Como se cria um relógio mecânico? Sem pilha e sem chip: só molas e engrenagens contando o tempo.
+2. O PROBLEMA · MEDIR O TEMPO: Primeiro, um problema: como medir o tempo sem olhar para o céu? O relógio de sol não funciona à noite, e o de água congela no inverno.
+3. PEÇA 1 · O PESO QUE DESCE: Por volta de mil e trezentos, na Europa, surgiram os primeiros relógios mecânicos, nas torres das igrejas. A força vinha de um peso pendurado numa corda, que descia bem devagar.
+4. PEÇA 2 · O ESCAPE: Mas um peso solto cai de uma vez. O segredo é o escape: uma peça que trava e solta a engrenagem, um dente de cada vez. É daí que vem o tique-taque.
+5. POR QUE MUDOU · O PÊNDULO: Os primeiros relógios erravam até quinze minutos por dia. Em mil seiscentos e cinquenta e seis, um cientista holandês usou o pêndulo, que balança sempre no mesmo ritmo, e o erro caiu para segundos.
+6. PEÇA 3 · A MOLA REAL: Para caber no bolso, o peso foi trocado por uma mola enrolada, a mola real. Você dá corda, ela se aperta, e vai soltando a força aos poucos.
+7. PEÇA 4 · O BALANCIM: Só que um pêndulo não funciona num relógio que se mexe. No lugar dele entrou o balancim: uma rodinha que vai e volta, presa a uma mola fina como um fio de cabelo.
+8. PEÇA 5 · AS ENGRENAGENS: As engrenagens dividem o movimento. Enquanto o ponteiro dos segundos dá sessenta voltas, o dos minutos dá uma só. E o das horas anda doze vezes mais devagar.
+9. PEÇA 6 · OS RUBIS: Dentro do relógio há pequenos rubis, quase sempre sintéticos. Não é enfeite: o rubi é duríssimo e liso, e os eixos giram nele quase sem desgaste.
+10. CURIOSIDADE · BIG BEN, LONDRES: No relógio do Big Ben, em Londres, o pêndulo tem quase quatro metros. E o ajuste fino é feito com moedas antigas, empilhadas em cima dele.
+11. MONTAGEM · JUNTANDO TUDO: Junta a mola, o escape, o balancim, as engrenagens e os rubis.
+12. PRONTO · O RELÓGIO: E pronto: um coração de metal, que bate o dia inteiro, sem pilha nenhuma.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

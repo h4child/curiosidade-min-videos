@@ -1,0 +1,52 @@
+Como se cria uma turbina eólica?
+Série: Engenharia  |  Duração: 1:56  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 026 - Como se cria uma turbina eólica.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Cada pá é uma ASA de avião girando. 🌬️⚡ Do moinho persa ao gigante no mar com pás de mais de 100 metros. No Brasil, o vento do Nordeste já gera mais de 10% da nossa eletricidade.
+
+#engenharia #energiaeolica #energiarenovavel #vento #sustentabilidade #curiosidades #ciencia #energia #nordeste #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria uma turbina eólica?
+
+HASHTAGS (separadas)
+#engenharia #energiaeolica #energiarenovavel #vento #sustentabilidade #curiosidades #ciencia #energia #nordeste #aprendanoinsta
+
+FONTES
+- Wikipédia: Moinho de vento (moinhos persas de eixo vertical, séc. IX)
+- Wikipédia: Charles F. Brush (turbina de 1888 em Cleveland, 144 pás, rotor de 17 m, 12 kW, carregava baterias da mansão)
+- U.S. DOE – How Do Wind Turbines Work? (sustentação nas pás, caixa multiplicadora, gerador, yaw e pitch)
+- GE Haliade-X: pás de 107 m
+- ONS / ABEEólica: geração eólica ≈ 13 a 15% da eletricidade do Brasil em 2024, quase toda no Nordeste
+
+O QUE É APROXIMADO
+- "umas quinze voltas por minuto": turbinas grandes giram entre ≈ 5 e 20 rpm
+- "mais de mil voltas": geradores com caixa multiplicadora giram ≈ 1.000 a 1.800 rpm; algumas turbinas não têm caixa (acionamento direto)
+- "o tamanho de um campo de futebol": campos oficiais têm de 90 a 120 m de comprimento
+- "há mais de mil anos": registros de moinhos persas do séc. IX
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UMA TURBINA EÓLICA?: Como se cria uma turbina eólica? É transformar vento em eletricidade, sem queimar nada.
+2. O PROBLEMA · A FORÇA DO VENTO: Primeiro, um problema: o vento tem muita força, mas é invisível, e muda o tempo todo. Como pegar essa força?
+3. PEÇA 1 · O MOINHO: Há mais de mil anos, na Pérsia, moinhos de vento já moíam grãos. Na Holanda, eles bombeavam água, e ajudaram a tirar terra do mar.
+4. PEÇA 2 · O PRIMEIRO GERADOR: Em mil oitocentos e oitenta e oito, nos Estados Unidos, um inventor ligou um cata-vento gigante a um gerador. Ele tinha cento e quarenta e quatro pás, e acendia as luzes da casa dele.
+5. POR QUE MUDOU · SÓ TRÊS PÁS: Mas muitas pás deixam a turbina lenta e pesada. A mudança foi usar só três pás, finas e compridas, que giram mais rápido e bem equilibradas.
+6. PEÇA 3 · A PÁ É UMA ASA: Cada pá tem o formato de uma asa de avião. O vento passando cria uma força de sustentação, que puxa a pá de lado, e faz o rotor girar.
+7. PEÇA 4 · A CAIXA DE ENGRENAGENS: O rotor gira devagar, umas quinze voltas por minuto. Uma caixa de engrenagens multiplica isso para mais de mil voltas, que é o que o gerador precisa.
+8. PEÇA 5 · O GERADOR: No gerador, ímãs giram dentro de bobinas de fio de cobre. O movimento empurra os elétrons, e nasce a corrente elétrica.
+9. PEÇA 6 · DE FRENTE PARA O VENTO: Um sensor no topo mede o vento, e motores giram a cabeça da turbina para ficar de frente para ele. Se o vento ficar forte demais, as pás giram de lado, e a turbina freia.
+10. PEÇA 7 · A TORRE ALTA: E a torre é alta por um motivo: lá em cima, o vento é mais forte e mais constante.
+11. RECORDE · PÁS GIGANTES: As maiores turbinas ficam no mar, e cada pá tem mais de cem metros, o tamanho de um campo de futebol. No Brasil, o vento do Nordeste já gera mais de dez por cento da energia elétrica do país.
+12. MONTAGEM · JUNTANDO TUDO: Junta as pás, a caixa de engrenagens, o gerador, os sensores e a torre.
+13. PRONTO · A TURBINA EÓLICA: E pronto: o vento invisível, virando luz na sua casa.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

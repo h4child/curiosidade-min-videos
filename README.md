@@ -1,12 +1,12 @@
 # Curiosidade MIN: vídeos prontos para postar
 
-Reels verticais 9:16 (1080x1920), pt-BR, 37 vídeos em 4 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
+Reels verticais 9:16 (1080x1920), pt-BR, 54 vídeos em 4 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
 ## Como encontrar
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 038), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 055), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -47,6 +47,30 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 035 | Como se cria um metrô? | 1:53 | [035-como-se-cria-um-metro](1-engenharia/035-como-se-cria-um-metro/) |
 | 036 | Como se cria um satélite? | 2:04 | [036-como-se-cria-um-satelite](1-engenharia/036-como-se-cria-um-satelite/) |
 | 037 | Como se cria um foguete? | 2:00 | [037-como-se-cria-um-foguete](1-engenharia/037-como-se-cria-um-foguete/) |
+
+## Engenharia: Como funciona hoje
+
+Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, segurança, custo, manutenção).
+
+| # | Vídeo | Duração | Pasta |
+|---|---|---|---|
+| 038 | Como funciona a máquina de lavar? | 2:13 | [038-como-funciona-a-maquina-de-lavar](1-engenharia/038-como-funciona-a-maquina-de-lavar/) |
+| 039 | Como funciona o aspirador de pó? | 2:17 | [039-como-funciona-o-aspirador-de-po](1-engenharia/039-como-funciona-o-aspirador-de-po/) |
+| 040 | Como funciona a máquina de café expresso? | 2:11 | [040-como-funciona-a-maquina-de-cafe-expresso](1-engenharia/040-como-funciona-a-maquina-de-cafe-expresso/) |
+| 041 | Como funciona o carro elétrico? | 2:15 | [041-como-funciona-o-carro-eletrico](1-engenharia/041-como-funciona-o-carro-eletrico/) |
+| 042 | Como funciona um computador por dentro? | 2:16 | [042-como-funciona-um-computador-por-dentro](1-engenharia/042-como-funciona-um-computador-por-dentro/) |
+| 043 | Como funciona um processador? | 2:13 | [043-como-funciona-um-processador](1-engenharia/043-como-funciona-um-processador/) |
+| 044 | Como funciona o SSD e o disco rígido? | 2:13 | [044-como-funciona-o-ssd-e-o-disco-rigido](1-engenharia/044-como-funciona-o-ssd-e-o-disco-rigido/) |
+| 045 | Como funciona o GPS? | 2:20 | [045-como-funciona-o-gps](1-engenharia/045-como-funciona-o-gps/) |
+| 046 | Como funciona o Wi-Fi? | 2:16 | [046-como-funciona-o-wi-fi](1-engenharia/046-como-funciona-o-wi-fi/) |
+| 047 | Como funciona a antena 5G? | 2:23 | [047-como-funciona-a-antena-5g](1-engenharia/047-como-funciona-a-antena-5g/) |
+| 048 | Como a internet atravessa o oceano? | 2:22 | [048-como-a-internet-atravessa-o-oceano](1-engenharia/048-como-a-internet-atravessa-o-oceano/) |
+| 049 | Como funciona uma usina nuclear? | 2:18 | [049-como-funciona-uma-usina-nuclear](1-engenharia/049-como-funciona-uma-usina-nuclear/) |
+| 050 | Como funciona a rede elétrica? | 2:12 | [050-como-funciona-a-rede-eletrica](1-engenharia/050-como-funciona-a-rede-eletrica/) |
+| 051 | Como funciona o tratamento de água? | 1:56 | [051-como-funciona-o-tratamento-de-agua](1-engenharia/051-como-funciona-o-tratamento-de-agua/) |
+| 052 | Como funciona um guindaste? | 2:03 | [052-como-funciona-um-guindaste](1-engenharia/052-como-funciona-um-guindaste/) |
+| 053 | Como funciona uma escavadeira? | 2:12 | [053-como-funciona-uma-escavadeira](1-engenharia/053-como-funciona-uma-escavadeira/) |
+| 054 | Como funciona uma eclusa? | 2:00 | [054-como-funciona-uma-eclusa](1-engenharia/054-como-funciona-uma-eclusa/) |
 
 ## Geologia
 

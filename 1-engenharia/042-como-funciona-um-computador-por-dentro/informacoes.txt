@@ -1,0 +1,52 @@
+Como funciona um computador por dentro?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:16  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 042 - Como funciona um computador por dentro.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Abrindo a tampa do computador 🖥️ Cada peça está ali para resolver um problema: a RAM para o processador não esperar, o dissipador para ele não fritar, a fonte para baixar a tensão da tomada. E o maior inimigo? A poeira! Você já limpou o seu?
+
+#engenharia #computador #tecnologia #hardware #pcgamer #processador #curiosidades #ciencia #informatica #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona um computador por dentro?
+
+HASHTAGS (separadas)
+#engenharia #computador #tecnologia #hardware #pcgamer #processador #curiosidades #ciencia #informatica #aprendanoinsta
+
+FONTES
+- Processadores reduzem o clock e desligam ao atingir o limite térmico (Intel: "thermal throttling" e TjMax, intel.com)
+- Fontes de PC (padrão ATX) convertem a tensão da tomada em +12 V, +5 V e +3,3 V (Intel ATX Power Supply Design Guide)
+- GPUs têm milhares de núcleos e são usadas para treinar IA (NVIDIA, nvidia.com)
+- Computadores de válvula (ex.: ENIAC, 1946) sofriam com a queima frequente de válvulas; o transistor (Bell Labs, 1947) e o circuito integrado (1958-59) resolveram (Computer History Museum)
+- Processos atuais têm estruturas de poucos nanômetros; 1 nm equivale a poucos átomos de silício (IEEE Spectrum)
+
+O QUE É APROXIMADO
+- "bilhões de contas por segundo": ordem de grandeza de um processador de vários núcleos a alguns GHz
+- "se desligaria em segundos": sem dissipador, o chip reduz a velocidade e desliga para se proteger; o tempo exato varia
+- "algumas dezenas de átomos": algumas dimensões do transistor; o "nome" do processo (3 nm etc.) é comercial, não uma medida real
+- Tensões da tomada no Brasil: 127 V ou 220 V conforme a região
+
+ROTEIRO (narração, cena por cena)
+1. COMO FUNCIONA · UM COMPUTADOR POR DENTRO: Como funciona um computador por dentro? Abrindo a tampa, são poucas peças, e cada uma está ali para resolver um problema.
+2. PEÇA 1 · A PLACA-MÃE: Tudo se encaixa na placa-mãe, uma placa cheia de trilhas de cobre que levam energia e informação de uma peça para a outra.
+3. PEÇA 2 · O PROCESSADOR: No centro fica o processador, que faz bilhões de contas por segundo. Ele só entende zeros e uns: corrente passando ou não passando.
+4. O PROBLEMA · ESPERAR CUSTA CARO: Primeiro problema: o processador é rápido demais para ficar esperando o armazenamento. A solução é a memória ram, que guarda só o que está em uso agora. Ela é rapidíssima, mas esquece tudo quando a energia acaba.
+5. PEÇA 3 · GUARDAR DE VERDADE: Para guardar de verdade, antes se usava um disco que girava. Hoje é o SSD, sem nenhuma peça se mexendo, que liga o computador em poucos segundos.
+6. O PROBLEMA · TANTA CONTA ESQUENTA: Novo problema: tanta conta esquenta. Sem nada tirando esse calor, o processador se desligaria em segundos para não queimar. Por isso ele leva um bloco de metal com aletas, ventoinhas e, nos mais potentes, até resfriamento com água.
+7. PEÇA 4 · A FONTE: A fonte pega a energia da tomada, de cento e vinte e sete ou duzentos e vinte volts, e transforma em tensões baixinhas, de doze volts para baixo.
+8. PEÇA 5 · A PLACA DE VÍDEO: Para jogos e vídeos, entra a placa de vídeo, com milhares de núcleos pequenos que pintam milhões de pixels ao mesmo tempo. Hoje ela também é usada para treinar inteligência artificial.
+9. A EVOLUÇÃO · DA VÁLVULA AO CHIP: E como foi evoluindo? Os primeiros computadores usavam válvulas, que esquentavam e queimavam o tempo todo. O transistor resolveu: menor, frio e durável. Depois, bilhões deles foram colocados dentro de um único chip.
+10. MANUTENÇÃO · O INIMIGO É A POEIRA: E a manutenção? O maior inimigo é a poeira, que entope as ventoinhas e faz tudo esquentar. E para não perder nada, o melhor remédio é fazer cópias dos seus arquivos.
+11. OS LIMITES · ATÉ ONDE DÁ PARA IR?: O limite hoje é o tamanho: os transistores já são tão pequenos que algumas partes têm só algumas dezenas de átomos.
+12. MONTAGEM · JUNTANDO TUDO: Junta a placa-mãe, o processador, a memória, o SSD, a fonte e as ventoinhas.
+13. PRONTO · O COMPUTADOR: E pronto: uma caixa que transforma eletricidade em tudo o que você vê na tela.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

@@ -1,0 +1,53 @@
+Como funciona um processador?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:13  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 043 - Como funciona um processador.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Um pedaço de areia que aprendeu a fazer contas 🧠 Bilhões de transistores desenhados com luz, numa sala mais limpa que um centro cirúrgico. E para desenhar tão pequeno, precisaram de lasers atirando em gotinhas de estanho!
+
+#engenharia #processador #chip #semicondutores #tecnologia #silicio #curiosidades #ciencia #intel #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona um processador?
+
+HASHTAGS (separadas)
+#engenharia #processador #chip #semicondutores #tecnologia #silicio #curiosidades #ciencia #intel #aprendanoinsta
+
+FONTES
+- Intel 4004 (1971): primeiro microprocessador comercial, cerca de 2.300 transistores (Intel; Computer History Museum)
+- Lei de Moore: número de transistores dobra a cada cerca de 2 anos (Gordon Moore, 1965/1975)
+- Chips com mais de 100 bilhões de transistores (ex.: NVIDIA Blackwell, 208 bilhões; Apple M2 Ultra, 134 bilhões)
+- Litografia EUV: luz de 13,5 nm gerada por laser atingindo gotas de estanho dezenas de milhares de vezes por segundo (ASML, asml.com/discover/hot-machines)
+- Máquinas EUV custam de cerca de US$ 200 milhões a mais de US$ 350 milhões (High-NA) (Reuters; MIT Technology Review)
+- Fim do aumento de clock e virada para múltiplos núcleos por volta de 2005 (fim da escala de Dennard)
+
+O QUE É APROXIMADO
+- "quase cem por cento": silício de grau eletrônico tem pureza de 99,9999999% ou mais
+- "um grão de poeira é maior que milhares de transistores": poeira tem micrômetros; transistores, dezenas de nanômetros
+- "dobrou a cada dois anos, mais ou menos": o ritmo desacelerou na última década
+- "fábrica de dezenas de bilhões": fábricas de ponta custam de US$ 10 a 30 bilhões ou mais
+
+ROTEIRO (narração, cena por cena)
+1. COMO FUNCIONA · UM PROCESSADOR (O CHIP): Como funciona um processador? Um quadradinho menor que uma unha, com bilhões de interruptores lá dentro.
+2. PEÇA 1 · O TRANSISTOR: Cada interruptor é um transistor. Ligado vale um, desligado vale zero. Juntando bilhões deles, o chip soma, compara e decide.
+3. PEÇA 2 · O RELÓGIO: Um relógio interno dá o ritmo, com bilhões de pulsos por segundo. Três gigahertz quer dizer três bilhões de passos a cada segundo.
+4. A MATÉRIA-PRIMA · AREIA PURÍSSIMA: Ele é feito de silício, que vem da areia, purificado até quase cem por cento e fatiado em discos finíssimos.
+5. COMO É FEITO · DESENHADO COM LUZ: Os circuitos são desenhados com luz, como numa foto. A luz passa por uma máscara e grava o desenho no silício, camada por camada.
+6. O PROBLEMA · A POEIRA: Problema: um grão de poeira é maior que milhares de transistores e estraga o chip. Solução: a fábrica é uma sala limpa, com o ar filtrado o tempo todo, e as pessoas trabalham cobertas da cabeça aos pés.
+7. A EVOLUÇÃO · CADA VEZ MENOR: E como foi evoluindo? Em mil novecentos e setenta e um, o primeiro processador comercial tinha cerca de dois mil e trezentos transistores. Hoje, os maiores chips passam de cem bilhões. Por décadas, esse número dobrou a cada dois anos, mais ou menos.
+8. O PROBLEMA · A LUZ FICOU GROSSA DEMAIS: Para desenhar coisas tão pequenas, a luz comum ficou grossa demais. A solução foi a luz ultravioleta extrema, criada disparando lasers em gotinhas de estanho.
+9. O PROBLEMA · QUENTE DEMAIS: Outro problema: acelerar cada vez mais o relógio esquentava demais o chip. Então, em vez de acelerar, passaram a colocar vários núcleos, vários processadores dentro de um só.
+10. A SOLUÇÃO · O CACHE: E para não esperar a memória, dentro do chip há uma memória pequena e rapidíssima, o cache, que guarda o que vai ser usado de novo.
+11. CUSTO E LIMITES · CARO E MINÚSCULO: Uma só máquina dessas de luz ultravioleta custa centenas de milhões de dólares, e uma fábrica inteira, dezenas de bilhões. E o limite já está perto: algumas partes do transistor têm só algumas dezenas de átomos.
+12. MONTAGEM · JUNTANDO TUDO: Junta o silício, os bilhões de transistores, os núcleos, o cache e a capinha com os contatos.
+13. PRONTO · O PROCESSADOR: E pronto: um pedaço de areia que aprendeu a fazer contas.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

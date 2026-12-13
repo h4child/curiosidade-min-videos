@@ -1,0 +1,53 @@
+Como funciona o SSD e o disco rígido?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:13  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 044 - Como funciona o SSD e o disco rígido.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Suas fotos estão guardadas em ímãs minúsculos ou em elétrons presos 📸 O disco rígido gira milhares de vezes por minuto com uma cabeça voando quase encostada no prato. O SSD não tem nada se mexendo. E qual você usa? (Faça backup!)
+
+#engenharia #ssd #hd #discorigido #tecnologia #hardware #computador #curiosidades #backup #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona o SSD e o disco rígido?
+
+HASHTAGS (separadas)
+#engenharia #ssd #hd #discorigido #tecnologia #hardware #computador #curiosidades #backup #aprendanoinsta
+
+FONTES
+- Discos rígidos giram tipicamente a 5.400 ou 7.200 rpm (Seagate; Western Digital)
+- A cabeça de leitura voa a poucos nanômetros do prato (Western Digital; IEEE)
+- IBM 350 RAMAC (1956): primeiro disco rígido, do tamanho de dois armários grandes, cerca de 3,75 MB (IBM)
+- Seagate: discos de 30 TB (2025) e 36 TB com tecnologia HAMR (seagate.com; Tom's Hardware)
+- Memória flash NAND 3D com mais de 200 camadas (Micron, SK hynix, Samsung)
+- Nivelamento de desgaste (wear leveling) nos controladores de SSD
+
+O QUE É APROXIMADO
+- "tamanho de geladeiras": o RAMAC ocupava gabinetes do tamanho de geladeiras grandes
+- "milhares de vezes mais perto que um fio de cabelo": cerca de 3 a 5 nm contra 50 a 100 micrômetros de um fio
+- "dezenas de vezes mais rápido": SSD NVMe (até ~7 GB/s) comparado a HD (~0,2 GB/s) em leitura sequencial; em acesso aleatório a diferença é ainda maior
+- "mais barato por gigabyte": preços variam; em 2025 o HD custava algumas vezes menos por TB
+
+ROTEIRO (narração, cena por cena)
+1. COMO FUNCIONA · O SSD E O DISCO RÍGIDO: Como o computador guarda suas fotos mesmo desligado? Existem dois jeitos: um disco que gira e um chip sem nada se mexendo.
+2. DISCO RÍGIDO · PRATOS QUE GIRAM: No disco rígido, há pratos cobertos por uma camada magnética, girando a mais de cinco mil voltas por minuto.
+3. DISCO RÍGIDO · A CABEÇA DE LEITURA: Um braço leva uma cabecinha sobre o prato. Ela magnetiza pontinhos para um lado ou para o outro, e esses são os zeros e uns.
+4. O PROBLEMA · VOANDO RASANTE: O desafio: a cabeça voa milhares de vezes mais perto do prato do que a espessura de um fio de cabelo. Um grão de poeira ali vira uma batida. Por isso o disco é fechado e montado em sala limpa.
+5. A EVOLUÇÃO · DE GELADEIRA A LIVRO: E como foi evoluindo? Os primeiros discos rígidos eram do tamanho de geladeiras e guardavam alguns megabytes. Hoje, um disco do tamanho de um livro passa de trinta terabytes.
+6. O PROBLEMA · PEÇAS QUE SE MEXEM: Mas ele tem um ponto fraco: peças que se mexem. Um tombo com ele ligado pode riscar o prato, e esperar o braço chegar ao lugar certo leva milésimos de segundo.
+7. A SOLUÇÃO · O SSD: Aí entra o SSD. Ele guarda os dados em chips de memória flash. São elétrons presos numa armadilha minúscula e isolada, que ficam lá mesmo sem energia.
+8. A EVOLUÇÃO · UM PRÉDIO DE CÉLULAS: Problema: as células ficaram tão pequenas que começaram a vazar elétrons. A solução foi empilhar as células em andares, como um prédio. Hoje já passam de duzentas camadas.
+9. MANUTENÇÃO · O DESGASTE: Outro problema: cada célula aguenta um número limitado de gravações. Por isso um controlador espalha as gravações pelo chip inteiro, para nenhuma parte gastar antes da outra.
+10. O RESULTADO · DEZENAS DE VEZES MAIS RÁPIDO: O resultado: um SSD moderno lê vários gigabytes por segundo, dezenas de vezes mais rápido que um disco rígido.
+11. CUSTO E CUIDADOS · POR QUE O HD AINDA EXISTE?: Então por que o disco rígido ainda existe? Porque ele é mais barato por gigabyte, e os grandes centros de dados usam montanhas deles. E vale para os dois: faça cópia dos seus arquivos, porque qualquer um pode falhar.
+12. MONTAGEM · JUNTANDO TUDO: De um lado, os pratos, o braço e a cabeça. Do outro, os chips de memória e o controlador.
+13. PRONTO · SUAS FOTOS GUARDADAS: E pronto: suas fotos guardadas em ímãs minúsculos ou em elétrons presos.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

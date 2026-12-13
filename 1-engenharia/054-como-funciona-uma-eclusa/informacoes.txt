@@ -1,0 +1,52 @@
+Como funciona uma eclusa?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:00  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 054 - Como funciona uma eclusa.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Como um navio sobe 26 metros? 🚢 No Canal do Panamá, ele usa escadas de água, sem nenhuma bomba: só gravidade. E as eclusas novas de 2016 reaproveitam cerca de 60% da água. Você sabia que uma seca já limitou o canal?
+
+#engenharia #canaldopanama #eclusa #navio #engenhariacivil #panama #curiosidades #ciencia #logistica #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como um navio sobe um morro?  (título no vídeo e na capa; título do post: Como funciona uma eclusa?)
+
+HASHTAGS (separadas)
+#engenharia #canaldopanama #eclusa #navio #engenhariacivil #panama #curiosidades #ciencia #logistica #aprendanoinsta
+
+FONTES
+- Canal do Panamá (1914): o Lago Gatún fica cerca de 26 m acima do nível do mar; as eclusas enchem por gravidade através de aquedutos nas paredes e aberturas no piso (Autoridade do Canal do Panamá, pancanal.com)
+- Locomotivas elétricas ("mulas") guiam os navios nas eclusas antigas (pancanal.com)
+- Eclusas Neopanamax (2016): câmaras de 55 m de largura e 427 m de comprimento, portões deslizantes, rebocadores e três bacias de reaproveitamento por câmara que reutilizam cerca de 60% da água (pancanal.com; ASME)
+- Cada trânsito nas eclusas antigas usa cerca de 200 milhões de litros de água doce (pancanal.com)
+- Seca de 2023: o canal reduziu os trânsitos diários (de cerca de 36 para até 22) por causa do nível baixo do Lago Gatún (pancanal.com; imprensa marítima)
+
+O QUE É APROXIMADO
+- "Milhões de litros" resume cerca de 200 milhões de litros por navio nas eclusas antigas
+- O número do painel da seca (22) é o mínimo do período de restrição; os limites mudaram ao longo de 2023-2024
+- Os desenhos mostram 3 degraus; o Canal tem 3 degraus de cada lado, com eclusas em locais diferentes
+- "Cada ponta tem um portão reserva": nas eclusas novas há dois portões em cada cabeça da câmara
+
+ROTEIRO (narração, cena por cena)
+1. OBRAS E MÁQUINAS · COMO UM NAVIO SOBE UM MORRO?: Como um navio sobe um morro? No canal do Panamá, ele sobe vinte e seis metros usando escadas de água.
+2. O PROBLEMA · UM LAGO NO ALTO: O problema: o canal atravessa morros, e no meio fica um lago bem acima do mar. Cavar tudo até o nível do mar seria caro demais. A solução foi subir os navios.
+3. COMO FUNCIONA · A CÂMARA: A eclusa é uma caixa gigante de concreto, com portões nas pontas. O navio entra, o portão fecha, e a água enche a caixa. O navio sobe junto.
+4. COMO FUNCIONA · SEM NENHUMA BOMBA: E não há nenhuma bomba. A água desce do lago por túneis enormes dentro das paredes. Ela sai por buracos no chão da câmara, para o navio subir sem balançar.
+5. COMO É HOJE · AS MULAS: Nas eclusas antigas, de mil novecentos e catorze, locomotivas elétricas guiam o navio com cabos. Elas são chamadas de mulas, e sobra pouco espaço de cada lado.
+6. O PROBLEMA · NAVIOS MAIORES: Mas os navios cresceram, e muitos ficaram largos demais para as câmaras antigas. Em dois mil e dezesseis, abriram eclusas novas, com cinquenta e cinco metros de largura.
+7. A SOLUÇÃO · PORTÕES DE CORRER: Os portões antigos abrem como uma porta dupla. Os novos deslizam de lado, como uma gaveta gigante, e cada ponta tem um portão reserva.
+8. A EVOLUÇÃO · REBOCADORES: Nas eclusas novas, quem guia os navios são rebocadores, um na frente e outro atrás.
+9. O CUSTO · ÁGUA DOCE: Cada navio que passa gasta milhões de litros de água doce, que vão embora para o mar. As eclusas novas têm piscinas ao lado, que guardam essa água e reaproveitam cerca de sessenta por cento.
+10. O LIMITE · A SECA: E quando falta chuva? Em dois mil e vinte e três, uma seca baixou o nível do lago. O canal teve que limitar quantos navios passavam por dia.
+11. MANUTENÇÃO · CÂMARA VAZIA: Para consertar portões e válvulas, uma câmara é esvaziada, enquanto a outra fila continua passando.
+12. JUNTANDO TUDO · JUNTANDO TUDO: Junta as câmaras, os portões, os túneis de água, as piscinas e os rebocadores.
+13. PRONTO · A ECLUSA: E pronto: um navio que sobe um morro só com água.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

@@ -1,0 +1,54 @@
+Como funciona uma escavadeira?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:12  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 053 - Como funciona uma escavadeira.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O segredo da escavadeira é... ÓLEO 🛢️ Um motor a diesel empurra óleo com centenas de bar de pressão para os cilindros do braço. Esteiras, giro de 360°, engate rápido, GPS e até modelo híbrido. Qual ferramenta você acha mais impressionante?
+
+#engenharia #escavadeira #maquinaspesadas #construcao #hidraulica #obra #curiosidades #ciencia #mineracao #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona uma escavadeira?
+
+HASHTAGS (separadas)
+#engenharia #escavadeira #maquinaspesadas #construcao #hidraulica #obra #curiosidades #ciencia #mineracao #aprendanoinsta
+
+FONTES
+- Pá a vapor de William Otis (patente de 1839), movida por cabos e roldanas (ASME; Britannica)
+- Poclain TY45 (1960-61): uma das primeiras escavadeiras 100% hidráulicas (Poclain; Wikipedia "Poclain")
+- Óleo hidráulico é quase incompressível; sistemas de escavadeiras trabalham na faixa de 300-350 bar (fabricantes: Caterpillar, Komatsu)
+- Estruturas de proteção ROPS (tombamento) e FOPS (queda de objetos) em cabines (ISO 12117 / ISO 10262)
+- Komatsu PC200-8 Hybrid (2008): recupera a energia da frenagem do giro com motor elétrico e capacitor (Komatsu)
+- Liebherr R 9800: cerca de 800 toneladas, usada em mineração (Liebherr)
+
+O QUE É APROXIMADO
+- "A hidráulica dominou a partir dos anos sessenta": a transição foi gradual entre os anos 1950 e 1970
+- O painel de "350 bar" é ilustrativo; varia por máquina
+- "Graxa quase todo dia": o intervalo depende do fabricante (muitos pedem a cada 8-10 horas de uso)
+- A máquina de mina do vídeo é desenhada no mesmo estilo da menor, fora de escala
+
+ROTEIRO (narração, cena por cena)
+1. OBRAS E MÁQUINAS · COMO FUNCIONA UMA ESCAVADEIRA?: Como funciona uma escavadeira? Um braço de aço que cava, levanta e gira, comandado por duas alavancas.
+2. COMO É HOJE · O SEGREDO É O ÓLEO: O segredo é o óleo. Um motor a diesel gira uma bomba, que empurra óleo com muita pressão. Esse óleo entra em cilindros, que esticam e encolhem, e movem o braço e a caçamba.
+3. POR QUE ÓLEO? · QUASE NÃO APERTA: Por que óleo? Porque ele quase não se comprime. Uma mangueira fina leva força suficiente para erguer toneladas.
+4. O PROBLEMA · CABOS E VAPOR: Antes, as pás eram a vapor, puxadas por cabos e roldanas, e precisavam de várias pessoas. Os cabos arrebentavam, e o movimento era bruto. O óleo trouxe controle fino, e a hidráulica dominou a partir dos anos sessenta.
+5. A SOLUÇÃO · AS ESTEIRAS: Outro problema: uma máquina pesada afunda na lama. As esteiras espalham o peso numa área grande, como um sapato de neve.
+6. COMO É HOJE · O GIRO: A parte de cima gira inteira, sem mover as esteiras. Assim, ela cava de um lado e despeja no caminhão do outro.
+7. A EVOLUÇÃO · TROCA DE FERRAMENTA: A caçamba pode ser trocada em segundos por um engate rápido. E a máquina vira martelo para quebrar rocha, garra, ou tesoura para demolição.
+8. SEGURANÇA · A CABINE BLINDADA: Para proteger o operador, a cabine tem uma estrutura reforçada, que aguenta pedras e até um tombamento. E antes de cavar, é preciso mapear os canos e cabos enterrados.
+9. A EVOLUÇÃO · CAVAR COM SATÉLITE: Hoje, muitas têm antenas de satélite e sensores no braço. A tela mostra a profundidade certa, e a máquina cava com precisão de centímetros.
+10. O CUSTO · O DIESEL: O diesel é um dos maiores custos. Por isso surgiram modelos híbridos. Quando o giro freia, um motor elétrico guarda essa energia, para usar de novo.
+11. MANUTENÇÃO · GRAXA E MANGUEIRAS: E a manutenção? As juntas do braço recebem graxa quase todo dia. Uma mangueira furada pode espirrar óleo quente com pressão perigosa.
+12. RECORDE · AS GIGANTES DAS MINAS: As maiores, usadas em minas, pesam mais de oitocentas toneladas, e enchem um caminhão gigante em poucas conchadas.
+13. JUNTANDO TUDO · JUNTANDO TUDO: Junta o motor, a bomba, os cilindros, as esteiras e o giro.
+14. PRONTO · A ESCAVADEIRA: E pronto: um braço de aço movido a óleo.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

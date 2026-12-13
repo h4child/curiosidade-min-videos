@@ -1,0 +1,53 @@
+Como se cria um submarino?
+Série: Engenharia  |  Duração: 2:04  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 025 - Como se cria um submarino.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Um barco que afunda DE PROPÓSITO e depois volta. 🌊 Tanques de lastro, casco de aço, periscópio, sonar e até uma máquina que tira oxigênio da água do mar. Você teria coragem de passar meses lá dentro?
+
+#engenharia #submarino #oceano #mar #curiosidades #fisica #ciencia #tecnologia #historia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um submarino?
+
+HASHTAGS (separadas)
+#engenharia #submarino #oceano #mar #curiosidades #fisica #ciencia #tecnologia #historia #aprendanoinsta
+
+FONTES
+- Wikipédia: Cornelis Drebbel (submarino a remo no Tâmisa, ≈ 1620)
+- Wikipédia: Tanque de lastro e Submarino (mergulho e emersão com água e ar comprimido)
+- NOAA Ocean Service: a pressão aumenta ≈ 1 atmosfera a cada 10 m de profundidade
+- Wikipédia: USS Nautilus (SSN-571), primeiro submarino nuclear, lançado em 1954
+- Wikipédia: Trieste (batiscafo), 1960, Challenger Deep ≈ 10.916 m; pressão ≈ 1.086 bar
+- Wikipédia: Gerador de oxigênio por eletrólise e dessalinizadores em submarinos
+
+O QUE É APROXIMADO
+- "poucos metros da superfície": relatos da época falam em ≈ 4 a 5 m
+- "mais de mil vezes": ≈ 1.086 atmosferas
+- O batiscafo Trieste não é um submarino militar, mas foi o primeiro veículo a chegar ao fundo do Challenger Deep
+- "meses debaixo d'água": o limite prático do submarino nuclear é a comida e a tripulação
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM SUBMARINO?: Como se cria um submarino? É um barco que afunda de propósito, e depois volta.
+2. O PROBLEMA · O FUNDO DO MAR: Primeiro, um problema: debaixo d'água não tem ar, não tem luz, e a água esmaga tudo. Quanto mais fundo, mais forte ela aperta.
+3. PEÇA 1 · O BARCO DE COURO: Em mil seiscentos e vinte, em Londres, um inventor cobriu um barco a remo com couro engraxado. E navegou por baixo da água do rio Tâmisa, a poucos metros da superfície.
+4. PEÇA 2 · TANQUES DE LASTRO: Mas como afundar e subir quando quiser? Com tanques de lastro: entra água, ele fica pesado e desce. Para subir, ar comprimido empurra a água para fora.
+5. POR QUE MUDOU · A PRESSÃO: A cada dez metros de profundidade, a água aperta com a força de mais uma atmosfera. Por isso o casco virou um cilindro de aço grosso: o formato redondo divide a força por igual.
+6. PEÇA 3 · OS LEMES: Atrás e dos lados, ficam lemes, como pequenas asas. Eles inclinam o nariz para cima ou para baixo, e o submarino mergulha como um avião debaixo d'água.
+7. PEÇA 4 · O PERISCÓPIO: Para ver a superfície sem subir, existe o periscópio. É um tubo comprido, com espelhos inclinados nas pontas, que levam a imagem lá de cima até o olho.
+8. PEÇA 5 · O SONAR: No fundo, a luz não chega, então ele enxerga com o som. O sonar manda um pulso, espera o eco voltar, e calcula a distância.
+9. A EVOLUÇÃO · O MOTOR NUCLEAR: Os primeiros andavam com baterias, e tinham que subir para recarregar. Em mil novecentos e cinquenta e quatro, veio o motor nuclear, que deixa o submarino meses debaixo d'água.
+10. PEÇA 6 · AR E ÁGUA: E o ar? Uma máquina tira oxigênio da própria água do mar. Outra retira o sal, e transforma a água do mar em água de beber.
+11. RECORDE · QUASE 11 MIL METROS: Em mil novecentos e sessenta, um batiscafo desceu até o ponto mais fundo do oceano: quase onze mil metros. Lá embaixo, a pressão é mais de mil vezes a da superfície.
+12. MONTAGEM · JUNTANDO TUDO: Junta o casco, os tanques de lastro, os lemes, o periscópio e o sonar.
+13. PRONTO · O SUBMARINO: E pronto: um navio que desaparece no mar, e volta quando quiser.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

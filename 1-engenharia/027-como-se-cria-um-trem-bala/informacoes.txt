@@ -1,0 +1,52 @@
+Como se cria um trem-bala?
+Série: Engenharia  |  Duração: 1:59  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 027 - Como se cria um trem-bala.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O nariz do trem-bala foi inspirado em um PÁSSARO. 🐦🚄 Linha nova, motores espalhados, 25.000 volts e freio que devolve energia. E o recorde? 603 km/h flutuando sobre ímãs.
+
+#engenharia #trembala #trem #japao #shinkansen #maglev #curiosidades #tecnologia #ciencia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um trem-bala?
+
+HASHTAGS (separadas)
+#engenharia #trembala #trem #japao #shinkansen #maglev #curiosidades #tecnologia #ciencia #aprendanoinsta
+
+FONTES
+- Wikipédia: Tōkaidō Shinkansen (inaugurado em 1º/10/1964, Tóquio–Osaka, 210 km/h)
+- Wikipédia: Shinkansen série 500 (nariz inspirado no bico do martim-pescador, Eiji Nakatsu)
+- Wikipédia: Unidade múltipla elétrica (motores distribuídos) e Freio regenerativo
+- Wikipédia: Shinkansen – alimentação de 25 kV CA por catenária e sinalização ATC na cabine
+- Guinness World Records: maglev L0 da JR Central, 603 km/h (21/04/2015)
+
+O QUE É APROXIMADO
+- "cem e poucos quilômetros por hora": trens convencionais japoneses da época rodavam a ≈ 100–120 km/h
+- "o trem freia sozinho": o ATC reduz a velocidade automaticamente se o maquinista não obedecer
+- "alguns centímetros": o SCMaglev flutua ≈ 10 cm acima da guia
+- "trezentos por hora": várias linhas operam entre 300 e 320 km/h
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM TREM-BALA?: Como se cria um trem-bala? Um trem que passa dos trezentos quilômetros por hora, em cima de trilhos.
+2. O PROBLEMA · TRENS LENTOS: Primeiro, um problema: as linhas antigas tinham curvas fechadas, e os trens balançavam muito. Acima de cem e poucos quilômetros por hora, ficava perigoso.
+3. PEÇA 1 · O PRIMEIRO TREM-BALA: Em mil novecentos e sessenta e quatro, o Japão inaugurou o primeiro trem-bala, ligando Tóquio a Osaka. Ele chegava a duzentos e dez quilômetros por hora.
+4. PEÇA 2 · A LINHA NOVA: O segredo não foi só o trem, foi a linha. Curvas bem abertas e inclinadas, nenhum cruzamento com ruas, e trilhos soldados, sem emendas, que não sacodem o trem.
+5. POR QUE MUDOU · O NARIZ COMPRIDO: Em alta velocidade, o grande inimigo é o ar. O nariz comprido corta o vento, e foi inspirado no bico do martim-pescador, um pássaro que mergulha sem espirrar água.
+6. PEÇA 3 · MOTORES ESPALHADOS: Em vez de uma locomotiva puxando tudo, os motores ficam espalhados embaixo de vários vagões. Assim o trem acelera mais rápido, e pesa menos sobre os trilhos.
+7. PEÇA 4 · O PANTÓGRAFO: A energia vem de um fio lá em cima, com vinte e cinco mil volts. Um braço no teto, o pantógrafo, desliza no fio sem perder o contato.
+8. PEÇA 5 · SINAL NA CABINE: A trezentos por hora, o maquinista não consegue ler placas na beira da linha. Então os sinais aparecem direto no painel, e o trem freia sozinho se for preciso.
+9. PEÇA 6 · O FREIO QUE GERA ENERGIA: Para parar, os motores viram geradores. O trem freia, e ainda devolve energia para a rede.
+10. A EVOLUÇÃO · O TREM QUE FLUTUA: O próximo passo é o trem de levitação magnética. Ímãs muito fortes levantam o trem alguns centímetros, e ele anda sem encostar nos trilhos.
+11. RECORDE · 603 KM/H: Em dois mil e quinze, um trem desses, no Japão, chegou a seiscentos e três quilômetros por hora, o recorde mundial.
+12. MONTAGEM · JUNTANDO TUDO: Junta a linha nova, o nariz, os motores, o pantógrafo e a sinalização.
+13. PRONTO · O TREM-BALA: E pronto: cidades distantes, que viraram vizinhas.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

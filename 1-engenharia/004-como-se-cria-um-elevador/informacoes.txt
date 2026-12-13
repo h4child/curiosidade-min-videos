@@ -1,0 +1,48 @@
+Como se cria um elevador?
+Série: Engenharia  |  Duração: 1:32  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 004 - Como se cria um elevador.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Sem o elevador, não existiriam arranha-céus. 🏙️ Em 1854, Elisha Otis mandou cortar a corda da própria plataforma, e ela não caiu. Veja a mola, o contrapeso e a polia que levam você ao centésimo andar.
+
+#engenharia #elevador #arranhaceu #comofunciona #mecanica #curiosidades #historiadatecnologia #ciencia #reels #aprendanoreels
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um elevador?
+
+HASHTAGS (separadas)
+#engenharia #elevador #arranhaceu #comofunciona #mecanica #curiosidades #historiadatecnologia #ciencia #reels #aprendanoreels
+
+FONTES
+- Library of Congress, "Today in History – September 20": antes de 1850 a maioria dos prédios tinha até seis andares; primeiro elevador de passageiros em 1857, a vapor
+- Otis, "Our history" e National Academies (Frontiers of Engineering): demonstração de 1854, freio com mola e dentes nos trilhos
+- Elevator World: contrapeso = cabine + cerca de 40 a 50% da carga nominal
+- Hitachi/Guinness: 1.260 metros por minuto = 75,6 km/h, Guangzhou CTF Finance Centre
+
+O QUE É APROXIMADO
+- "Quase nenhum prédio passava de seis andares": a fonte diz "a maioria", não todos.
+- "Cabos de fibra de carbono": existem e já são usados (por exemplo o UltraRope da KONE), mas ainda são minoria.
+- "Setenta e cinco quilômetros por hora": 75,6 km/h, arredondado.
+
+ROTEIRO (narração, cena por cena)
+- OBRA DE ENGENHARIA · COMO SE CRIA UM ELEVADOR?: Como se cria um elevador? Sem ele, os arranha-céus não existiriam.
+- O PROBLEMA · ESCADA DEMAIS: Antes de mil oitocentos e cinquenta, quase nenhum prédio passava de seis andares. E os elevadores de corda eram perigosos: se a corda arrebentasse, a plataforma despencava.
+- PEÇA 1 · O FREIO DE SEGURANÇA: Em mil oitocentos e cinquenta e quatro, Elisha Otis subiu numa plataforma, e mandou cortar a corda. Ela caiu só alguns centímetros, e travou.
+- COMO FUNCIONA · UMA MOLA E DENTES: O segredo era uma mola. Com a corda esticada, ela ficava presa. Se a corda soltasse, a mola abria, e travava em dentes nos trilhos.
+- A EVOLUÇÃO · O PRIMEIRO PARA PESSOAS: Em mil oitocentos e cinquenta e sete, surgiu o primeiro elevador de passageiros, movido a vapor, numa loja de Nova Iorque.
+- PEÇA 2 · O CONTRAPESO: Peça dois: o contrapeso. Ele pesa o mesmo que a cabine, mais uns quarenta a cinquenta por cento da carga. Assim, o motor só precisa mover a diferença.
+- PEÇA 3 · A POLIA DE TRAÇÃO: Peça três: a polia de tração. Os cabos passam por ela, e o atrito faz a cabine subir e descer. O vapor deu lugar ao motor elétrico.
+- PEÇA 4 · LIMITADOR DE VELOCIDADE: Hoje, a cabine fica presa por vários cabos de aço. E um limitador de velocidade aciona o freio, se ela descer rápido demais.
+- POR QUE MUDOU · CABO PESADO DEMAIS: Nos prédios gigantes, o próprio cabo de aço fica pesado demais. Por isso, alguns elevadores já usam cabos de fibra de carbono, muito mais leves.
+- RECORDE · 75 KM/H NA VERTICAL: O elevador mais rápido do mundo, na China, chega a setenta e cinco quilômetros por hora.
+- PRONTO · O ELEVADOR: E pronto: uma mola, um contrapeso e uma polia, levando você ao centésimo andar.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

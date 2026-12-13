@@ -4,7 +4,9 @@ Reels verticais 9:16 (1080x1920), pt-BR, 22 vídeos em 4 temas. Cada vídeo tem 
 
 ## Como encontrar
 
-`tema / NN-título-do-vídeo / arquivos`
+`tema / NNN-título-do-vídeo / arquivos`
+
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 023), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -19,43 +21,43 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 
 | # | Vídeo | Duração | Pasta |
 |---|---|---|---|
-| 01 | Como se cria uma televisão? | 1:41 | [01-como-se-cria-uma-televisao](1-engenharia/01-como-se-cria-uma-televisao/) |
-| 02 | Como se cria uma geladeira? | 1:43 | [02-como-se-cria-uma-geladeira](1-engenharia/02-como-se-cria-uma-geladeira/) |
-| 03 | Como se cria o motor de um carro? | 1:30 | [03-como-se-cria-o-motor-de-um-carro](1-engenharia/03-como-se-cria-o-motor-de-um-carro/) |
-| 04 | Como se cria um elevador? | 1:32 | [04-como-se-cria-um-elevador](1-engenharia/04-como-se-cria-um-elevador/) |
-| 05 | Como se cria um avião? | 1:27 | [05-como-se-cria-um-aviao](1-engenharia/05-como-se-cria-um-aviao/) |
-| 06 | Como se cria uma ponte? | 1:30 | [06-como-se-cria-uma-ponte](1-engenharia/06-como-se-cria-uma-ponte/) |
-| 07 | Como se cria uma lâmpada? | 1:46 | [07-como-se-cria-uma-lampada](1-engenharia/07-como-se-cria-uma-lampada/) |
-| 08 | Como se cria um celular? | 1:49 | [08-como-se-cria-um-celular](1-engenharia/08-como-se-cria-um-celular/) |
-| 09 | Como se cria uma usina hidrelétrica? | 1:56 | [09-como-se-cria-uma-usina-hidreletrica](1-engenharia/09-como-se-cria-uma-usina-hidreletrica/) |
-| 10 | Como se cria um túnel? | 1:53 | [10-como-se-cria-um-tunel](1-engenharia/10-como-se-cria-um-tunel/) |
-| 11 | Como se cria uma fibra óptica? | 2:00 | [11-como-se-cria-uma-fibra-optica](1-engenharia/11-como-se-cria-uma-fibra-optica/) |
+| 001 | Como se cria uma televisão? | 1:41 | [001-como-se-cria-uma-televisao](1-engenharia/001-como-se-cria-uma-televisao/) |
+| 002 | Como se cria uma geladeira? | 1:43 | [002-como-se-cria-uma-geladeira](1-engenharia/002-como-se-cria-uma-geladeira/) |
+| 003 | Como se cria o motor de um carro? | 1:30 | [003-como-se-cria-o-motor-de-um-carro](1-engenharia/003-como-se-cria-o-motor-de-um-carro/) |
+| 004 | Como se cria um elevador? | 1:32 | [004-como-se-cria-um-elevador](1-engenharia/004-como-se-cria-um-elevador/) |
+| 005 | Como se cria um avião? | 1:27 | [005-como-se-cria-um-aviao](1-engenharia/005-como-se-cria-um-aviao/) |
+| 006 | Como se cria uma ponte? | 1:30 | [006-como-se-cria-uma-ponte](1-engenharia/006-como-se-cria-uma-ponte/) |
+| 007 | Como se cria uma lâmpada? | 1:46 | [007-como-se-cria-uma-lampada](1-engenharia/007-como-se-cria-uma-lampada/) |
+| 008 | Como se cria um celular? | 1:49 | [008-como-se-cria-um-celular](1-engenharia/008-como-se-cria-um-celular/) |
+| 009 | Como se cria uma usina hidrelétrica? | 1:56 | [009-como-se-cria-uma-usina-hidreletrica](1-engenharia/009-como-se-cria-uma-usina-hidreletrica/) |
+| 010 | Como se cria um túnel? | 1:53 | [010-como-se-cria-um-tunel](1-engenharia/010-como-se-cria-um-tunel/) |
+| 011 | Como se cria uma fibra óptica? | 2:00 | [011-como-se-cria-uma-fibra-optica](1-engenharia/011-como-se-cria-uma-fibra-optica/) |
 
 ## Geologia
 
 | # | Vídeo | Duração | Pasta |
 |---|---|---|---|
-| 01 | Por que a Terra treme? | 1:45 | [01-por-que-a-terra-treme](2-geologia/01-por-que-a-terra-treme/) |
-| 02 | Como nasce um vulcão? | 1:42 | [02-como-nasce-um-vulcao](2-geologia/02-como-nasce-um-vulcao/) |
-| 03 | Como se formam os diamantes? | 1:45 | [03-como-se-formam-os-diamantes](2-geologia/03-como-se-formam-os-diamantes/) |
-| 04 | Por que o mar é salgado? | 1:42 | [04-por-que-o-mar-e-salgado](2-geologia/04-por-que-o-mar-e-salgado/) |
-| 05 | Como se formam as cavernas? | 1:37 | [05-como-se-formam-as-cavernas](2-geologia/05-como-se-formam-as-cavernas/) |
+| 012 | Por que a Terra treme? | 1:45 | [012-por-que-a-terra-treme](2-geologia/012-por-que-a-terra-treme/) |
+| 013 | Como nasce um vulcão? | 1:42 | [013-como-nasce-um-vulcao](2-geologia/013-como-nasce-um-vulcao/) |
+| 014 | Como se formam os diamantes? | 1:45 | [014-como-se-formam-os-diamantes](2-geologia/014-como-se-formam-os-diamantes/) |
+| 015 | Por que o mar é salgado? | 1:42 | [015-por-que-o-mar-e-salgado](2-geologia/015-por-que-o-mar-e-salgado/) |
+| 016 | Como se formam as cavernas? | 1:37 | [016-como-se-formam-as-cavernas](2-geologia/016-como-se-formam-as-cavernas/) |
 
 ## Psicologia do dia a dia
 
 | # | Vídeo | Duração | Pasta |
 |---|---|---|---|
-| 01 | Por que achamos que todo mundo está olhando? | 1:49 | [01-por-que-achamos-que-todo-mundo-esta-olhando](3-psicologia/01-por-que-achamos-que-todo-mundo-esta-olhando/) |
-| 02 | Por que é tão difícil mudar de opinião? | 1:45 | [02-por-que-e-tao-dificil-mudar-de-opiniao](3-psicologia/02-por-que-e-tao-dificil-mudar-de-opiniao/) |
-| 03 | O truque do preço riscado | 1:43 | [03-o-truque-do-preco-riscado](3-psicologia/03-o-truque-do-preco-riscado/) |
-| 04 | Por que o bocejo é contagioso? | 1:42 | [04-por-que-o-bocejo-e-contagioso](3-psicologia/04-por-que-o-bocejo-e-contagioso/) |
-| 05 | Por que o tempo passa mais rápido quando a gente cresce? | 1:34 | [05-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce](3-psicologia/05-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce/) |
+| 017 | Por que achamos que todo mundo está olhando? | 1:49 | [017-por-que-achamos-que-todo-mundo-esta-olhando](3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/) |
+| 018 | Por que é tão difícil mudar de opinião? | 1:45 | [018-por-que-e-tao-dificil-mudar-de-opiniao](3-psicologia/018-por-que-e-tao-dificil-mudar-de-opiniao/) |
+| 019 | O truque do preço riscado | 1:43 | [019-o-truque-do-preco-riscado](3-psicologia/019-o-truque-do-preco-riscado/) |
+| 020 | Por que o bocejo é contagioso? | 1:42 | [020-por-que-o-bocejo-e-contagioso](3-psicologia/020-por-que-o-bocejo-e-contagioso/) |
+| 021 | Por que o tempo passa mais rápido quando a gente cresce? | 1:34 | [021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce](3-psicologia/021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce/) |
 
 ## Curiosidades do dia a dia
 
 | # | Vídeo | Duração | Pasta |
 |---|---|---|---|
-| 01 | Por que a cebola faz chorar? | 0:47 | [01-por-que-a-cebola-faz-chorar](4-curiosidades-do-dia-a-dia/01-por-que-a-cebola-faz-chorar/) |
+| 022 | Por que a cebola faz chorar? | 0:47 | [022-por-que-a-cebola-faz-chorar](4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/) |
 
 ## Observações
 

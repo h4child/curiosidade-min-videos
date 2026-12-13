@@ -1,0 +1,49 @@
+Como se cria uma bateria de lítio?
+Série: Engenharia  |  Duração: 2:02  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 029 - Como se cria uma bateria de lítio.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Toda vez que você carrega o celular, íons de lítio viajam para dentro do grafite, o mesmo material do lápis. 🔋 Uma química que ganhou o Nobel em 2019.
+
+#engenharia #bateria #litio #quimica #celular #carroeletrico #ciencia #curiosidades #tecnologia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria uma bateria de lítio?
+
+HASHTAGS (separadas)
+#engenharia #bateria #litio #quimica #celular #carroeletrico #ciencia #curiosidades #tecnologia #aprendanoinsta
+
+FONTES
+- Nobel de Química 2019: Whittingham, Goodenough e Yoshino, pelo desenvolvimento das baterias de íons de lítio (nobelprize.org/prizes/chemistry/2019/press-release)
+- A Sony lançou a primeira bateria de íons de lítio comercial em 1991
+- Alessandro Volta descreveu a pilha de zinco, cobre e papelão com salmoura em 1800
+- A bateria de chumbo-ácido recarregável é de Gaston Planté, 1859
+
+O QUE É APROXIMADO
+- "óxido de metal": a primeira versão comercial usava óxido de lítio-cobalto; hoje há várias químicas (NMC, LFP etc.)
+- "milhares de vezes": células de celular costumam durar de 500 a 1.500 ciclos; as de carro, mais
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UMA BATERIA DE LÍTIO?: Como se cria uma bateria de lítio? Ela está no seu celular, no notebook e nos carros elétricos.
+2. O PROBLEMA · GUARDAR ELETRICIDADE: Primeiro, um problema: a eletricidade não fica parada esperando. Para levar energia no bolso, é preciso guardar ela em forma de química.
+3. A ORIGEM · A PILHA DE VOLTA: Em mil e oitocentos, Alessandro Volta empilhou discos de zinco e cobre, com papelão molhado em salmoura. Foi a primeira pilha: dois metais diferentes trocando elétrons.
+4. POR QUE MUDOU · PESADA DEMAIS: Depois veio a bateria de chumbo, que dava para recarregar. Funciona até hoje nos carros, mas é pesada demais para caber num celular.
+5. A IDEIA · O LÍTIO: Aí entrou o lítio, o metal mais leve que existe. Ele solta elétrons com muita facilidade. Só que o lítio puro pega fogo com facilidade também.
+6. PEÇA 1 · O CÁTODO: A solução foi não usar lítio puro. De um lado, um óxido de metal, que guarda os íons de lítio entre as suas camadas. Esse lado é o polo positivo.
+7. PEÇA 2 · O ÂNODO DE GRAFITE: Do outro lado, grafite, o mesmo material do lápis. Ele também tem camadas, onde os íons se encaixam quando a bateria carrega.
+8. PEÇA 3 · SEPARADOR E ELETRÓLITO: No meio, um plástico cheio de furinhos separa os dois lados, para não dar curto. E um líquido, o eletrólito, só deixa os íons passarem.
+9. COMO FUNCIONA · O VAI E VEM: Quando você carrega, os íons de lítio viajam para o grafite. Quando você usa, eles voltam, e os elétrons fazem o caminho por fora, pelo seu aparelho.
+10. O PRIMEIRO · NOBEL DE QUÍMICA: A primeira bateria de íons de lítio foi vendida em mil novecentos e noventa e um. E os três cientistas que criaram essa química ganharam o Nobel, em dois mil e dezenove.
+11. PEÇA 4 · O CIRCUITO DE PROTEÇÃO: Toda bateria tem um pequeno circuito que vigia a tensão e a temperatura. Ele corta a energia se a carga passar do limite, ou se esquentar demais.
+12. MONTAGEM · JUNTANDO TUDO: Enrola o cátodo, o separador e o ânodo, coloca o eletrólito, fecha a caixa e liga o circuito.
+13. PRONTO · A BATERIA DE LÍTIO: E pronto: íons indo e voltando milhares de vezes, para o seu dia nunca ficar sem energia.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

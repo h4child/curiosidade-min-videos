@@ -1,0 +1,48 @@
+Como se cria um ar-condicionado?
+Série: Engenharia  |  Duração: 2:03  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 031 - Como se cria um ar-condicionado.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O ar-condicionado não fabrica frio: ele carrega o calor de dentro e joga lá fora. ❄️ E foi inventado em 1902 para o papel de uma gráfica parar de inchar.
+
+#engenharia #arcondicionado #calor #ciencia #fisica #curiosidades #invencoes #tecnologia #verao #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um ar-condicionado?
+
+HASHTAGS (separadas)
+#engenharia #arcondicionado #calor #ciencia #fisica #curiosidades #invencoes #tecnologia #verao #aprendanoinsta
+
+FONTES
+- Carrier, "Invention of Air Conditioning": Willis Carrier, 1902, gráfica Sackett-Wilhelms no Brooklyn, controle de umidade (carrier.com/us/en/history/invention-of-air-conditioning)
+- Protocolo de Montreal (1987): eliminação gradual dos CFCs que destroem a camada de ozônio
+- U.S. DOE Energy Saver: funcionamento do ciclo de refrigeração e compressores de velocidade variável
+
+O QUE É APROXIMADO
+- "Nova Iorque": a gráfica ficava no Brooklyn, em Nova Iorque
+- "trocou esses gases": a troca foi gradual (CFC → HCFC → HFC), e os HFCs também estão sendo reduzidos hoje (Emenda de Kigali)
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM AR- CONDICIONADO?: Como se cria um ar-condicionado? Ele não fabrica frio. Ele tira o calor de dentro e joga lá fora.
+2. O PROBLEMA · O PAPEL QUE INCHAVA: Primeiro, um problema que não era o calor: era a umidade. Numa gráfica em Nova Iorque, o papel inchava, e as cores saíam fora do lugar.
+3. O PRIMEIRO · A MÁQUINA DE 1902: Em mil novecentos e dois, um jovem engenheiro chamado Willis Carrier criou uma máquina que passava o ar por serpentinas geladas. A umidade virava água, e o ar saía mais seco e mais fresco.
+4. O SEGREDO · EVAPORAR GELA: O segredo é o mesmo de quando você sai da piscina e sente frio. Para evaporar, um líquido rouba calor de tudo em volta.
+5. PEÇA 1 · O EVAPORADOR: Dentro da casa fica o evaporador, uma serpentina com aletas finas. O gás refrigerante evapora ali dentro, e um ventilador sopra o ar do quarto por ela.
+6. PEÇA 2 · O COMPRESSOR: Lá fora, o compressor aperta esse gás com muita força. E, quando um gás é comprimido, ele esquenta bastante.
+7. PEÇA 3 · O CONDENSADOR: Por isso, a unidade de fora tem outra serpentina e um ventilador grande. Ali o gás quente entrega o calor para a rua, e volta a virar líquido.
+8. PEÇA 4 · A VÁLVULA DE EXPANSÃO: Antes de voltar para dentro, o líquido passa por um buraco bem estreito. A pressão cai de repente, e ele fica geladíssimo, pronto para recomeçar.
+9. COMO FUNCIONA · O CICLO: Evapora dentro, comprime, condensa fora, expande. E de novo, sem parar. É o mesmo ciclo da geladeira, só que para um quarto inteiro.
+10. POR QUE MUDOU · O BURACO NO OZÔNIO: Só que os gases refrigerantes antigos estavam abrindo um buraco na camada de ozônio. Um acordo mundial, em mil novecentos e oitenta e sete, trocou esses gases por outros.
+11. A EVOLUÇÃO · O INVERTER: Os aparelhos antigos ligavam e desligavam o compressor o tempo todo. O inverter só muda a velocidade dele, gasta menos energia e faz menos barulho.
+12. MONTAGEM · JUNTANDO TUDO: Junta o evaporador, o compressor, o condensador, a válvula e os canos de cobre entre eles.
+13. PRONTO · O AR- CONDICIONADO: E pronto: uma máquina que carrega o calor da sua casa e joga lá fora, nascida para salvar o papel de uma gráfica.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

@@ -1,0 +1,50 @@
+Como se cria um painel solar?
+Série: Engenharia  |  Duração: 2:05  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 028 - Como se cria um painel solar.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Areia vira eletricidade? ☀️ O silício do painel solar vem do quartzo, e a luz literalmente empurra elétrons. Da célula de 1954 (6% de eficiência) aos telhados de hoje.
+
+#engenharia #painelsolar #energiasolar #energiarenovavel #ciencia #curiosidades #fisica #tecnologia #sustentabilidade #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um painel solar?
+
+HASHTAGS (separadas)
+#engenharia #painelsolar #energiasolar #energiarenovavel #ciencia #curiosidades #fisica #tecnologia #sustentabilidade #aprendanoinsta
+
+FONTES
+- APS News: Bell Labs demonstra a primeira célula solar de silício prática em 25/04/1954, ≈ 6% de eficiência (aps.org/apsnews/2009/04/bell-labs-silicon-solar-cell)
+- ETHW (IEEE Milestone): primeira célula fotovoltaica prática; usada no satélite Vanguard 1 (1958)
+- Edmond Becquerel observou o efeito fotovoltaico em 1839, aos 19 anos
+- IRENA / BloombergNEF: preço dos módulos caiu ≈ 90% entre 2010 e 2020; módulos comerciais de silício têm ≈ 20 a 23% de eficiência
+
+O QUE É APROXIMADO
+- "menos de dois décimos de milímetro": lâminas atuais ficam entre ≈ 0,13 e 0,18 mm
+- "quase cem por cento": silício solar tem pureza de 99,9999% ou mais
+- "vinte e cinco anos ou mais": é a garantia típica de desempenho dos fabricantes; muitos painéis duram mais
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM PAINEL SOLAR?: Como se cria um painel solar? Ele transforma luz em eletricidade, sem nenhuma peça se mexer.
+2. O PROBLEMA · ENERGIA SEM QUEIMAR NADA: Primeiro, um problema: quase toda a eletricidade vinha de queimar carvão, ou de girar turbinas. Será que dava para tirar energia direto da luz do sol?
+3. A DESCOBERTA · O EFEITO FOTOVOLTAICO: Em mil oitocentos e trinta e nove, um jovem físico francês percebeu que a luz gerava uma corrente fraquinha. Mas, por mais de cem anos, isso era só uma curiosidade de laboratório.
+4. PEÇA 1 · SILÍCIO DA AREIA: O segredo está no silício, que vem da areia de quartzo. Ele é derretido e purificado até quase cem por cento, e vira um cristal gigante.
+5. PEÇA 2 · AS LÂMINAS: Esse cristal é fatiado em lâminas finíssimas, com menos de dois décimos de milímetro. Cada lâmina vai virar uma célula solar.
+6. PEÇA 3 · DUAS CAMADAS DIFERENTES: Agora, o truque: uma camada recebe um pouco de fósforo, e a outra, um pouco de boro. Na fronteira entre as duas, nasce um campo elétrico invisível.
+7. COMO FUNCIONA · A LUZ EMPURRA: Quando a luz bate, ela solta elétrons do silício. E o campo elétrico empurra esses elétrons sempre para o mesmo lado. Isso já é corrente elétrica.
+8. O PRIMEIRO · A CÉLULA DE 1954: A primeira célula de silício prática saiu em mil novecentos e cinquenta e quatro. Aproveitava só uns seis por cento da luz, e era caríssima. Foi parar nos satélites.
+9. PEÇA 4 · O MÓDULO: Uma célula sozinha dá pouca tensão, então dezenas delas são ligadas em fila por fitas de metal. Por cima, vidro temperado. Em volta, uma moldura de alumínio, para aguentar chuva e granizo.
+10. PEÇA 5 · O INVERSOR: Só que o painel gera corrente contínua, e a casa usa corrente alternada. Quem faz essa conversão é o inversor, uma caixa na parede.
+11. POR QUE MUDOU · MAIS BARATO, MAIS EFICIENTE: Com fábricas enormes, o preço despencou cerca de noventa por cento em uma década. E os painéis de hoje aproveitam mais de vinte por cento da luz.
+12. MONTAGEM · JUNTANDO TUDO: Junta as células, as fitas, o vidro, a moldura e o inversor.
+13. PRONTO · O PAINEL SOLAR: E pronto: um telhado que transforma sol em energia, em silêncio, por vinte e cinco anos ou mais.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

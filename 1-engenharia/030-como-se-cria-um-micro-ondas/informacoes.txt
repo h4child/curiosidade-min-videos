@@ -1,0 +1,50 @@
+Como se cria um micro-ondas?
+Série: Engenharia  |  Duração: 1:54  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 030 - Como se cria um micro-ondas.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O micro-ondas nasceu de um chocolate derretido no bolso de um engenheiro de radar. 🍫📡 E a grade da porta deixa a luz passar, mas segura as ondas.
+
+#engenharia #microondas #cozinha #ciencia #fisica #curiosidades #invencoes #tecnologia #historia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria um micro-ondas?
+
+HASHTAGS (separadas)
+#engenharia #microondas #cozinha #ciencia #fisica #curiosidades #invencoes #tecnologia #historia #aprendanoinsta
+
+FONTES
+- IEEE Spectrum, "A Brief History of the Microwave Oven": Percy Spencer, Raytheon, chocolate derretido e pipoca (spectrum.ieee.org/a-brief-history-of-the-microwave-oven)
+- APS News: primeira patente do forno de micro-ondas (1945)
+- Radarange (1947): ≈ 1,8 m de altura e ≈ 340 kg
+- Fornos domésticos operam em 2,45 GHz (comprimento de onda ≈ 12 cm)
+
+O QUE É APROXIMADO
+- "atrito vira calor": simplificação do aquecimento dielétrico (as moléculas polares tentam se alinhar ao campo e dissipam energia)
+- "milhares de volts": o magnetron típico trabalha com ≈ 3.000 a 4.000 V
+- Alguns modelos usam um agitador de ondas no teto em vez do prato giratório
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UM MICRO-ONDAS?: Como se cria um micro-ondas? Ele esquenta a comida em minutos, sem fogo e sem resistência.
+2. A DESCOBERTA · O CHOCOLATE DERRETIDO: Tudo começou por acidente, nos anos quarenta. Um engenheiro que trabalhava com radares percebeu que o chocolate no bolso dele tinha derretido.
+3. O TESTE · A PIPOCA: Curioso, ele colocou milho de pipoca perto do aparelho. E a pipoca estourou! Aquelas ondas de rádio esquentavam a comida.
+4. PEÇA 1 · O MAGNETRON: O coração do micro-ondas é o magnetron, a mesma peça dos radares. Dentro dele, elétrons giram presos por ímãs, e produzem micro-ondas.
+5. COMO FUNCIONA · A ÁGUA SE AGITA: Essas ondas invertem de lado bilhões de vezes por segundo. As moléculas de água da comida tentam acompanhar, se agitam, e esse atrito vira calor.
+6. PEÇA 2 · O TRANSFORMADOR: Para funcionar, o magnetron precisa de milhares de volts. Por isso, a peça mais pesada lá dentro é um transformador de alta tensão.
+7. PEÇA 3 · O GUIA DE ONDAS: Um tubo de metal leva as ondas até a caixa onde fica a comida. As paredes de metal refletem as ondas, que ficam batendo lá dentro.
+8. O PRIMEIRO · O GIGANTE DE 1947: O primeiro forno de micro-ondas à venda era quase da altura de uma pessoa, e pesava mais de trezentos quilos. Só restaurantes e navios compravam.
+9. PEÇA 4 · A GRADE DA PORTA: E por que as ondas não escapam pela porta de vidro? Por causa da grade de metal: os furinhos são muito menores que a onda, então ela não passa, mas a luz passa.
+10. POR QUE MUDOU · PONTOS FRIOS: Só que as ondas formam pontos quentes e pontos frios dentro da caixa. A comida esquentava de um lado, e ficava gelada do outro.
+11. A SOLUÇÃO · O PRATO GIRATÓRIO: A solução foi o prato giratório. Girando, cada pedaço da comida passa pelos pontos quentes.
+12. MONTAGEM · JUNTANDO TUDO: Junta o magnetron, o transformador, o guia de ondas, a caixa de metal, a porta com grade e o prato.
+13. PRONTO · O MICRO-ONDAS: E pronto: um radar de cozinha, que nasceu de um chocolate derretido.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

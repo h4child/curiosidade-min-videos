@@ -1,0 +1,53 @@
+Como funciona o carro elétrico?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:15  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 041 - Como funciona o carro elétrico.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Sem tanque, sem escapamento e quase sem marcha ⚡🚗 Por dentro do carro elétrico: bateria no assoalho, inversor, motor de 90% de eficiência e um freio que recarrega. E por que ele demorou um século para dar certo. Você teria um?
+
+#engenharia #carroeletrico #carros #eletrico #bateria #mobilidade #tecnologia #curiosidades #ciencia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona o carro elétrico?
+
+HASHTAGS (separadas)
+#engenharia #carroeletrico #carros #eletrico #bateria #mobilidade #tecnologia #curiosidades #ciencia #aprendanoinsta
+
+FONTES
+- Eficiência de motores elétricos e de motores a combustão (U.S. Department of Energy, fueleconomy.gov: "Where the energy goes")
+- Carros elétricos eram comuns por volta de 1900 nos EUA (U.S. Department of Energy, "The History of the Electric Car")
+- Queda de cerca de 90% no preço dos pacotes de baterias de íon-lítio desde 2010 (BloombergNEF, Battery Price Survey)
+- Recarga rápida de 10% a 80% em cerca de 30 minutos em muitos modelos atuais (fichas técnicas de fabricantes; varia por carro e carregador)
+- Garantia típica de bateria de 8 anos (ex.: fabricantes no Brasil e EUA; varia por marca)
+- Bateria como fatia grande do custo do carro elétrico (IEA, Global EV Outlook)
+
+O QUE É APROXIMADO
+- "uns noventa por cento" e "só uns trinta": médias típicas; o motor a gasolina varia de 20% a 35% no uso real
+- "centenas de quilos": baterias de carros de passeio pesam de cerca de 300 a 700 kg
+- "um terço do preço": varia por modelo e ano
+- O gráfico de preço é ilustrativo (tendência), não os valores exatos de cada ano
+
+ROTEIRO (narração, cena por cena)
+1. ENGENHARIA DE HOJE · COMO FUNCIONA O CARRO ELÉTRICO?: Como funciona um carro elétrico? Ele não tem tanque, nem escapamento, e quase não tem marcha. Veja o que tem lá dentro.
+2. PEÇA 1 · A BATERIA: No assoalho fica a bateria: milhares de células de lítio, ligadas em grupos. Ela pesa centenas de quilos, e por isso fica embaixo, deixando o carro mais estável.
+3. PEÇA 2 · O INVERSOR: A bateria dá corrente contínua, mas o motor usa corrente alternada. O inversor liga e desliga a corrente milhares de vezes por segundo, e controla a força do motor.
+4. PEÇA 3 · O MOTOR: O motor elétrico tem uma parte que gira, o rotor, dentro de bobinas que criam um ímã girando. Ele transforma uns noventa por cento da energia em movimento. O motor a gasolina, só uns trinta.
+5. PEÇA 4 · FREIO QUE RECARREGA: Quando você tira o pé, o motor vira gerador e devolve energia para a bateria. Por isso, no trânsito da cidade, ele gasta menos do que na estrada.
+6. O PROBLEMA · A BATERIA DE CHUMBO: Carro elétrico não é novidade: por volta de mil e novecentos, eles eram comuns nas cidades. Mas as baterias de chumbo eram pesadas e rodavam pouco. A gasolina venceu.
+7. A SOLUÇÃO · O ÍON-LÍTIO: A virada veio com a bateria de íon-lítio, a mesma do celular, guardando muito mais energia no mesmo peso. E desde dois mil e dez, o preço dela caiu cerca de noventa por cento.
+8. SEGURANÇA · CALOR E PROTEÇÃO: Bateria esquenta, e lítio quente pode pegar fogo. Por isso ela tem refrigeração líquida, sensores em cada grupo de células e uma caixa reforçada contra batidas.
+9. RECARGA · TOMADA OU CARREGADOR RÁPIDO: Na tomada de casa, a carga completa pode levar a noite toda. Num carregador rápido, dá para ir de dez a oitenta por cento em cerca de meia hora.
+10. LIMITES · FRIO, CALOR E IDADE: No frio, a bateria rende menos, e no calor forte ela envelhece mais rápido. Com os anos, ela perde capacidade. Por isso, muitas fábricas dão oito anos de garantia para ela.
+11. MANUTENÇÃO · MENOS PEÇAS PARA TROCAR: Não tem troca de óleo do motor, nem vela, nem correia. O freio dura mais, porque o motor faz boa parte da frenagem. O caro é a bateria, que pode ser um terço do preço do carro.
+12. MONTAGEM · JUNTANDO TUDO: Junta a bateria, o inversor, o motor, o freio que recarrega e o carregador.
+13. PRONTO · O CARRO ELÉTRICO: E pronto: um carro que anda em silêncio, movido a eletricidade.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

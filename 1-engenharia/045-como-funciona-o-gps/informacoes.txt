@@ -1,0 +1,58 @@
+Como funciona o GPS?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:20  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 045 - Como funciona o GPS.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Seu celular acha você ouvindo relógios a 20 mil km de altura 🛰️ E se o relógio errar um milionésimo de segundo, você "anda" 300 metros no mapa. Tem até Einstein no meio dessa conta! Você confia 100% no GPS?
+
+#engenharia #gps #satelite #tecnologia #einstein #relatividade #curiosidades #ciencia #celular #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona o GPS?
+
+HASHTAGS (separadas)
+#engenharia #gps #satelite #tecnologia #einstein #relatividade #curiosidades #ciencia #celular #aprendanoinsta
+
+FONTES
+- GPS.gov, Space Segment: ≈31 satélites operacionais (32 em 2026, segundo a NAVCEN), órbita a ≈20.200 km, duas voltas por dia
+- NIST, "How do you measure your location using GPS?": relógios atômicos, mínimo de 4 satélites, precisão de 4,9 m
+- NIST, "Putting Einstein to the test": relógios a bordo adiantam 38 microssegundos por dia (−7 relatividade especial, +45 gravidade)
+- GPS.gov, Selective Availability: degradação proposital desligada em 1º de maio de 2000
+- GPS.gov, GPS Accuracy: celulares ≈4,9 m ao ar livre; dupla frequência corrige o atraso da atmosfera
+- Galileo OSNMA (autenticação do sinal de navegação), Agência Europeia (EUSPA)
+- Space Systems Command: último GPS III (SV10) lançado em 21/04/2026
+
+O QUE É APROXIMADO
+- "cerca de trinta satélites": são 31 a 32 operacionais, conforme a data
+- "vinte mil quilômetros": ≈20.200 km
+- "trezentos metros": luz percorre ≈300 m em 1 µs
+- "mais de dez quilômetros por dia": 38 µs × velocidade da luz ≈ 11 km
+- "cem metros": era o erro típico (95%) com a degradação proposital
+- "cinco metros": 4,9 m ao ar livre, segundo o GPS.gov; piora perto de prédios e árvores
+- Na prática o relógio do satélite é ajustado na frequência antes do lançamento, o vídeo diz "atrasam de propósito"
+
+ROTEIRO (narração, cena por cena)
+1. NO SEU DIA A DIA · COMO FUNCIONA O GPS?: Como funciona o gê pê ésse? O seu celular descobre onde você está ouvindo relógios a vinte mil quilômetros de altura.
+2. COMO FUNCIONA · RELÓGIOS NO ESPAÇO: Lá em cima, cerca de trinta satélites dão duas voltas na Terra por dia. Cada um leva relógios atômicos e avisa sem parar: que horas são e onde ele está.
+3. COMO FUNCIONA · A CONTA DO ATRASO: O sinal viaja na velocidade da luz. Pelo atraso, o celular calcula a distância até cada satélite. Com quatro satélites, ele cruza as distâncias e acha o seu ponto no mapa.
+4. O PROBLEMA · UM ERRO MINÚSCULO: O problema: um erro de um milionésimo de segundo já joga você trezentos metros para o lado.
+5. O PROBLEMA · O RELÓGIO ADIANTA: E lá em cima, os relógios andam trinta e oito milionésimos de segundo por dia mais rápido, como Einstein previu. A solução: os engenheiros atrasam o relógio de propósito. Sem isso, o erro passaria de dez quilômetros por dia.
+6. A EVOLUÇÃO · O ERRO DE PROPÓSITO: No começo, o sinal civil era piorado de propósito, e o erro chegava a cem metros. Em dois mil, esse erro foi desligado, e o gê pê ésse virou o que você usa hoje.
+7. O PROBLEMA · O AR ATRAPALHA: Outro problema é o ar: a camada alta da atmosfera atrasa o sinal e engana a conta. A solução foi mandar o sinal em duas frequências. Cada uma atrasa diferente, e o aparelho descobre o erro.
+8. O PROBLEMA · OS PRÉDIOS: Na cidade, o sinal bate nos prédios e chega atrasado, como um eco. Por isso o celular também usa satélites de outros países e as antenas ao redor.
+9. A EVOLUÇÃO · EM SEGUNDOS: Antes, o aparelho levava minutos para achar os satélites. Hoje, o celular baixa pela internet onde cada satélite está, e encontra você em segundos.
+10. SEGURANÇA · SINAL FRACO: O sinal chega mais fraco que o chiado de fundo, e pode ser bloqueado ou falsificado. Por isso aviões conferem com outros instrumentos, e o sistema europeu já assina o sinal, para provar que é verdadeiro.
+11. MANUTENÇÃO · A BASE EM TERRA: Antenas em terra vigiam os satélites o tempo todo e corrigem os relógios e as órbitas.
+12. HOJE · CINCO METROS: Resultado: ao ar livre, o celular acerta a sua posição com erro de uns cinco metros.
+13. JUNTANDO TUDO · JUNTANDO TUDO: Junta os satélites, os relógios atômicos, as duas frequências, a base em terra e o celular.
+14. PRONTO · O PONTINHO AZUL: E pronto: o pontinho azul no mapa é uma conta de tempo feita com a luz.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

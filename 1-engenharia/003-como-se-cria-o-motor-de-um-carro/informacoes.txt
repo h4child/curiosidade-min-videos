@@ -1,0 +1,48 @@
+Como se cria o motor de um carro?
+Série: Engenharia  |  Duração: 1:30  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 003 - Como se cria o motor de um carro.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Milhares de explosões por minuto, escondidas embaixo do capô. 🔥🚗 Do vapor ao motor de quatro tempos, da vela de ignição à injeção eletrônica, e por que quase toda a energia ainda vira calor.
+
+#engenharia #motor #carros #comofunciona #mecanica #ciencia #curiosidades #historiadatecnologia #reels #aprendanoreels
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria o motor de um carro?
+
+HASHTAGS (separadas)
+#engenharia #motor #carros #comofunciona #mecanica #ciencia #curiosidades #historiadatecnologia #reels #aprendanoreels
+
+FONTES
+- Britannica, "Gasoline engine": motor de Lenoir (1860) aproveitava cerca de 4% da energia; Otto (1876) quatro tempos
+- EBSCO Research Starters: Lenoir 3 a 5%; Otto 1876 cerca de 11%; Universidade de Tohoku: motor Otto de 1876 com 14% de eficiência térmica
+- Departamento de Energia dos EUA (fueleconomy.gov, "Where the Energy Goes"): só de 12% a 30% da energia do combustível move o carro
+
+O QUE É APROXIMADO
+- "Cerca de três vezes mais eficiente que o de Lenoir": cerca de 4% contra 11 a 14%, conforme a fonte.
+- "De doze a trinta por cento": faixa do Departamento de Energia dos EUA para carros a gasolina, conforme o tipo de trajeto.
+- "Milhares de explosões por minuto": um motor de quatro cilindros a 3.000 rotações por minuto tem 6.000 combustões por minuto.
+
+ROTEIRO (narração, cena por cena)
+- OBRA DE ENGENHARIA · COMO SE CRIA UM MOTOR?: Como se cria o motor de um carro? Ele transforma pequenas explosões em movimento.
+- ANTES · A FORÇA DO VAPOR: Antes, a força vinha do vapor. O fogo ficava fora do motor, numa caldeira enorme que fervia água. Pesado demais para um carro.
+- A IDEIA · QUEIMAR LÁ DENTRO: A ideia foi queimar o combustível dentro do próprio motor. Em mil oitocentos e sessenta, Lenoir conseguiu, mas o motor aproveitava só uns quatro por cento da energia.
+- PEÇA 1 · CILINDRO E PISTÃO: Peça um: o cilindro e o pistão. A explosão empurra o pistão para baixo, com muita força.
+- PEÇA 2 · BIELA E VIRABREQUIM: Peça dois: a biela e o virabrequim. Eles transformam o vai e vem do pistão em rotação, que gira as rodas.
+- A EVOLUÇÃO · QUATRO TEMPOS: Em mil oitocentos e setenta e seis, Otto criou o motor de quatro tempos: admissão, compressão, explosão e escape.
+- O SEGREDO · APERTAR ANTES: O segredo foi apertar a mistura antes de queimar. Só isso deixou o motor cerca de três vezes mais eficiente que o de Lenoir.
+- PEÇA 3 · A VELA DE IGNIÇÃO: Peça três: a vela de ignição. Uma faísca acende a mistura no momento exato.
+- POR QUE MUDOU · UM CILINDRO DÁ TRANCO: Um cilindro sozinho dá trancos. Por isso, os carros usam quatro ou mais cilindros, explodindo em turnos.
+- POR QUE MUDOU · DO CARBURADOR PARA A INJEÇÃO: O combustível era misturado ao ar no carburador. Depois veio a injeção eletrônica, que dosa cada gota, gasta menos e polui menos.
+- O LIMITE · QUASE TUDO VIRA CALOR: Mesmo assim, só de doze a trinta por cento da energia move o carro. O resto vira calor, e é por isso que existe o radiador.
+- PRONTO · O MOTOR: E pronto: milhares de explosões por minuto, escondidas embaixo do capô.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

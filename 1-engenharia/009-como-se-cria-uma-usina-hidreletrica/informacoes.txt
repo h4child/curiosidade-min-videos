@@ -1,0 +1,48 @@
+Como se cria uma usina hidrelétrica?
+Série: Engenharia  |  Duração: 1:56  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 009 - Como se cria uma usina hidrelétrica.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Um rio, um muro de concreto e um ímã girando: é assim que nasce a energia da sua tomada. ⚡ Itaipu tem 20 geradores e 14.000 megawatts. Salva para mostrar para alguém!
+
+#engenharia #hidreletrica #itaipu #energia #eletricidade #engenhariacivil #engenhariaeletrica #brasil #curiosidades #ciencia
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria uma usina hidrelétrica?
+
+HASHTAGS (separadas)
+#engenharia #hidreletrica #itaipu #energia #eletricidade #engenhariacivil #engenhariaeletrica #brasil #curiosidades #ciencia
+
+FONTES
+- Itaipu Binacional: 20 unidades de 700 MW = 14.000 MW; barragem com altura máxima de 196 m (itaipu.gov.br)
+- EPE, Anuário Estatístico de Energia Elétrica 2026: a fonte hidráulica gerou 51,7% da eletricidade do Brasil em 2025
+
+O QUE É APROXIMADO
+- "mais de noventa por cento": eficiência típica de grandes turbinas modernas
+- "centenas de milhares de volts": linhas de transmissão de 230 kV a 765 kV no Brasil (Itaipu usa 500 kV e ±600 kV em corrente contínua)
+- "centenas de toneladas": rotor de grandes turbinas como as de Itaipu
+
+ROTEIRO (narração, cena por cena)
+- OBRA DE ENGENHARIA · COMO SE CRIA UMA HIDRELÉTRICA?: Como se cria uma usina hidrelétrica? Ela transforma a força de um rio em energia para milhões de casas.
+- O PROBLEMA · ENERGIA ESPALHADA: Primeiro, um problema: a energia do rio fica espalhada por quilômetros. A solução foi represar o rio, para a água ganhar altura.
+- PEÇA 1 · A BARRAGEM: A barragem é um muro gigante de concreto, ou de terra e pedra. Ela é mais grossa embaixo, porque a pressão da água aumenta com a profundidade.
+- PEÇA 2 · O CONDUTO FORÇADO: Lá embaixo, a água entra num tubo enorme, o conduto forçado. Descendo, ela ganha velocidade e força.
+- POR QUE MUDOU · DA RODA D'ÁGUA PARA A TURBINA: Antigamente, a água girava rodas de madeira, que perdiam muita energia. Então vieram as turbinas, com pás curvas que aproveitam muito mais a força da água.
+- PEÇA 3 · A TURBINA: A água empurra as pás e gira a turbina, que pode pesar centenas de toneladas. As grandes turbinas aproveitam mais de noventa por cento da energia da água.
+- PEÇA 4 · O GERADOR: A turbina gira um eixo, ligado ao gerador. Lá dentro, ímãs giram perto de bobinas de cobre, e esse movimento cria corrente elétrica.
+- PEÇA 5 · O TRANSFORMADOR: Para viajar longe, o transformador sobe a tensão para centenas de milhares de volts. Com tensão alta, a corrente é menor, e menos energia se perde nos fios.
+- POR QUE ALTERNADA · A CORRENTE ALTERNADA: É por isso que a rede usa corrente alternada: ela é fácil de transformar. Perto da sua casa, outro transformador baixa a tensão de novo.
+- PEÇA 6 · O VERTEDOURO: Quando chove demais, o vertedouro abre as comportas, e solta o excesso de água com segurança.
+- RECORDE · ITAIPU: Itaipu, entre o Brasil e o Paraguai, tem vinte geradores, e catorze mil megawatts de potência. A barragem chega a cento e noventa e seis metros de altura.
+- MONTAGEM · JUNTANDO TUDO: Junta a barragem, o conduto, a turbina, o gerador e as linhas de transmissão.
+- PRONTO · A HIDRELÉTRICA: E pronto: no Brasil, as hidrelétricas ainda geram mais da metade da eletricidade da sua tomada.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

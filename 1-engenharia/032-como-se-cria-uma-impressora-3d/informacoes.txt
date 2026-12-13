@@ -1,0 +1,49 @@
+Como se cria uma impressora 3D?
+Série: Engenharia  |  Duração: 1:57  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 032 - Como se cria uma impressora 3D.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Uma impressora 3D é uma "cola quente" de precisão: derrete um fio de plástico feito de milho e desenha o objeto camada por camada. 🖨️ De protótipo caro a fábrica de mesa.
+
+#engenharia #impressora3d #impressao3d #maker #tecnologia #ciencia #curiosidades #inovacao #invencoes #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como se cria uma impressora 3D?
+
+HASHTAGS (separadas)
+#engenharia #impressora3d #impressao3d #maker #tecnologia #ciencia #curiosidades #inovacao #invencoes #aprendanoinsta
+
+FONTES
+- ASME, linha do tempo da impressão 3D: Chuck Hull e a estereolitografia (pedido de patente em 1984, concedida em 1986)
+- Scott Crump patenteou a modelagem por deposição fundida (FDM) em 1989 (Stratasys)
+- TCT Magazine: a patente do FDM expirou em 2009 e as impressoras de mesa se popularizaram (projeto RepRap)
+
+O QUE É APROXIMADO
+- "duzentos graus": o PLA é extrudado entre ≈ 190 e 220 °C
+- "poucos anos depois": a patente do FDM é de 1989, cinco anos depois do pedido de Hull
+- "parte de foguete": empresas como a Relativity Space e a SpaceX imprimem peças de motores em metal (com outra técnica)
+
+ROTEIRO (narração, cena por cena)
+1. OBRA DE ENGENHARIA · COMO SE CRIA UMA IMPRESSORA 3D?: Como se cria uma impressora três dê? Ela constrói objetos de verdade, uma camada fininha de cada vez.
+2. O PROBLEMA · PROTÓTIPO DEMORADO: Primeiro, um problema: para testar uma peça nova, era preciso fazer um molde, ou esculpir num bloco. Um protótipo podia levar semanas.
+3. O PRIMEIRO · A RESINA DE 1984: Em mil novecentos e oitenta e quatro, o engenheiro Chuck Hull teve uma ideia: usar luz ultravioleta para endurecer resina líquida. Camada por camada, a peça subia de dentro do tanque.
+4. A IDEIA · FATIAR O OBJETO: O truque é fatiar o objeto no computador, em centenas de camadas. Um programa transforma cada fatia num caminho que a máquina vai seguir.
+5. A EVOLUÇÃO · O PLÁSTICO DERRETIDO: Poucos anos depois, veio outra ideia: derreter um fio de plástico, como uma cola quente de precisão. É esse tipo que a maioria das pessoas tem em casa.
+6. PEÇA 1 · O FILAMENTO: O material vem enrolado num carretel, como uma linha grossa de plástico. O mais comum é feito de milho, ou de cana-de-açúcar.
+7. PEÇA 2 · A EXTRUSORA: Uma engrenagem puxa o fio, e empurra ele para dentro de um bico de metal. Lá dentro, a duzentos graus, o plástico derrete e sai mais fino que um fio de macarrão.
+8. PEÇA 3 · OS MOTORES DE PASSO: Motores especiais giram em passinhos exatos, e movem o bico para a frente, para os lados e para cima. A precisão chega a uma fração de milímetro.
+9. PEÇA 4 · A MESA AQUECIDA: Embaixo, uma mesa aquecida segura a primeira camada. Sem ela, o plástico esfria rápido demais, encolhe, e a peça descola.
+10. POR QUE MUDOU · DE CARA PARA BARATA: Por décadas, essas máquinas custavam uma fortuna. Quando as patentes venceram, projetos abertos se espalharam, e o preço despencou.
+11. HOJE · PEÇAS DE TUDO: Hoje se imprime brinquedo, peça de carro, prótese e até parte de foguete.
+12. MONTAGEM · JUNTANDO TUDO: Junta a estrutura, os motores, a extrusora, a mesa aquecida e a placa que comanda tudo.
+13. PRONTO · A IMPRESSORA 3D: E pronto: uma fábrica do tamanho de uma caixa, que transforma um arquivo em objeto.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: escolha um quadro da primeira cena (tem o título grande) ou use o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

@@ -1,0 +1,53 @@
+Como funciona o Wi-Fi?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:16  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 046 - Como funciona o Wi-Fi.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+O roteador é uma rádio pequenininha dentro da sua casa 📶 Do Wi-Fi de 1997 (2 megabits) ao Wi-Fi 7: micro-ondas atrapalhando, paredes, senha fraca... e como resolveram cada problema. Onde fica o seu roteador?
+
+#engenharia #wifi #roteador #internet #tecnologia #wifi7 #curiosidades #ciencia #dicas #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona o Wi-Fi?
+
+HASHTAGS (separadas)
+#engenharia #wifi #roteador #internet #tecnologia #wifi7 #curiosidades #ciencia #dicas #aprendanoinsta
+
+FONTES
+- IEEE 802.11 (1997): até 2 Mbit/s na faixa de 2,4 GHz
+- Forno de micro-ondas opera em ≈2,45 GHz, mesma faixa do Wi-Fi 2,4 GHz (FCC / IEEE)
+- Wi-Fi 4 (802.11n) trouxe várias antenas (MIMO); Wi-Fi 5 (802.11ac) beamforming em 5 GHz (Wi-Fi Alliance)
+- Wi-Fi 6 (802.11ax): OFDMA divide o canal entre vários aparelhos (Wi-Fi Alliance)
+- WEP quebrada em minutos (ataques de 2001 a 2007); WPA2 (2004) e WPA3 (2018) (Wi-Fi Alliance)
+- Wi-Fi 7 (802.11be): 2,4 + 5 + 6 GHz com MLO, até 46 Gbit/s teóricos (MathWorks; H3C Wi-Fi 7 white paper)
+
+O QUE É APROXIMADO
+- "mais de vinte mil vezes": 46 Gbit/s ÷ 2 Mbit/s ≈ 23 mil
+- "quarenta gigabits": 46 Gbit/s é o máximo teórico; aparelhos reais ficam bem abaixo
+- A faixa de 6 GHz depende de cada país (no Brasil a Anatel liberou 5.925 a 7.125 MHz em 2021)
+- "mira o sinal" = beamforming; "roteadores em rede" = sistemas mesh
+
+ROTEIRO (narração, cena por cena)
+1. NO SEU DIA A DIA · COMO FUNCIONA O WI-FI?: Como funciona o roteador de uai-fai? Ele transforma a internet em ondas de rádio, que atravessam a sua casa sem nenhum fio.
+2. COMO FUNCIONA · UMA RÁDIO DENTRO DE CASA: O cabo da rua chega no roteador. Ele quebra os dados em pacotinhos e manda pelas antenas, como uma rádio bem pequena. O celular responde na mesma língua, e o roteador organiza quem fala com quem.
+3. A EVOLUÇÃO · O PRIMEIRO WI-FI: Em mil novecentos e noventa e sete, o primeiro padrão mandava só dois megabits por segundo. Mal dava para abrir uma página com foto.
+4. O PROBLEMA · O MICRO-ONDAS: O primeiro problema: a faixa de dois vírgula quatro gigahertz é a mesma do forno de micro-ondas. Liga o forno, e o sinal falha. A solução foi abrir uma segunda faixa, a de cinco gigahertz, mais livre e mais rápida.
+5. A SOLUÇÃO · VÁRIAS ANTENAS: Para ir mais rápido, o roteador ganhou várias antenas. Cada uma manda um pedaço diferente ao mesmo tempo, como várias pistas numa estrada.
+6. O PROBLEMA · AS PAREDES: Mas a onda perde força ao atravessar paredes, lajes e até o corpo das pessoas. A solução: o roteador mira o sinal no seu aparelho, e vários roteadores em rede cobrem a casa toda.
+7. O PROBLEMA · APARELHOS DEMAIS: Hoje uma casa tem celular, tevê, câmera e até lâmpada, todos disputando a vez. O uai-fai seis divide o canal em fatias e atende vários aparelhos no mesmo instante.
+8. SEGURANÇA · A SENHA: No começo, a proteção do uai-fai podia ser quebrada em minutos. Vieram proteções cada vez mais fortes. Hoje, cada dado viaja embaralhado, e só o seu aparelho consegue ler.
+9. HOJE · WI-FI 7: O uai-fai sete usa três faixas juntas, inclusive a nova de seis gigahertz. No papel, passa de quarenta gigabits por segundo, mais de vinte mil vezes o primeiro.
+10. O LIMITE · A VELOCIDADE DE VERDADE: Mas a velocidade de verdade depende da internet que chega na sua casa e da distância até o roteador.
+11. DICA · ONDE COLOCAR: Deixe o roteador no alto, no meio da casa, longe do micro-ondas e de paredes grossas. E atualize o aparelho: as fábricas mandam correções de segurança, como no celular.
+12. JUNTANDO TUDO · JUNTANDO TUDO: Junta as antenas, as faixas de rádio, o chip que organiza a fila e a senha que embaralha tudo.
+13. PRONTO · INTERNET NO AR: E pronto: a internet flutuando pelo ar da sua casa.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

@@ -1,0 +1,57 @@
+Como a internet atravessa o oceano?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:22  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 048 - Como a internet atravessa o oceano.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Quase toda a internet entre continentes passa por cabos no fundo do mar, da grossura de uma mangueira 🌊 Do telégrafo de 1858 que queimou até a fibra de hoje, e quem são os verdadeiros vilões (spoiler: não é o tubarão). Sabia disso?
+
+#engenharia #internet #cabosubmarino #fibraoptica #oceano #telecom #curiosidades #ciencia #tecnologia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+A internet no fundo do mar  (título no vídeo e na capa; título do post: Como a internet atravessa o oceano?)
+
+HASHTAGS (separadas)
+#engenharia #internet #cabosubmarino #fibraoptica #oceano #telecom #curiosidades #ciencia #tecnologia #aprendanoinsta
+
+FONTES
+- ICPC (International Cable Protection Committee): ≈500 sistemas, ≈1,7–1,8 milhão de km; 150–200 falhas por ano, 70–80% por pesca e âncoras
+- APNIC Blog (out/2026): cabo de águas profundas com ≈20 mm, sem armadura; 86% das falhas ligadas a pesca/âncora
+- BBC Future (2024): tubarão como causa é "lenda urbana"; reparo por navios especializados
+- ETHW / IEEE Spectrum: cabo de 1858 falhou em menos de um mês após pulsos de até 2.000 V; Great Eastern lançou o cabo de 1866
+- ETHW Milestone TAT-8: primeira fibra óptica transatlântica, 14/12/1988, 40 mil ligações
+- Gov.br/MCTI (2021): EllaLink, 6 mil km entre Fortaleza e Sines (Portugal)
+- JRC/Comissão Europeia (2025): ≈99% do tráfego intercontinental passa por cabos submarinos
+
+O QUE É APROXIMADO
+- "a cada cerca de oitenta quilômetros": repetidores ficam tipicamente a 50–100 km
+- "mais de cem terabits": cabos novos vão de ≈100 a ≈250 Tbit/s
+- "cerca de duzentos rompimentos": 150–200 por ano, conforme a fonte
+- "mais de um milhão de quilômetros": estimativas de 1,4 a 1,8 milhão de km; 40 voltas ≈ 1,6 milhão de km
+- "menos de um mês": o cabo de 1858 funcionou de 5/16 de agosto até o início de setembro
+
+ROTEIRO (narração, cena por cena)
+1. NO SEU DIA A DIA · A INTERNET NO FUNDO DO MAR: Como a internet atravessa o oceano? Não é por satélite: quase tudo passa por cabos no fundo do mar, da grossura de uma mangueira.
+2. COMO FUNCIONA · POR DENTRO DO CABO: Dentro, tem fios de vidro mais finos que um cabelo, que levam a internet em pulsos de luz. Em volta, um tubo de cobre leva energia, e camadas de plástico protegem tudo.
+3. COMO FUNCIONA · OS REPETIDORES: A luz vai enfraquecendo pelo caminho. A cada cerca de oitenta quilômetros, um repetidor dá força de novo ao sinal.
+4. A EVOLUÇÃO · O PRIMEIRO CABO: O primeiro cabo pelo oceano Atlântico foi em mil oitocentos e cinquenta e oito, para o telégrafo. Durou menos de um mês: aumentaram demais a voltagem para o sinal chegar, e o isolamento queimou.
+5. A SOLUÇÃO · O NAVIO GIGANTE: A solução veio com isolamento melhor e aparelhos sensíveis, que liam sinais fraquinhos. Em mil oitocentos e sessenta e seis, um navio gigante lançou um cabo que funcionou de verdade.
+6. A EVOLUÇÃO · CHEGA A FIBRA ÓPTICA: Em mil novecentos e oitenta e oito, o primeiro cabo de fibra óptica cruzou o Atlântico. Ele levava quarenta mil ligações ao mesmo tempo.
+7. HOJE · CORES DE LUZ: Hoje, cada fio leva dezenas de cores de luz juntas, e cada cor é um canal. Um cabo moderno passa de cem terabits por segundo.
+8. COMO FUNCIONA · COMO SE INSTALA: Para instalar, um navio carrega milhares de quilômetros de cabo enrolado e vai soltando devagar. Perto da praia, um arado puxado pelo navio enterra o cabo no fundo.
+9. O PROBLEMA · O INIMIGO: O maior inimigo não é o tubarão: são as redes de pesca e as âncoras dos navios. Por ano, acontecem cerca de duzentos rompimentos no mundo.
+10. A SOLUÇÃO · ARMADURA DE AÇO: Perto da costa, o cabo ganha armadura de aço e fica enterrado. No fundo do oceano, longe da pesca, ele fica solto no chão, fininho.
+11. MANUTENÇÃO · O CONSERTO: Quando rompe, um navio de reparo puxa o cabo com um gancho e emenda a fibra a bordo. Enquanto isso, a internet desvia por outros cabos, e quase ninguém percebe.
+12. HOJE · FORTALEZA: Fortaleza é um dos maiores pontos de chegada de cabos da América do Sul. Um deles vai direto até Portugal, com seis mil quilômetros.
+13. HOJE · VOLTAS NA TERRA: Somando todos, são mais de um milhão de quilômetros de cabo: dá mais de quarenta voltas na Terra.
+14. JUNTANDO TUDO · JUNTANDO TUDO: Junta as fibras de vidro, o cobre da energia, os repetidores, a armadura e o navio que lança.
+15. PRONTO · PELO FUNDO DO MAR: E pronto: aquele vídeo do outro lado do mundo veio pelo fundo do mar.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

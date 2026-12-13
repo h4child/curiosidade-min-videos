@@ -1,0 +1,55 @@
+Como funciona a antena 5G?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:23  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 047 - Como funciona a antena 5G.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+A antena 5G não é uma antena só: é um painel com dezenas delas, mirando em cada celular 📡 E no Brasil teve até troca de parabólica de graça para o 5G chegar. O seu celular já pega 5G?
+
+#engenharia #5g #telecom #antena #celular #internet #curiosidades #ciencia #tecnologia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona a antena 5G?
+
+HASHTAGS (separadas)
+#engenharia #5g #telecom #antena #celular #internet #curiosidades #ciencia #tecnologia #aprendanoinsta
+
+FONTES
+- Ministério das Comunicações (06/07/2022): Brasília foi a primeira capital com 5G standalone na faixa de 3,5 GHz
+- Ministério das Comunicações (06/10/2022): 5G ativado em todas as capitais
+- Anatel (02/12/2024): faixa de 3,5 GHz liberada em todos os municípios; mais de 4,3 milhões de kits de parabólica digital instalados pela EAF (Siga Antenado)
+- Anatel/Gaispi: interferência entre 5G (3,3–3,7 GHz) e a recepção de TV por parabólica na banda C
+- 3GPP: massive MIMO e beamforming no 5G NR; modos de economia de energia das estações
+- Lei 11.934/2009 e Anatel: limites de exposição a campos eletromagnéticos (base ICNIRP)
+
+O QUE É APROXIMADO
+- "dezenas de antenas": painéis comuns têm 32 ou 64 elementos ativos (às vezes mais)
+- "anos oitenta": 1ª geração comercial no mundo a partir de 1979–1983 (no Brasil, 1990)
+- "três meses": de 6 de julho a 6 de outubro de 2022
+- "poucos milésimos de segundo": latência típica do 5G standalone fica entre alguns e dezenas de ms
+- "milhões de famílias": mais de 4,3 milhões de kits até dez/2024
+
+ROTEIRO (narração, cena por cena)
+1. NO SEU DIA A DIA · COMO FUNCIONA A ANTENA 5G?: Como funciona uma antena cinco gê? Ela não é uma antena só: é um painel com dezenas de antenas pequenininhas, que miram em cada celular.
+2. COMO FUNCIONA · A CIDADE EM COLMEIA: A cidade é dividida em células, como uma colmeia. Cada torre cuida de um pedaço. Quando você anda, o celular passa de uma torre para outra sem cair a ligação.
+3. A EVOLUÇÃO · A PRIMEIRA GERAÇÃO: A primeira geração, nos anos oitenta, era só voz, e o sinal era analógico. Quem tivesse o rádio certo conseguia ouvir a conversa dos outros.
+4. A EVOLUÇÃO · 2G, 3G, 4G: A segunda geração virou digital: trouxe a mensagem de texto e embaralhou a voz. A terceira trouxe a internet no celular, e a quarta deixou rápido o bastante para vídeo.
+5. O PROBLEMA · FALTA ESPAÇO NO AR: O problema: cada vez mais gente conectada, e o ar tem um número limitado de frequências. A solução foi subir para frequências mais altas, com mais espaço livre. No Brasil, o cinco gê usa principalmente três vírgula cinco gigahertz.
+6. O PROBLEMA · ALCANCE MENOR: Só que onda mais alta vai menos longe e atravessa menos paredes. Por isso o cinco gê precisa de muito mais antenas, inclusive pequenas, em postes e fachadas.
+7. A SOLUÇÃO · FEIXES: E em vez de espalhar sinal para todo lado, o painel forma feixes. Cada feixe segue um celular, e vários usam a mesma frequência ao mesmo tempo, sem se atrapalhar.
+8. O PROBLEMA · AS PARABÓLICAS: No Brasil, teve um problema curioso: essa faixa ficava colada no sinal das antenas parabólicas. Para não atrapalhar a tevê, milhões de famílias receberam de graça uma parabólica nova.
+9. A EVOLUÇÃO · CHEGADA NO BRASIL: O cinco gê chegou primeiro em Brasília, em julho de dois mil e vinte e dois. Em três meses, já estava em todas as capitais.
+10. HOJE · RESPOSTA RÁPIDA: Além de rápido, ele responde rápido: a resposta pode levar poucos milésimos de segundo. Isso ajuda fábricas, robôs e máquinas controladas a distância.
+11. MANUTENÇÃO · A CONTA DE LUZ: Tanta antena gasta muita energia. As novas dormem nas horas vazias, como de madrugada, e acordam quando alguém precisa.
+12. SEGURANÇA · E A SAÚDE?: E a saúde? São ondas de rádio, do mesmo tipo da tevê, e a potência tem limites fixados por lei.
+13. JUNTANDO TUDO · JUNTANDO TUDO: Junta o painel de antenas, os feixes, as torres em colmeia, a fibra óptica por baixo e o celular.
+14. PRONTO · A REDE INVISÍVEL: E pronto: uma rede invisível, que segue você pela cidade.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

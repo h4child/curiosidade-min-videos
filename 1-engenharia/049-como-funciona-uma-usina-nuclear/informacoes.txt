@@ -1,0 +1,56 @@
+Como funciona uma usina nuclear?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:18  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 049 - Como funciona uma usina nuclear.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+Uma pastilha de urânio do tamanho da ponta do dedo libera tanta energia quanto uma tonelada de carvão ☢️⚡ Mas o que a engenharia aprendeu com cada acidente? Barras que caem sozinhas, cúpulas de concreto, geradores extras... Você teria medo de morar perto de uma?
+
+#engenharia #energianuclear #usinanuclear #angra #energia #ciencia #curiosidades #fisica #tecnologia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como funciona uma usina nuclear?
+
+HASHTAGS (separadas)
+#engenharia #energianuclear #usinanuclear #angra #energia #ciencia #curiosidades #fisica #tecnologia #aprendanoinsta
+
+FONTES
+- Angra 2 (1.350 MW), reator de água pressurizada (PWR), em operação desde 2001 (Eletronuclear)
+- Uma pastilha de combustível de urânio equivale a cerca de uma tonelada de carvão (Nuclear Energy Institute)
+- Three Mile Island, EUA, 1979: válvula de alívio travada aberta, fusão parcial do núcleo; mudanças em treinamento e salas de controle (U.S. NRC, "Backgrounder on the Three Mile Island Accident")
+- Chernobil, 1986: reator RBMK sem prédio de contenção completo como o dos PWR ocidentais (IAEA; World Nuclear Association)
+- Fukushima Daiichi, 2011: tsunami inundou os geradores a diesel e cortou o resfriamento; depois vieram geradores móveis, muros mais altos e sistemas passivos (IAEA; World Nuclear Association)
+- Combustível usado: piscinas e depois armazenamento a seco em cilindros de aço e concreto (U.S. NRC)
+- Angra 3: obras iniciadas nos anos 1980, ainda não concluídas (Eletronuclear)
+- Reatores pequenos e modulares (SMR) (IAEA)
+
+O QUE É APROXIMADO
+- "uma tonelada de carvão" é a comparação usual; varia com o tipo de carvão e o enriquecimento
+- "mais ou menos uma vez por ano": Angra para para recarga a cada cerca de 12 a 14 meses
+- A contenção de Angra 2 é uma esfera de aço dentro de um prédio de concreto armado; o desenho varia por usina
+- "o reator nem tinha um prédio de contenção completo" resume o RBMK; o tema tem nuances técnicas
+- Status de Angra 3 conferido em dezembro de 2026
+
+ROTEIRO (narração, cena por cena)
+1. ENGENHARIA DE HOJE: Como funciona uma usina nuclear? Ela ferve água com o calor de átomos que se partem, e precisa fazer isso sem nunca perder o controle.
+2. COMO É HOJE: Hoje, a maioria usa um reator de água pressurizada, como Angra dois, no Rio de Janeiro. O calor do reator esquenta a água, que gera vapor, que gira uma turbina, como numa usina a carvão.
+3. O COMBUSTÍVEL: O combustível são pastilhas de urânio do tamanho da ponta de um dedo. Uma só pastilha libera tanta energia quanto uma tonelada de carvão.
+4. O PROBLEMA: O primeiro problema é controlar a reação em cadeia. A solução são barras de controle, que absorvem nêutrons. Se algo falha, elas caem sozinhas, pela gravidade.
+5. ACIDENTE, 1979: Em mil novecentos e setenta e nove, nos Estados Unidos, uma válvula travou aberta e parte do núcleo derreteu. A contenção segurou quase toda a radiação, mas o mundo mudou o treinamento e as salas de controle.
+6. A SOLUÇÃO: Em Chernobil, em mil novecentos e oitenta e seis, o reator nem tinha um prédio de contenção completo. Hoje, o reator fica dentro de uma esfera de aço, coberta por uma cúpula grossa de concreto armado.
+7. ACIDENTE, 2011: Em Fukushima, em dois mil e onze, o tsunami desligou os geradores que mantinham a água circulando. Desde então, as usinas ganharam geradores extras, muros mais altos e sistemas que resfriam sem precisar de energia.
+8. PEÇA ESSENCIAL: E tem a água fria, que transforma o vapor de volta em líquido. Angra usa a água do mar. Outras usinas usam aquelas torres enormes, de onde sai só vapor de água.
+9. O LIXO: O combustível usado continua quente e radioativo por muito tempo. Primeiro ele esfria por anos numa piscina, depois vai para cilindros de aço e concreto.
+10. MANUTENÇÃO: Mais ou menos uma vez por ano, a usina desliga para trocar parte do combustível e revisar tudo, peça por peça.
+11. O DESAFIO: O problema mais difícil hoje é o custo. Angra três começou a ser construída nos anos oitenta, e até hoje não ficou pronta.
+12. A EVOLUÇÃO: Por isso, a aposta agora são reatores pequenos, feitos em fábrica, como peças em série.
+13. RESUMO: No fundo, uma usina nuclear é uma chaleira gigante, só que muito, muito bem vigiada.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

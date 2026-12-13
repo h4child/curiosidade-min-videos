@@ -1,0 +1,54 @@
+Como funciona o tratamento de água?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:56  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 051 - Como funciona o tratamento de água.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+A maior estação de tratamento de água do mundo fica no Brasil 💧 E cada etapa dela nasceu para resolver um problema: cólera, parasitas, gosto de terra... Você sabia que a água passa por tudo isso até chegar na torneira?
+
+#engenharia #agua #saneamento #tratamentodeagua #guandu #riodejaneiro #curiosidades #ciencia #saude #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como a água do rio vira água da torneira?  (título no vídeo e na capa; título do post: Como funciona o tratamento de água?)
+
+HASHTAGS (separadas)
+#engenharia #agua #saneamento #tratamentodeagua #guandu #riodejaneiro #curiosidades #ciencia #saude #aprendanoinsta
+
+FONTES
+- ETA Guandu (Cedae/RJ): maior estação de tratamento de água do mundo em produção contínua (Guinness, 2007), cerca de 43 mil litros por segundo (Cedae)
+- Coagulação com sulfato de alumínio, floculação, decantação e filtração em areia e cascalho (Funasa; manuais de tratamento de água)
+- Cloração contínua da água a partir de 1908 (Jersey City, EUA) e queda das doenças de veiculação hídrica (CDC, "History of Drinking Water Treatment")
+- Subprodutos da cloração (trialometanos) identificados nos anos 1970 (U.S. EPA)
+- Surto de Cryptosporidium em Milwaukee, 1993: cerca de 403 mil pessoas doentes (CDC; NEJM, MacKenzie et al., 1994)
+- Crise da geosmina no Guandu, 2020, e uso de carvão ativado (Cedae; G1)
+- Fluoretação da água para prevenir cáries (Ministério da Saúde)
+
+O QUE É APROXIMADO
+- "mais de quarenta mil litros por segundo": a Cedae cita cerca de 43 mil L/s
+- "de tempos em tempos": a frequência de lavagem dos filtros varia por estação
+- A geosmina é produzida por cianobactérias, chamadas no vídeo de "algas"
+- Nem toda estação usa ultravioleta; o vídeo mostra a tendência após 1993
+
+ROTEIRO (narração, cena por cena)
+1. ENGENHARIA DE HOJE: Como a água do rio vira água da torneira? Ela passa por várias etapas, e cada uma surgiu para resolver um problema.
+2. COMO É HOJE: A maior estação de tratamento do mundo fica no Rio de Janeiro: a do Guandu. Ela trata mais de quarenta mil litros de água por segundo.
+3. ETAPA 1: Tudo começa na captação, onde grades seguram galhos, lixo e peixes.
+4. ETAPA 2: A sujeira mais fina não afunda sozinha. Então se mistura um produto, como o sulfato de alumínio, que junta as partículas em flocos.
+5. ETAPA 3: Os flocos ficam pesados e vão para o fundo de tanques enormes.
+6. ETAPA 4: Depois, a água atravessa camadas de areia e cascalho, que seguram o que sobrou. De tempos em tempos, os filtros são lavados de baixo para cima.
+7. O PROBLEMA: Mas a água limpa ainda podia ter micróbios, e a cólera matava muita gente. A solução foi o cloro. No começo do século vinte, ele derrubou as mortes por doenças da água.
+8. NOVO PROBLEMA: Décadas depois, descobriram que o cloro reage com restos de folhas e forma outras substâncias. Por isso, hoje se controla a dose, e se tira o máximo de sujeira antes.
+9. NOVO PROBLEMA: Em mil novecentos e noventa e três, um parasita resistente ao cloro deixou mais de quatrocentas mil pessoas doentes nos Estados Unidos. Muitas estações passaram a usar também luz ultravioleta e filtros mais finos.
+10. NO BRASIL: Em dois mil e vinte, a água do Guandu chegou às casas com gosto e cheiro de terra, por causa de algas. A resposta foi o carvão ativado, que segura esse tipo de substância.
+11. CONTROLE: Laboratórios testam a água o dia inteiro: cloro, acidez, cor e bactérias. E ainda se acrescenta flúor, para proteger os dentes.
+12. JUNTANDO TUDO: Captação, flocos, decantação, filtros, cloro e controle.
+13. PRONTO: E pronto: água de rio, transformada em água que você pode beber.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

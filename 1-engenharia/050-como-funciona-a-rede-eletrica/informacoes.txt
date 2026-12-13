@@ -1,0 +1,55 @@
+Como funciona a rede elétrica?
+Série: Engenharia (como funciona hoje)  |  Duração: 2:12  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 050 - Como funciona a rede elétrica.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+(copie a legenda e as hashtags logo abaixo, até o próximo título)
+------------------------------
+A energia da sua tomada pode ter vindo de uma usina a mais de 2.000 km ⚡ Transformadores, torres de 500 mil volts e um equilíbrio que precisa acontecer a cada segundo. Você lembra do apagão de 2023?
+
+#engenharia #energiaeletrica #eletricidade #engenhariaeletrica #apagao #energia #curiosidades #ciencia #tecnologia #aprendanoinsta
+------------------------------
+
+TÍTULO / TEXTO DA CAPA
+Como a energia chega na tomada?  (título no vídeo e na capa; título do post: Como funciona a rede elétrica?)
+
+HASHTAGS (separadas)
+#engenharia #energiaeletrica #eletricidade #engenhariaeletrica #apagao #energia #curiosidades #ciencia #tecnologia #aprendanoinsta
+
+FONTES
+- Sistema Interligado Nacional (SIN), operado pelo ONS (ons.org.br)
+- Corrente contínua x alternada e o transformador no fim do século 19 (Edison x Westinghouse/Tesla) (U.S. Department of Energy, "The War of the Currents")
+- Linhas de 500 kV e 800 kV no Brasil (ONS; ANEEL)
+- Transformadores de potência imersos em óleo isolante (ABB/Hitachi Energy; literatura técnica)
+- Frequência da rede brasileira: 60 Hz (ONS)
+- Apagão de 15/8/2023: falha numa linha no Ceará, desligamento em 25 estados e no DF (ONS; Agência Brasil)
+- Linhas de corrente contínua de ±800 kV de Belo Monte (PA) até MG e RJ, com cerca de 2.100 e 2.500 km (ANEEL; State Grid Brazil)
+- Manutenção em linha viva com helicóptero (concessionárias de transmissão)
+
+O QUE É APROXIMADO
+- "quase todo o Brasil": em 2023 o apagão atingiu 25 estados e o DF, mas só parte das cargas de cada um
+- "a rede não guarda energia" é simplificação: há baterias e usinas reversíveis, mas em escala pequena
+- "num piscar de olhos": a energia se propaga quase na velocidade da luz
+- "mais de quinhentos mil volts": vale para as maiores linhas (500 e 800 kV)
+
+ROTEIRO (narração, cena por cena)
+1. ENGENHARIA DE HOJE: Como a energia chega até a sua tomada? Ela viaja centenas de quilômetros, e tudo precisa ficar equilibrado a cada segundo.
+2. COMO É HOJE: Hoje, quase todo o Brasil está ligado numa rede só, o Sistema Interligado Nacional. Uma usina no Norte pode acender lâmpadas no Sul.
+3. O PROBLEMA: No começo, as cidades usavam corrente contínua, em baixa tensão, e ela perdia força rápido nos fios. Era preciso uma usina a cada poucos quarteirões.
+4. A SOLUÇÃO: A solução foi a corrente alternada e o transformador. Ele sobe a tensão para a energia viajar longe com pouca perda, e depois abaixa para ela entrar na sua casa.
+5. AS TORRES: Nas maiores linhas, a tensão passa de quinhentos mil volts. Os fios ficam pendurados em isoladores e longe uns dos outros, porque a eletricidade poderia saltar pelo ar.
+6. SUBESTAÇÃO: Nas subestações, transformadores do tamanho de uma casa abaixam a tensão em etapas. Eles ficam mergulhados em óleo, que isola e resfria tudo por dentro.
+7. O PROBLEMA: A rede não guarda energia: as usinas precisam gerar exatamente o que todo mundo está gastando agora. Se o equilíbrio falha, a frequência de sessenta hertz muda, e as proteções desligam tudo.
+8. APAGÃO, 2023: Foi assim em agosto de dois mil e vinte e três: uma falha no Ceará virou um apagão em quase todo o Brasil. A rede se desliga em pedaços para proteger as máquinas, e depois é religada aos poucos.
+9. A EVOLUÇÃO: Para distâncias enormes, a corrente contínua voltou, agora em altíssima tensão. A energia de Belo Monte, no Pará, viaja assim mais de dois mil quilômetros até o Sudeste.
+10. CONTROLE: Num centro de operação, pessoas e computadores vigiam a rede inteira, minuto a minuto.
+11. MANUTENÇÃO: Muitas vezes, o conserto é feito com a linha ligada, por eletricistas que chegam de helicóptero, com roupas especiais.
+12. O DESAFIO: O desafio agora é o sol e o vento, que mudam ao longo do dia. Por isso, a rede está ganhando baterias gigantes e medidores inteligentes.
+13. RESUMO: Da usina até a tomada, num piscar de olhos.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo (não precisa adicionar música).
+- Capa: use o capa.jpg desta pasta (quadro da primeira cena, com o título grande) ou o texto da capa acima.
+- Se quiser, cole as fontes no primeiro comentário para dar credibilidade.
+- Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

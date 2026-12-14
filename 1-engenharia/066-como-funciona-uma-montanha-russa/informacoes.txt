@@ -1,0 +1,49 @@
+Como funciona uma montanha-russa?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:55  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 066 - Como funciona uma montanha-russa.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+O carrinho da montanha-russa NÃO tem motor 🎢 Depois da subida, quem faz quase tudo é a gravidade. Rodas por baixo do trilho, loop em forma de gota, freios de ímã e um trem por trecho: a engenharia por trás do grito. Você vai na primeira fila ou na última?
+
+#engenharia #montanharussa #parquedediversoes #fisica #rollercoaster #curiosidades #ciencia #seguranca #adrenalina #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #montanharussa #parquedediversoes #fisica #rollercoaster #curiosidades #ciencia #seguranca #adrenalina #aprendanoinsta
+
+FONTES
+- Rodas por baixo do trilho (upstop/underfriction wheels): patente de John A. Miller, cerca de 1919 (ACE; Britannica)
+- Flip Flap Railway (Coney Island, 1895): loop circular com forças muito altas, que machucavam passageiros (Coney Island History Project)
+- Revolution (Six Flags Magic Mountain, 1976): primeiro loop vertical moderno, em forma de clotoide/gota (Six Flags; Werner Stengel)
+- Matterhorn Bobsleds (Disneyland, 1959): primeira montanha-russa com trilho tubular de aço (Disney; ACE)
+- Formula Rossa (Abu Dhabi, 2010): lançamento hidráulico de 0 a 240 km/h em cerca de 4,9 s (Ferrari World)
+- Freios magnéticos por correntes parasitas e sistema de blocos (uma composição por trecho) (ASTM F2291)
+
+O QUE É APROXIMADO
+- "Motores lançam o trem": a Formula Rossa usa lançamento hidráulico; outras usam motores lineares magnéticos (LSM/LIM)
+- "Sem energia": o freio magnético de ímãs permanentes não precisa de energia para frear, mas o sistema de controle precisa
+- Os medidores de força G do vídeo são ilustrativos
+- Os loops do desenho são estilizados
+
+ROTEIRO (narração, cena por cena)
+- **OBRAS E MÁQUINAS · COMO FUNCIONA UMA MONTANHA-RUSSA?**: Como funciona uma montanha-russa? O carrinho não tem motor. Quem faz quase tudo é a gravidade.
+- **COMO FUNCIONA · A SUBIDA**: Primeiro, uma corrente puxa o trem até o ponto mais alto. Lá em cima, ele guarda energia. Na descida, essa energia vira velocidade.
+- **A EVOLUÇÃO · O LANÇAMENTO**: Nas mais modernas, nem tem subida lenta. Motores lançam o trem como uma catapulta. A mais rápida do mundo vai de zero a duzentos e quarenta quilômetros por hora em menos de cinco segundos.
+- **O PROBLEMA · SAIR DO TRILHO**: Um problema antigo: nas descidas e curvas, o carrinho podia levantar do trilho. A solução foram rodas por baixo do trilho, que abraçam o trem. Ele não tem como voar.
+- **O PROBLEMA · O LOOP REDONDO**: Os primeiros loops eram redondos, e a força machucava o pescoço dos passageiros. Hoje, o loop tem forma de gota: apertado em cima e suave na entrada.
+- **A SOLUÇÃO · TRILHO DE AÇO**: Os trilhos de madeira chacoalhavam muito. Com tubos de aço, a curva fica lisa, e o trem pode virar de cabeça para baixo.
+- **SEGURANÇA · FREIO DE ÍMÃ**: E para parar? Muitas usam freios magnéticos. Ímãs passam perto de uma lâmina de metal e seguram o trem, sem encostar e mesmo sem energia.
+- **SEGURANÇA · UM TREM POR TRECHO**: O trilho é dividido em trechos, e só um trem pode estar em cada trecho. Se um sensor não confirma que o trecho da frente está livre, o trem fica parado.
+- **SEGURANÇA · AS TRAVAS**: As travas dos assentos são conferidas por sensores e por funcionários antes de cada partida.
+- **MANUTENÇÃO · ANTES DE ABRIR**: Toda manhã, técnicos inspecionam o trilho, e o trem roda vazio algumas vezes. Rodas e peças são trocadas pelo desgaste, muito antes de quebrar.
+- **O LIMITE · O LIMITE É O CORPO**: E existe um limite: o corpo humano. A força é calculada para nunca passar do que a gente aguenta.
+- **JUNTANDO TUDO · JUNTANDO TUDO**: Junta a subida, a gravidade, as rodas, o loop em gota e os freios de ímã.
+- **PRONTO · A MONTANHA-RUSSA**: E pronto: subir devagar para descer gritando.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

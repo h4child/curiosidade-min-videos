@@ -1,0 +1,48 @@
+Como funciona uma câmera digital?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:58  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 061 - Como funciona uma câmera digital.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+A primeira câmera digital fazia fotos de 0,01 megapixel e levava 23 segundos para gravar cada uma 📷 Hoje o celular junta várias fotos em um piscar de olhos. Sensor, filtro de cores, foco, estabilização: como a luz vira número.
+
+#engenharia #camera #fotografia #celular #tecnologia #sensor #curiosidades #ciencia #foto #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #camera #fotografia #celular #tecnologia #sensor #curiosidades #ciencia #foto #aprendanoinsta
+
+FONTES
+- Primeira câmera digital (Steven Sasson, Kodak, 1975): 0,01 megapixel, 23 segundos para gravar numa fita cassete (IEEE Spectrum, spectrum.ieee.org/first-digital-camera-history)
+- Filtro de Bayer: metade dos pixels verdes, um quarto vermelhos e um quarto azuis (Bryce Bayer, Kodak, 1976)
+- Sensores CMOS com iluminação traseira (BSI) melhoram a captação de luz (Sony Semiconductor)
+- Foco automático por detecção de fase com pixels dedicados (Canon Dual Pixel AF)
+- Fotografia computacional: empilhamento de várias fotos (ex.: HDR+ do Google)
+
+O QUE É APROXIMADO
+- "milhões de quadradinhos": sensores comuns têm de 12 a 50 milhões de pixels ou mais
+- "o processador calcula as cores que faltam": a interpolação (demosaico) estima 2 das 3 cores em cada pixel
+- "pixels que funcionam como um par de olhos": simplificação da detecção de fase
+- O sensor de hoje (CMOS) substituiu em boa parte o CCD das primeiras câmeras
+
+ROTEIRO (narração, cena por cena)
+- **COMO FUNCIONA · UMA CÂMERA DIGITAL**: Como funciona uma câmera digital? No fundo, ela faz uma coisa só: transforma luz em números.
+- **PEÇA 1 · A LENTE**: Primeiro, a lente junta a luz e forma uma imagem pequenininha, de cabeça para baixo, em cima do sensor.
+- **PEÇA 2 · O SENSOR**: O sensor é um chip com milhões de quadradinhos, os pixels. Cada um funciona como um balde de luz: quanto mais luz cai, mais carga elétrica ele junta.
+- **O PROBLEMA · E A COR?**: Problema: o pixel só mede quanta luz chegou, não a cor. Solução: um filtro em cima de cada pixel deixa passar só vermelho, verde ou azul, e o processador calcula as cores que faltam.
+- **A EVOLUÇÃO · DE 0,01 MP AO CELULAR**: E como foi evoluindo? Em mil novecentos e setenta e cinco, a primeira câmera digital fazia fotos de um centésimo de megapixel e levava vinte e três segundos para gravar cada uma. O sensor de hoje lê cada pixel ali mesmo, gasta pouca bateria e coube no celular.
+- **O PROBLEMA · O CHIADO NO ESCURO**: Outro problema: no escuro, o balde recebe pouca luz e aparece o chiado, aquele granulado. As soluções foram pixels maiores, sensores com a fiação por trás, para não fazer sombra, e juntar várias fotos numa só.
+- **PEÇA 3 · O FOCO**: E o foco? Pixels especiais funcionam como um par de olhos e medem se a imagem está borrada. Um motorzinho move a lente até tudo ficar nítido.
+- **A SOLUÇÃO · A MÃO TREMENDO**: Mão tremendo borra a foto. A estabilização mexe a lente ou o próprio sensor para o lado contrário do tremor, o tempo todo.
+- **PEÇA 4 · DEPOIS DO CLIQUE**: Depois do clique, um processador acerta as cores, tira o chiado e comprime a foto num arquivo bem menor.
+- **NO SEU BOLSO · A CÂMERA DO CELULAR**: No celular, a lente é minúscula. Por isso ele tira várias fotos num piscar de olhos e junta todas com programas. Isso se chama fotografia computacional.
+- **CUSTO E LIMITES · O LIMITE É A FÍSICA**: O limite é a física: pixel pequeno pega pouca luz. Por isso as câmeras profissionais ainda têm sensores bem maiores e lentes de vidro que custam caro.
+- **MONTAGEM · JUNTANDO TUDO**: Junta a lente, o motor de foco, o filtro de cores, o sensor e o processador.
+- **PRONTO · A CÂMERA**: E pronto: um chip que conta a luz, milhões de vezes, a cada clique.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

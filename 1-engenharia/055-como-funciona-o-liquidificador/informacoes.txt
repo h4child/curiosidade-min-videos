@@ -1,0 +1,49 @@
+Como funciona o liquidificador?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:54  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 055 - Como funciona o liquidificador.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Sabe aquela peça de plástico entre o motor e o copo? Em muitos liquidificadores ela é feita pra QUEBRAR primeiro 🌀 Assim salva o motor. Bolha de ar na vitamina, copo com cantos, botão pulsar e o perigo do líquido quente: a engenharia do furacão da sua cozinha.
+
+#engenharia #liquidificador #cozinha #vitamina #eletrodomesticos #curiosidades #ciencia #dicasdecozinha #tecnologia #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #liquidificador #cozinha #vitamina #eletrodomesticos #curiosidades #ciencia #dicasdecozinha #tecnologia #aprendanoinsta
+
+FONTES
+- Motores universais (com escovas) giram acima de 20 mil rpm sem carga (literatura técnica de pequenos eletrodomésticos)
+- Bolha de ar em volta da lâmina (cavitação) e o uso de socador ou pulsar (Blendtec, "Anatomy of a Blender"; Vitamix)
+- Acoplamento (drive socket) como peça de desgaste que protege o motor (Vitamix, "Drive Socket Kit")
+- Líquido quente no liquidificador: encher até a metade e deixar saída para o vapor (Vitamix; manuais de fabricantes)
+- Copos de plástico sem bisfenol A (BPA), como o copoliéster Tritan (fabricantes)
+
+O QUE É APROXIMADO
+- "vinte mil rotações": a rotação sem carga varia entre modelos (de 15 mil a mais de 30 mil rpm)
+- "em muitos modelos": nem todo liquidificador tem acoplamento feito para ceder
+- "mais de mil watts": modelos profissionais vão de 1.000 a cerca de 1.500 W (cerca de 2 cv)
+- Nem todo liquidificador tem trava do copo; é comum nos modelos de maior potência
+
+ROTEIRO (narração, cena por cena)
+- **COMO FUNCIONA · O LIQUIDIFICADOR**: Como funciona um liquidificador? É um motor que gira uma faca a milhares de rotações por minuto, dentro de um copo feito para criar um redemoinho.
+- **POR DENTRO · BASE E COPO**: Na base fica o motor. Em cima, o copo com a faca, ligados por um encaixe dentado.
+- **O MOTOR · PEQUENO E RÁPIDO**: O motor mais comum é o universal, com escovas de carvão. Ele é pequeno, barato e muito rápido: sem carga, passa de vinte mil rotações por minuto.
+- **A FACA · LÂMINAS TORTAS**: As lâminas não ficam todas retas: umas apontam para cima, outras para baixo.
+- **O PROBLEMA · A BOLHA DE AR**: Com misturas grossas, como vitamina de abacate, forma uma bolha de ar em volta da faca.
+- **A SOLUÇÃO · O FORMATO DO COPO**: Por isso muitos copos não são redondos: têm cantos e frisos que quebram o redemoinho.
+- **A EVOLUÇÃO · VIDRO OU PLÁSTICO**: O copo de vidro não risca, mas é pesado e quebra. Os de plástico ficaram mais leves e resistentes, e hoje muitos são feitos sem bisfenol.
+- **O PONTO FRACO · A VEDAÇÃO**: Um ponto fraco é onde o eixo da faca atravessa o fundo do copo. Ali tem um rolamento e uma borracha de vedação. Quando gastam, o liquidificador começa a vazar.
+- **PEÇA FUSÍVEL · O ENCAIXE**: O encaixe entre o motor e o copo, em muitos modelos, é feito para quebrar primeiro. Se a faca trava, ele cede e salva o motor. É uma peça barata de trocar.
+- **SEGURANÇA · TRAVA E PROTETOR**: Muitos modelos só ligam com o copo encaixado. E têm um protetor térmico, que desliga o motor se ele esquentar demais.
+- **CUIDADO · LÍQUIDO QUENTE**: Com líquido quente, o vapor aumenta a pressão e pode estourar a tampa. O certo é encher só até a metade e deixar uma saída para o vapor.
+- **O LIMITE · FORÇA NÃO É TUDO**: Os profissionais passam de mil watts e transformam até castanha em pasta. Mas sem líquido suficiente, a mistura não circula, e o motor só esquenta.
+- **MONTAGEM · JUNTANDO TUDO**: Junta o motor, o encaixe, a faca, a vedação e o copo.
+- **PRONTO · O FURACÃO**: E pronto: um furacão de bolso, em cima da pia.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

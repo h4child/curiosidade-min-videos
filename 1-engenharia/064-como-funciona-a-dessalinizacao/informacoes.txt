@@ -1,0 +1,53 @@
+Como funciona a dessalinização?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:58  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 064 - Como funciona a dessalinização.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Israel tira do mar a maior parte da água que sai das torneiras 🌊➡️🚰 Membranas com poros minúsculos, pressão de dezenas de pneus e um truque para economizar energia. Você beberia água do mar?
+
+#engenharia #dessalinizacao #agua #osmosereversa #mar #sustentabilidade #curiosidades #ciencia #tecnologia #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #dessalinizacao #agua #osmosereversa #mar #sustentabilidade #curiosidades #ciencia #tecnologia #aprendanoinsta
+
+FONTES
+- Osmose reversa: método mais usado na dessalinização atual (IDA - International Desalination Association; IEA)
+- Destilação térmica (flash de múltiplos estágios) e seu alto consumo de energia (IEA)
+- Primeiras membranas práticas de osmose reversa: Loeb e Sourirajan, UCLA, cerca de 1960 (UCLA)
+- Pressão de operação da água do mar: cerca de 55 a 80 bar (literatura técnica); pneu de carro: cerca de 2 bar
+- Recuperadores de energia (trocadores de pressão) reduzem bastante o consumo (Energy Recovery Inc.; literatura técnica)
+- Salmoura e difusores de descarga (UNEP; literatura técnica)
+- Remineralização da água dessalinizada com cálcio (OMS, "Safe drinking-water from desalination")
+- Sorek (Israel): uma das maiores usinas de osmose reversa do mundo (IDE Technologies; Israel Water Authority)
+- Dessalinização em Fernando de Noronha (Compesa)
+
+O QUE É APROXIMADO
+- "a maior parte da água": estimativas falam em cerca de 70% a 80% da água potável doméstica de Israel
+- "cerca de um milhão e meio de pessoas" é a estimativa divulgada para Sorek
+- "dezenas de vezes a de um pneu": 60 bar ≈ 30 vezes um pneu de 2 bar
+- "mais de um litro de salmoura por litro de água doce" vale para recuperação de cerca de 40% a 50%
+- "Corta boa parte do gasto": a economia varia; costuma passar de 50% em relação a não recuperar
+
+ROTEIRO (narração, cena por cena)
+- [ENGENHARIA DE HOJE] Como se transforma água do mar em água de beber? O desafio é tirar o sal sem gastar uma fortuna em energia.
+- [COMO É HOJE] Hoje, o método mais usado é a osmose reversa. A água do mar é empurrada com muita força contra uma membrana com poros minúsculos, que deixa a água passar e segura o sal.
+- [ANTES] Antes, o jeito era ferver a água e recolher o vapor, como numa panela tampada. Funcionava, mas gastava energia demais.
+- [A VIRADA] A virada veio por volta de mil novecentos e sessenta, com as primeiras membranas práticas, criadas na Califórnia. Hoje, elas vêm enroladas em tubos, como um rocambole de folhas finíssimas.
+- [A FORÇA] Para vencer o sal, a pressão é enorme: dezenas de vezes a de um pneu de carro.
+- [O PROBLEMA] Um problema foi o entupimento: areia, algas e bactérias grudavam nas membranas. A solução foi um pré-tratamento, com filtros antes de tudo.
+- [O PROBLEMA] O outro problema era a energia. Hoje, a água salgada que sobra passa por um recuperador, que devolve a pressão para a água que está entrando. Isso corta boa parte do gasto.
+- [O RESTO] E tem a salmoura: para cada litro de água doce, sobra mais de um litro de água bem mais salgada. Ela volta ao mar por canos cheios de furos, para se misturar rápido e não prejudicar a vida marinha.
+- [DETALHE] A água sai tão pura que precisa receber minerais de volta, como o cálcio, para não corroer os canos.
+- [EXEMPLO] Israel, um país com pouca água doce, hoje tira do mar a maior parte da água que sai das torneiras. Só a usina de Sorek abastece cerca de um milhão e meio de pessoas.
+- [NO BRASIL] No Brasil, a ilha de Fernando de Noronha usa água dessalinizada há anos.
+- [O LIMITE] Mesmo assim, ainda custa mais do que tratar água de rio. Por isso, faz mais sentido onde a água doce é rara.
+- [RESUMO] E pronto: o mar, virando água de beber, gota por gota.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

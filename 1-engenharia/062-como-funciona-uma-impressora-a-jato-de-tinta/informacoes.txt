@@ -1,0 +1,47 @@
+Como funciona uma impressora a jato de tinta?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:51  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 062 - Como funciona uma impressora a jato de tinta.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Sua impressora não encosta no papel: ela ATIRA gotinhas 🖨️ Em algumas, uma bolha de vapor empurra cada gota; em outras, um cristal espreme. Gotas de poucos picolitros. E o mistério do cartucho caro também está aqui!
+
+#engenharia #impressora #tecnologia #tinta #curiosidades #ciencia #escritorio #impressao #inventos #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #impressora #tecnologia #tinta #curiosidades #ciencia #escritorio #impressao #inventos #aprendanoinsta
+
+FONTES
+- Jato de tinta térmico ("bubble jet"): resistência aquece a tinta em microssegundos e a bolha expulsa a gota (HP; Canon)
+- Jato de tinta piezoelétrico: cristal se deforma com tensão e expulsa a gota (Epson)
+- Gotas de 1 a 10 picolitros nas impressoras atuais (HP; Epson)
+- Modelo de negócio "lâmina e aparelho": impressora barata e lucro na tinta; impressoras de tanque (Epson EcoTank, a partir de 2010)
+- Impressão jato de tinta em telas OLED e em tecidos/cerâmica (indústria; JOLED/TCL)
+
+O QUE É APROXIMADO
+- "centenas de furinhos": cabeças comuns têm de centenas a milhares de bicos
+- "milionésimos de segundo": o aquecimento leva poucos microssegundos
+- A capinha e a limpeza variam de modelo para modelo
+
+ROTEIRO (narração, cena por cena)
+- **COMO FUNCIONA · A IMPRESSORA JATO DE TINTA**: Como funciona uma impressora a jato de tinta? Ela nem encosta no papel. Ela atira gotinhas.
+- **PEÇA 1 · OS BICOS**: A cabeça de impressão tem centenas de furinhos mais finos que um fio de cabelo, os bicos.
+- **JEITO 1 · UMA BOLHA QUE EMPURRA**: Em muitas impressoras, uma resistência esquenta a tinta em milionésimos de segundo. Forma uma bolha, que empurra uma gota para fora do bico.
+- **JEITO 2 · UM CRISTAL QUE ESPREME**: Em outras, um cristal se dobra quando recebe eletricidade e espreme a gota, sem esquentar nada.
+- **AS CORES · SÓ 4 TINTAS**: Com só quatro tintas, ciano, magenta, amarelo e preto, ela faz milhões de cores. São pontinhos lado a lado, que o olho mistura de longe.
+- **PEÇA 2 · O VAIVÉM**: A cabeça corre de um lado para o outro num trilho, puxada por uma correia e um motor, enquanto rolos puxam o papel, linha por linha.
+- **A EVOLUÇÃO · GOTAS MINÚSCULAS**: E como foi evoluindo? As gotas foram encolhendo, e os bicos foram se multiplicando. Hoje uma gota tem poucos picolitros.
+- **O PROBLEMA · TINTA SECA ENTOPE**: Problema: a tinta seca e entope os bicos. Solução: ao desligar, a cabeça estaciona numa capinha de borracha, e de vez em quando faz uma limpeza, gastando um pouco de tinta.
+- **O PROBLEMA · O CARTUCHO CARO**: Outro problema: o cartucho caro. Durante anos, a impressora era barata e o lucro vinha da tinta. A resposta foram as impressoras de tanque, que se enchem com garrafinhas.
+- **O PAPEL · POR QUE NÃO BORRA?**: E por que a tinta não espalha? A tinta e o papel são pensados juntos. A tinta seca rápido, e o papel de foto tem uma camada que segura cada gota no lugar.
+- **ALÉM DO PAPEL · IMPRIME DE TUDO**: A mesma ideia hoje imprime em tecidos, em azulejos, em embalagens e até em camadas de telas.
+- **MONTAGEM · JUNTANDO TUDO**: Junta a cabeça, as tintas, o trilho, o motor e os rolos.
+- **PRONTO · A IMPRESSORA**: E pronto: milhões de gotinhas, cada uma no lugar certinho, formando a sua foto.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

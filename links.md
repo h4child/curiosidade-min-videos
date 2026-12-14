@@ -49,6 +49,19 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 052 Como funciona um guindaste?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/052-como-funciona-um-guindaste/video.mp4
 - 053 Como funciona uma escavadeira?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/053-como-funciona-uma-escavadeira/video.mp4
 - 054 Como funciona uma eclusa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/054-como-funciona-uma-eclusa/video.mp4
+- 055 Como funciona o liquidificador?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/055-como-funciona-o-liquidificador/video.mp4
+- 056 Como funciona o fogão a gás?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/056-como-funciona-o-fogao-a-gas/video.mp4
+- 057 Como funciona o freio do carro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/057-como-funciona-o-freio-do-carro/video.mp4
+- 058 Como funciona o câmbio do carro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/058-como-funciona-o-cambio-do-carro/video.mp4
+- 059 Como funciona o helicóptero?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/059-como-funciona-o-helicoptero/video.mp4
+- 060 Como funciona o navio cargueiro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/060-como-funciona-o-navio-cargueiro/video.mp4
+- 061 Como funciona uma câmera digital?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/061-como-funciona-uma-camera-digital/video.mp4
+- 062 Como funciona uma impressora a jato de tinta?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/062-como-funciona-uma-impressora-a-jato-de-tinta/video.mp4
+- 063 Como funciona o radar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/063-como-funciona-o-radar/video.mp4
+- 064 Como funciona a dessalinização?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/064-como-funciona-a-dessalinizacao/video.mp4
+- 065 Como funciona o esgoto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/065-como-funciona-o-esgoto/video.mp4
+- 066 Como funciona uma montanha-russa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/066-como-funciona-uma-montanha-russa/video.mp4
+- 067 Como funciona uma estrada de asfalto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/067-como-funciona-uma-estrada-de-asfalto/video.mp4
 ## Geologia
 
 - 012 Por que a Terra treme?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/012-por-que-a-terra-treme/video.mp4
@@ -66,3 +79,11 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 ## Curiosidades do dia a dia
 
 - 022 Por que a cebola faz chorar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/video.mp4
+
+## Virais
+
+- 068 A Torre Eiffel cresce no verão?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/068-a-torre-eiffel-cresce-no-verao/video.mp4
+- 069 Por que a janela do avião é redonda?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/069-por-que-a-janela-do-aviao-e-redonda/video.mp4
+- 070 Por que o estômago não se digere?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/070-por-que-o-estomago-nao-se-digere/video.mp4
+- 071 O lago que matou 1.700 pessoas em uma noite: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/video.mp4
+- 072 O cemitério de naves espaciais: ponto Nemo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/video.mp4

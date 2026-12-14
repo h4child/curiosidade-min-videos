@@ -1,0 +1,49 @@
+Como funciona o navio cargueiro?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:54  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 060 - Como funciona o navio cargueiro.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Um navio de aço com mais de 20 mil contêineres... e ele flutua 🚢 Casco, motor do tamanho de um prédio, hélice de 100 toneladas, bulbo na proa, água de lastro e a caixa que mudou o comércio: o contêiner. Você sabia que quase tudo que você usa já viajou num desses?
+
+#engenharia #navio #conteiner #logistica #oceano #portos #engenharianaval #curiosidades #ciencia #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #navio #conteiner #logistica #oceano #portos #engenharianaval #curiosidades #ciencia #aprendanoinsta
+
+FONTES
+- Maiores porta-contêineres com mais de 24 mil TEU (MSC Irina e similares, 2023)
+- Malcom McLean e o Ideal X (1956); custo de carregamento caiu de cerca de US$ 5,86 para US$ 0,16 por tonelada (Levinson, "The Box")
+- Motores de dois tempos de grande porte (ex.: Wärtsilä RT-flex96C, cerca de 13,5 m de altura, ~100 rpm)
+- Hélice do Emma Mærsk: cerca de 9,6 m e 130 toneladas
+- Convenção da IMO sobre Água de Lastro (em vigor desde 2017); casco duplo em petroleiros (MARPOL)
+- Transporte marítimo responde por cerca de 3% das emissões globais de gases de efeito estufa (IMO, 4º Estudo de GEE)
+
+O QUE É APROXIMADO
+- "mais de vinte mil contêineres": em TEU (contêiner de 20 pés)
+- "um prédio de quatro andares": cerca de 13 m
+- "uns trinta e cinco km/h": velocidade econômica comum (cerca de 18-20 nós)
+- "alguns quilômetros para parar": depende de velocidade e carga
+
+ROTEIRO (narração, cena por cena)
+- **ENGENHARIA DE HOJE · COMO FUNCIONA O NAVIO CARGUEIRO?**: Como funciona um navio cargueiro? Ele é feito de aço, carrega mais de vinte mil contêineres, e mesmo assim flutua.
+- **PEÇA 1 · O CASCO**: O casco é oco, e empurra para o lado um volume enorme de água. A água empurra de volta para cima, com força igual ao peso da água tirada. É o princípio de Arquimedes.
+- **O PROBLEMA · CARGA SOLTA**: Antes, a carga ia solta, em sacos e caixas, e o navio passava dias no porto.
+- **A SOLUÇÃO · O CONTÊINER**: Em mil novecentos e cinquenta e seis, Malcom McLean colocou caixas de aço iguais num navio: o contêiner. Guindastes trocam a carga em horas, e o custo de carregar caiu mais de noventa por cento.
+- **PEÇA 2 · O MOTOR**: Lá embaixo fica um motor a diesel da altura de um prédio de quatro andares. Ele gira devagar, umas cem vezes por minuto.
+- **PEÇA 3 · HÉLICE E LEME**: A hélice tem quase dez metros, e o leme logo atrás vira o navio, bem devagar.
+- **A EVOLUÇÃO · O BULBO NA PROA**: Na frente, embaixo da água, tem um bulbo redondo. Ele cria uma onda que se cancela com a onda do casco, e o navio gasta menos combustível.
+- **SEGURANÇA · A ÁGUA DE LASTRO**: Vazio, o navio fica alto e instável. Então ele enche tanques com água do mar: é o lastro. Mas essa água levava bichos de um oceano para outro. Hoje, ela precisa ser tratada antes de sair.
+- **PEÇA 4 · A PONTE DE COMANDO**: Na ponte de comando tem radar, satélite e uma tela com todos os navios por perto. Mesmo assim, para parar, ele precisa de alguns quilômetros.
+- **CUSTO E LIMITE · DEVAGAR E SEMPRE**: Devagar é mais barato, então muitos andam a uns trinta e cinco por hora. E canais e portos decidem até onde um navio pode crescer.
+- **O DESAFIO · COMBUSTÍVEL MAIS LIMPO**: Os navios soltam perto de três por cento do gás carbônico do mundo. Por isso, os novos já testam metanol, amônia e até velas gigantes.
+- **MONTAGEM · JUNTANDO TUDO**: Junta o casco, o motor, a hélice, o lastro e os contêineres.
+- **PRONTO · O NAVIO CARGUEIRO**: E pronto: uma cidade de aço que carrega o mundo.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

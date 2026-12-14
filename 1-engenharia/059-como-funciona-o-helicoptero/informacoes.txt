@@ -1,0 +1,46 @@
+Como funciona o helicóptero?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:56  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 059 - Como funciona o helicóptero.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Ele sobe reto, fica parado no ar e anda de lado 🚁 Rotor, rotor de cauda, prato oscilante, três comandos ao mesmo tempo e um truque que salva vidas se o motor parar: a autorrotação. Você já voou de helicóptero?
+
+#engenharia #helicoptero #aviacao #voo #fisica #tecnologia #pilotos #curiosidades #ciencia #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #helicoptero #aviacao #voo #fisica #tecnologia #pilotos #curiosidades #ciencia #aprendanoinsta
+
+FONTES
+- Igor Sikorsky e o VS-300 (1939): configuração de rotor principal único e rotor de cauda (Sikorsky Archives; Smithsonian)
+- Kaman K-225 (1951), primeiro helicóptero com turbina; Alouette II (1955), primeiro de série (Smithsonian; Britannica)
+- Autorrotação, prato oscilante, comandos coletivo/cíclico/pedais (FAA Helicopter Flying Handbook)
+- Limites de velocidade por estol da pá que recua (FAA Helicopter Flying Handbook)
+
+O QUE É APROXIMADO
+- "umas quatrocentas vezes por minuto": rotores principais giram em geral entre 250 e 500 rpm
+- "a maioria não passa de uns trezentos km/h": helicópteros comuns voam a 200-300 km/h; recordes passam de 400
+- Peças com vida em horas: limites variam por peça e fabricante
+
+ROTEIRO (narração, cena por cena)
+- **ENGENHARIA DE HOJE · COMO FUNCIONA O HELICÓPTERO?**: Como funciona um helicóptero? Ele sobe reto, fica parado no ar e anda de lado. Tudo isso com asas que giram.
+- **PEÇA 1 · O ROTOR PRINCIPAL**: Cada pá do rotor é uma asa, igual à de um avião. Girando umas quatrocentas vezes por minuto, elas empurram o ar para baixo, e o helicóptero sobe.
+- **O PROBLEMA · O CORPO QUER GIRAR**: Mas, se o rotor gira para um lado, o corpo gira para o outro. É ação e reação.
+- **A SOLUÇÃO · O ROTOR DE CAUDA**: Por isso existe o rotor de cauda: uma hélice pequena, de lado, que segura esse giro. Mudando a força dela, o piloto vira o nariz para onde quiser.
+- **PEÇA 2 · O PRATO OSCILANTE**: O segredo para andar está no prato oscilante, embaixo do rotor. Ele muda o ângulo de cada pá durante a volta. Mais força de um lado, e o helicóptero inclina e anda.
+- **PEÇA 3 · OS COMANDOS**: O piloto tem três comandos: o coletivo faz subir e descer. O cíclico inclina para os lados, e os pedais giram o nariz.
+- **O PROBLEMA · TREMIA E CAÍA**: Por décadas, os helicópteros tremiam, giravam e caíam. Em mil novecentos e trinta e nove, Igor Sikorsky acertou a receita: um rotor grande e um rotor de cauda.
+- **A EVOLUÇÃO · A TURBINA**: Os primeiros usavam motor a pistão, pesado. Nos anos cinquenta chegou a turbina: mais leve e mais potente.
+- **SEGURANÇA · E SE O MOTOR PARAR?**: E se o motor parar? O helicóptero não cai como uma pedra. O ar que passa pelas pás mantém o rotor girando, como um cata-vento, e o piloto desce planando.
+- **LIMITES · ALTURA E VELOCIDADE**: Quanto mais alto, mais fino o ar, e menos as pás conseguem empurrar. E em alta velocidade, a pá que volta perde sustentação.
+- **MANUTENÇÃO · HORAS CONTADAS**: Tudo vibra o tempo todo, então muitas peças têm a vida contada em horas de voo. Chegou no limite, a peça é trocada, mesmo parecendo nova.
+- **MONTAGEM · JUNTANDO TUDO**: Junta o rotor, o rotor de cauda, o prato oscilante, a turbina e os comandos.
+- **PRONTO · O HELICÓPTERO**: E pronto: uma máquina que fica parada no ar.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

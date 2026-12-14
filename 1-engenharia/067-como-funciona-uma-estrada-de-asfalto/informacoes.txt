@@ -1,0 +1,48 @@
+Como funciona uma estrada de asfalto?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:59  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 067 - Como funciona uma estrada de asfalto.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+O asfalto é só a ÚLTIMA camada 🛣️ Por baixo tem terra compactada e pedra britada, e o maior inimigo é a água. Sabia que dobrar o peso no eixo estraga a estrada cerca de 16 vezes mais? E no Brasil só uns 12% das estradas são pavimentadas.
+
+#engenharia #estrada #asfalto #engenhariacivil #rodovia #infraestrutura #curiosidades #ciencia #brasil #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #estrada #asfalto #engenhariacivil #rodovia #infraestrutura #curiosidades #ciencia #brasil #aprendanoinsta
+
+FONTES
+- Pavimento flexível em camadas: subleito, sub-base, base e revestimento asfáltico (DNIT, Manual de Pavimentação)
+- Ligante asfáltico (CAP) é obtido do refino do petróleo; a mistura é aplicada quente (cerca de 150 °C) e compactada com rolos (DNIT; Petrobras)
+- AASHO Road Test (Illinois, 1958-1960): "lei da quarta potência", dano cresce com cerca da 4ª potência da carga por eixo (FHWA; Wikipedia "Fourth power law")
+- Asfalto-borracha (com pó de pneu) e asfaltos modificados por polímero aumentam a elasticidade e a resistência às trilhas de roda (DNIT; ANP)
+- Microesferas de vidro na sinalização horizontal refletem a luz dos faróis (DNIT; ABNT NBR 16184)
+- Pesquisa CNT de Rodovias: cerca de 12,4% da malha rodoviária brasileira é pavimentada (CNT)
+
+O QUE É APROXIMADO
+- "Milhares de vezes mais do que um carro" depende do peso: um eixo de 10 t contra eixos de carro de ~0,5 t dá milhares pela lei da 4ª potência
+- "Plásticos especiais" = polímeros (como SBS)
+- O contador "2.000 carros" do vídeo é ilustrativo
+- "Cerca de doze por cento" arredonda 12,4% (CNT)
+
+ROTEIRO (narração, cena por cena)
+- **OBRAS E MÁQUINAS · COMO FUNCIONA UMA ESTRADA?**: Como é feita uma estrada que aguenta caminhões todo dia? O asfalto que a gente vê é só a última camada.
+- **COMO É HOJE · AS CAMADAS**: Por baixo, a terra é compactada. Em cima, vêm camadas de pedra britada, cada vez mais firmes. O peso do caminhão se espalha camada por camada, e chega fraquinho no chão.
+- **COMO É HOJE · O ASFALTO**: O asfalto é pedra misturada com uma cola preta, que sobra do refino do petróleo. Ele é espalhado quente, a mais de cem graus, e um rolo compressor aperta tudo antes de esfriar.
+- **O PROBLEMA · A ÁGUA**: O maior inimigo é a água. Ela entra nas rachaduras e amolece a base. Cada pneu que passa bombeia essa água e arranca pedaços. Assim nasce o buraco.
+- **A SOLUÇÃO · ESCOAR A ÁGUA**: Por isso, a pista é um pouco mais alta no meio, e a água escorre para os lados. Nas laterais, valetas e canos levam a água embora.
+- **O PROBLEMA · O PESO DO EIXO**: Um eixo de caminhão pesado estraga a estrada milhares de vezes mais do que um carro. Um teste nos Estados Unidos mostrou: dobrar o peso no eixo estraga cerca de dezesseis vezes mais.
+- **A SOLUÇÃO · O CALOR**: No calor, o asfalto amolece, e os pneus afundam, formando trilhas. A solução foi misturar plásticos especiais e até borracha de pneu velho, que deixam o asfalto mais elástico.
+- **SEGURANÇA · CHUVA E NOITE**: Existe asfalto poroso, cheio de furinhos, que engole a água da chuva e diminui a aquaplanagem. E a tinta das faixas tem bolinhas de vidro, que brilham com a luz do farol.
+- **O CUSTO · RECICLAR O ASFALTO**: Na hora de reformar, uma máquina raspa o asfalto velho. Esse material é moído e volta para a mistura nova. Economiza pedra e petróleo.
+- **CURIOSIDADE · E NO BRASIL?**: No Brasil, a maior parte das estradas ainda é de terra. Só cerca de doze por cento é pavimentada.
+- **JUNTANDO TUDO · JUNTANDO TUDO**: Junta as camadas, o asfalto, a drenagem, a borracha e a reciclagem.
+- **PRONTO · A ESTRADA**: E pronto: uma estrada que aguenta o peso, a chuva e o sol.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

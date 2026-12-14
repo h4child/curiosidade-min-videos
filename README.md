@@ -1,12 +1,12 @@
 # Curiosidade MIN: vídeos prontos para postar
 
-Reels verticais 9:16 (1080x1920), pt-BR, 54 vídeos em 4 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
+Reels verticais 9:16 (1080x1920), pt-BR, 72 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
 ## Como encontrar
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 055), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 073), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -71,6 +71,19 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 052 | Como funciona um guindaste? | 2:03 | [052-como-funciona-um-guindaste](1-engenharia/052-como-funciona-um-guindaste/) |
 | 053 | Como funciona uma escavadeira? | 2:12 | [053-como-funciona-uma-escavadeira](1-engenharia/053-como-funciona-uma-escavadeira/) |
 | 054 | Como funciona uma eclusa? | 2:00 | [054-como-funciona-uma-eclusa](1-engenharia/054-como-funciona-uma-eclusa/) |
+| 055 | Como funciona o liquidificador? | 1:54 | [055-como-funciona-o-liquidificador](1-engenharia/055-como-funciona-o-liquidificador/) |
+| 056 | Como funciona o fogão a gás? | 1:57 | [056-como-funciona-o-fogao-a-gas](1-engenharia/056-como-funciona-o-fogao-a-gas/) |
+| 057 | Como funciona o freio do carro? | 1:56 | [057-como-funciona-o-freio-do-carro](1-engenharia/057-como-funciona-o-freio-do-carro/) |
+| 058 | Como funciona o câmbio do carro? | 1:52 | [058-como-funciona-o-cambio-do-carro](1-engenharia/058-como-funciona-o-cambio-do-carro/) |
+| 059 | Como funciona o helicóptero? | 1:56 | [059-como-funciona-o-helicoptero](1-engenharia/059-como-funciona-o-helicoptero/) |
+| 060 | Como funciona o navio cargueiro? | 1:54 | [060-como-funciona-o-navio-cargueiro](1-engenharia/060-como-funciona-o-navio-cargueiro/) |
+| 061 | Como funciona uma câmera digital? | 1:58 | [061-como-funciona-uma-camera-digital](1-engenharia/061-como-funciona-uma-camera-digital/) |
+| 062 | Como funciona uma impressora a jato de tinta? | 1:51 | [062-como-funciona-uma-impressora-a-jato-de-tinta](1-engenharia/062-como-funciona-uma-impressora-a-jato-de-tinta/) |
+| 063 | Como funciona o radar? | 1:51 | [063-como-funciona-o-radar](1-engenharia/063-como-funciona-o-radar/) |
+| 064 | Como funciona a dessalinização? | 1:58 | [064-como-funciona-a-dessalinizacao](1-engenharia/064-como-funciona-a-dessalinizacao/) |
+| 065 | Como funciona o esgoto? | 1:50 | [065-como-funciona-o-esgoto](1-engenharia/065-como-funciona-o-esgoto/) |
+| 066 | Como funciona uma montanha-russa? | 1:55 | [066-como-funciona-uma-montanha-russa](1-engenharia/066-como-funciona-uma-montanha-russa/) |
+| 067 | Como funciona uma estrada de asfalto? | 1:59 | [067-como-funciona-uma-estrada-de-asfalto](1-engenharia/067-como-funciona-uma-estrada-de-asfalto/) |
 
 ## Geologia
 
@@ -97,6 +110,18 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | # | Vídeo | Duração | Pasta |
 |---|---|---|---|
 | 022 | Por que a cebola faz chorar? | 0:47 | [022-por-que-a-cebola-faz-chorar](4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/) |
+
+## Virais: reels curtos com gancho
+
+Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
+
+| # | Vídeo | Duração | Pasta |
+|---|---|---|---|
+| 068 | A Torre Eiffel cresce no verão? | 0:39 | [068-a-torre-eiffel-cresce-no-verao](5-virais/068-a-torre-eiffel-cresce-no-verao/) |
+| 069 | Por que a janela do avião é redonda? | 0:43 | [069-por-que-a-janela-do-aviao-e-redonda](5-virais/069-por-que-a-janela-do-aviao-e-redonda/) |
+| 070 | Por que o estômago não se digere? | 0:46 | [070-por-que-o-estomago-nao-se-digere](5-virais/070-por-que-o-estomago-nao-se-digere/) |
+| 071 | O lago que matou 1.700 pessoas em uma noite | 0:52 | [071-o-lago-que-matou-1700-pessoas-em-uma-noite](5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/) |
+| 072 | O cemitério de naves espaciais: ponto Nemo | 0:51 | [072-o-cemiterio-de-naves-espaciais-ponto-nemo](5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/) |
 
 ## Observações
 

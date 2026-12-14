@@ -1,0 +1,49 @@
+Como funciona o fogão a gás?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:57  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 056 - Como funciona o fogão a gás.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+O gás de cozinha puro quase não tem cheiro 👃🔥 O cheiro forte é colocado de propósito, pra você perceber um vazamento. Chama azul x amarela, válvula que corta o gás quando o fogo apaga, plugue que derrete no botijão e a validade da mangueira: segurança na cozinha!
+
+#engenharia #fogao #gasdecozinha #seguranca #cozinha #curiosidades #ciencia #casa #dicasdecasa #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #fogao #gasdecozinha #seguranca #cozinha #curiosidades #ciencia #casa #dicasdecasa #aprendanoinsta
+
+FONTES
+- Plugue fusível dos botijões P13 rompe a cerca de 70 °C; mangueira e regulador valem 5 anos; teste de vazamento com água e sabão (Sindigás, cartilha do GLP)
+- Inmetro: válvulas que cortam o gás quando a chama apaga em cada queimador (regulamentação de fogões a gás; reportagem Mais Goiás, 2019)
+- Odorizantes (mercaptanas) adicionados ao GLP e ao gás natural para detectar vazamentos (ANP)
+- Chama amarela indica combustão incompleta, com fuligem e monóxido de carbono
+- Gás de botijão (GLP) e gás natural exigem injetores diferentes; a troca exige conversão (fabricantes de fogões)
+
+O QUE É APROXIMADO
+- "perto de setenta graus": a cartilha fala em "aproximadamente 70 °C"
+- "vidro duplo": alguns fornos usam vidro triplo
+- O sensor de calor da válvula é um termopar; o vídeo usa o nome mais simples
+- "quase não tem cheiro": propano e butano puros têm odor muito fraco
+
+ROTEIRO (narração, cena por cena)
+- **COMO FUNCIONA · O FOGÃO A GÁS**: Como funciona um fogão a gás?
+- **O CAMINHO · DO BOTIJÃO ATÉ A BOCA**: O gás sai do botijão, passa pelo regulador, que baixa a pressão, e chega ao fogão pela mangueira.
+- **O INJETOR · UM FURINHO MINÚSCULO**: O gás sai em alta velocidade por um furinho minúsculo, o injetor. Esse jato puxa o ar de fora para dentro do tubo, e a mistura chega pronta ao queimador.
+- **A CHAMA · AZUL OU AMARELA?**: A chama azul mostra que tem ar suficiente. Se ela fica amarela, falta ar ou o queimador está sujo. E isso gera fuligem e monóxido de carbono.
+- **A EVOLUÇÃO · ADEUS, FÓSFORO**: Antes, toda boca era acesa com fósforo. Hoje, uma faísca elétrica salta perto do queimador e acende o gás com um clique.
+- **O PROBLEMA · A CHAMA APAGOU**: O maior perigo é a chama apagar, com um vento ou com a panela derramando. O gás continua saindo, sem fogo, e vai se acumulando na cozinha.
+- **A SOLUÇÃO · VÁLVULA DE SEGURANÇA**: A solução é a válvula de segurança, com um sensor de calor ao lado da chama. Enquanto ele está quente, o gás passa. Se a chama apaga, ele esfria, e a válvula fecha o gás.
+- **CURIOSIDADE · O CHEIRO DO GÁS**: E sabia que o gás de cozinha, puro, quase não tem cheiro? Ele recebe um cheiro forte de propósito, para qualquer vazamento ser percebido logo.
+- **SEGURANÇA · O BOTIJÃO**: O botijão também tem proteção: um plugue de metal que derrete perto de setenta graus. Num incêndio, ele solta o gás, em vez de deixar a pressão subir até o botijão explodir.
+- **O FORNO · TEMPERATURA CERTA**: No forno, um termostato aumenta e diminui a chama para manter a temperatura.
+- **MANUTENÇÃO · VALIDADE E VAZAMENTO**: A mangueira e o regulador vencem em cinco anos, e a validade vem impressa neles. Para procurar vazamento, use água com sabão: se fizer bolhas, tem gás escapando. Nunca teste com fogo.
+- **O LIMITE · BOTIJÃO OU ENCANADO?**: Gás de botijão e gás encanado usam injetores diferentes, porque são gases diferentes.
+- **MONTAGEM · JUNTANDO TUDO**: Junta o regulador, o registro, o injetor, o queimador e a válvula de segurança.
+- **PRONTO · FOGO NA MEDIDA**: E pronto: fogo na medida certa, e com segurança.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

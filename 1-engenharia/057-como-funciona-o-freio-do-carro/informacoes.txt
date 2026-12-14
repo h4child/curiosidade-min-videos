@@ -1,0 +1,48 @@
+Como funciona o freio do carro?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:56  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 057 - Como funciona o freio do carro.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Com um pé você para mais de uma tonelada 🛑 O segredo é transformar movimento em calor. Do bloco de madeira na roda ao ABS e à frenagem automática: veja como o freio foi evoluindo. Você desce a serra engatado?
+
+#engenharia #freio #carros #mecanica #abs #segurancanotransito #automotivo #curiosidades #ciencia #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #freio #carros #mecanica #abs #segurancanotransito #automotivo #curiosidades #ciencia #aprendanoinsta
+
+FONTES
+- Duesenberg Model A (1921): primeiro carro de série com freio hidráulico nas quatro rodas (Britannica; Hemmings)
+- Freio a disco popularizado nos anos 1950 (Jaguar em Le Mans 1953; Citroën DS 1955) (Britannica)
+- ABS obrigatório em todos os carros novos no Brasil desde 2014 (Resolução Contran 312/2009)
+- Fluido de freio é higroscópico e deve ser trocado periodicamente (manuais de fabricantes; normas DOT)
+- Circuito de freio duplo em diagonal (X) e indicador sonoro de desgaste da pastilha (literatura técnica automotiva)
+
+O QUE É APROXIMADO
+- "centenas de graus": numa freada forte o disco passa facilmente de 300 °C; o mostrador no vídeo é ilustrativo
+- "um ou dois anos": intervalo comum; siga o manual do carro
+- Nem todo carro tem circuito em X; alguns dividem frente/trás
+- "Freio a cabo puxava para um lado": simplificação de um problema comum dos freios mecânicos antigos
+
+ROTEIRO (narração, cena por cena)
+- **ENGENHARIA DE HOJE · COMO FUNCIONA O FREIO DO CARRO?**: Como funciona o freio de um carro? Com um pé, você para mais de uma tonelada. O segredo é transformar movimento em calor.
+- **PEÇA 1 · O PEDAL E O FLUIDO**: Quando você pisa, o pedal empurra um pistão cheio de fluido de freio. Como o fluido não se comprime, a força chega igual nas quatro rodas, por canos finos.
+- **PEÇA 2 · O SERVOFREIO**: Entre o pedal e o pistão tem um tambor redondo, o servofreio.
+- **PEÇA 3 · DISCO E PASTILHAS**: Na roda, a pinça aperta duas pastilhas contra um disco de aço que gira junto. O atrito transforma o movimento em calor, e numa freada forte o disco chega a centenas de graus.
+- **O PROBLEMA · FREIO DE CARROÇA**: Os primeiros carros freavam com um bloco esfregando na roda, como uma carroça.
+- **A SOLUÇÃO · FREIO HIDRÁULICO**: Em mil novecentos e vinte e um, um carro de luxo americano, o Duesenberg, trouxe o freio hidráulico nas quatro rodas.
+- **O PROBLEMA · O TAMBOR ESQUENTA**: O freio a tambor é fechado: em descidas longas, ele esquentava e perdia força. A solução foi o disco, que fica ao ar livre e esfria mais rápido. Muitos têm até canais por dentro, para ventilar.
+- **A EVOLUÇÃO · O ABS**: Numa freada forte, a roda travava, o pneu escorregava, e o volante parava de obedecer. O a bê ésse mede o giro de cada roda e solta e aperta o freio muitas vezes por segundo. No Brasil, ele é obrigatório em carro novo desde dois mil e catorze.
+- **SEGURANÇA · DOIS CIRCUITOS**: O circuito do freio é dividido em dois, em forma de xis. Se um vazar, o outro ainda para o carro. E o freio de mão é um sistema separado.
+- **LIMITE · DESCIDA DE SERRA**: Na descida de serra, frear o tempo todo pode ferver o fluido, e o pedal afunda. Por isso se desce com a marcha engatada: o motor ajuda a segurar o carro.
+- **MANUTENÇÃO · PASTILHA E FLUIDO**: E o fluido absorve umidade do ar, por isso deve ser trocado a cada um ou dois anos.
+- **HOJE · FREIA SOZINHO**: Hoje, câmeras e radares podem frear sozinhos, se o motorista não reagir a tempo.
+- **PRONTO · O FREIO**: E pronto: o calor no lugar certo, e o carro parado com segurança.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

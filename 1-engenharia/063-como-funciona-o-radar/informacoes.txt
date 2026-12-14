@@ -1,0 +1,47 @@
+Como funciona o radar?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:51  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 063 - Como funciona o radar.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+O radar grita com ondas de rádio e escuta o eco, como um morcego 🦇 Da Inglaterra de 1935 ao radar escondido no para-choque do carro. E a chuva que atrapalhava virou previsão do tempo! Você sabia?
+
+#engenharia #radar #fisica #aviacao #meteorologia #tecnologia #curiosidades #ciencia #carros #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #radar #fisica #aviacao #meteorologia #tecnologia #curiosidades #ciencia #carros #aprendanoinsta
+
+FONTES
+- Royal Society / NDU Press: experimento de Daventry (26/02/1935), Watson-Watt e Wilkins; Chain Home com torres de aço de ≈100 m
+- IMechE / IEEE: magnetron de cavidade de Randall e Boot (21/02/1940), micro-ondas de ≈10 cm, radar em aviões
+- AMS (American Meteorological Society): ecos de chuva eram "ruído" nos radares da guerra e deram origem ao radar meteorológico
+- Efeito Doppler e MTI (indicação de alvo móvel) para filtrar ecos fixos
+- Radares automotivos de 77 GHz para frenagem automática e controle de distância (ETSI/ITU)
+
+O QUE É APROXIMADO
+- "o radar ganhou força na Inglaterra": a ideia foi estudada em vários países nos anos 1930; a Inglaterra fez o primeiro sistema de defesa completo
+- "milhares de antenas": radares militares e meteorológicos de painel (AESA) têm de centenas a milhares de elementos
+
+ROTEIRO (narração, cena por cena)
+- **NO SEU DIA A DIA · COMO FUNCIONA O RADAR?**: Como funciona um radar? Ele grita com ondas de rádio e escuta o eco, como um morcego.
+- **COMO FUNCIONA · O ECO**: A antena manda um pulso curtinho e fica em silêncio, escutando. Pelo tempo que o eco leva para voltar, ele calcula a distância. Pela direção da antena, sabe onde está.
+- **COMO FUNCIONA · A VELOCIDADE**: Se o objeto se move, o eco volta com a frequência um pouco mudada.
+- **A EVOLUÇÃO · AS TORRES GIGANTES**: O radar ganhou força na Inglaterra, a partir de mil novecentos e trinta e cinco, para ver aviões chegando antes de aparecerem no céu.
+- **O PROBLEMA · ANTENAS DEMAIS**: O problema: ondas longas pedem antenas gigantes, e a imagem saía borrada. A solução foi o magnetron, uma válvula que gera micro-ondas fortes. A antena encolheu e coube dentro do avião.
+- **O PROBLEMA · A CHUVA NA TELA**: Aí apareceu outro problema: a chuva também dava eco e enchia a tela de manchas. Mas isso virou solução: nasceu o radar do tempo, que mostra onde está chovendo.
+- **A SOLUÇÃO · SÓ O QUE SE MEXE**: Prédios e montanhas também refletem. Então o computador ignora o que está parado e mostra só o que se mexe.
+- **A EVOLUÇÃO · SEM GIRAR**: A antena girando era lenta. Hoje existem painéis com milhares de antenas pequenas.
+- **HOJE · ONDE ESTÁ**: O radar guia aviões nos aeroportos, navios no nevoeiro e mostra a chuva na previsão do tempo.
+- **HOJE · NO SEU CARRO**: E está nos carros: um radar pequeno no para-choque mede a distância do carro da frente e pode frear sozinho.
+- **SEGURANÇA · RADAR POTENTE**: Radar grande é potente: ninguém pode ficar na frente da antena ligada.
+- **O LIMITE · O HORIZONTE**: O limite: a Terra é curva, e o radar não vê o que está voando baixo, longe, atrás do horizonte. Por isso eles ficam em lugares altos e espalhados, cobrindo o país em pedaços.
+- **JUNTANDO TUDO · JUNTANDO TUDO**: Junta o transmissor, a antena, o receptor que escuta o eco e o computador que desenha a tela.
+- **PRONTO · O ECO INVISÍVEL**: E pronto: um eco invisível que vigia o céu, o mar e a estrada.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

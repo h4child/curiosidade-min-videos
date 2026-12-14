@@ -1,0 +1,47 @@
+Como funciona o câmbio do carro?
+Série: Engenharia (como funciona hoje)  |  Duração: 1:52  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: 058 - Como funciona o câmbio do carro.mp4
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Por que o carro precisa de marchas? ⚙️ O motor gira rápido, mas a roda precisa de força. Engrenagens, embreagem, sincronizado, diferencial, automático, CVT e dupla embreagem: tudo num vídeo. Manual ou automático?
+
+#engenharia #cambio #carros #mecanica #engrenagens #automotivo #transmissao #curiosidades #ciencia #aprendanoinsta
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #cambio #carros #mecanica #engrenagens #automotivo #transmissao #curiosidades #ciencia #aprendanoinsta
+
+FONTES
+- Cadillac lança o câmbio sincronizado em 1928 (modelo 1929) (Britannica; GM Heritage)
+- Hydra-Matic da GM (Oldsmobile, ano-modelo 1940): primeiro câmbio automático de série (GM Heritage Center)
+- Engrenagens planetárias e conversor de torque em câmbios automáticos (literatura técnica automotiva)
+- Câmbios automáticos de 10 marchas (ex.: Ford/GM 10R80/10L90)
+- Carros elétricos usam em geral redução de uma marcha (fichas técnicas de fabricantes)
+
+O QUE É APROXIMADO
+- "duas turbinas" no conversor: simplificação (há bomba, turbina e estator)
+- O primeiro automático de 1940 usava acoplamento hidráulico; o conversor de torque veio depois
+- "quase sempre uma marcha": alguns elétricos esportivos usam duas
+
+ROTEIRO (narração, cena por cena)
+- **ENGENHARIA DE HOJE · COMO FUNCIONA O CÂMBIO?**: Como funciona o câmbio de um carro? O motor gosta de girar rápido, mas a roda precisa de força para sair do lugar. O câmbio faz essa troca.
+- **O PROBLEMA · O MOTOR TEM FAIXA**: O motor só dá boa força numa faixa de rotação, e só gira para um lado. Ligado direto na roda, ou o carro não sai do lugar, ou não passa de baixa velocidade.
+- **PEÇA 1 · AS ENGRENAGENS**: Uma engrenagem pequena girando uma grande: a roda gira mais devagar, mas com mais força. A primeira marcha é força para sair. A quinta é velocidade na estrada.
+- **PEÇA 2 · A EMBREAGEM**: Para trocar de marcha, a embreagem separa o motor do câmbio por um instante.
+- **O PROBLEMA · ENGRENAGEM QUE ARRANHA**: Nos primeiros câmbios, as engrenagens batiam na troca e arranhavam alto.
+- **A SOLUÇÃO · O SINCRONIZADO**: Em mil novecentos e vinte e oito, a Cadillac lançou o câmbio sincronizado. Um anel de atrito iguala a velocidade das engrenagens antes delas se encaixarem.
+- **PEÇA 3 · O DIFERENCIAL**: Na curva, a roda de fora anda mais do que a de dentro. O diferencial, no fim do caminho, deixa cada roda girar numa velocidade diferente.
+- **A EVOLUÇÃO · O AUTOMÁTICO**: Em mil novecentos e quarenta, chegou o câmbio automático em carros de série. Hoje ele usa um conversor de torque: duas turbinas dentro do óleo. Uma gira o óleo, e o óleo gira a outra.
+- **HOJE · CORREIA E DUPLA EMBREAGEM**: Tem também o câmbio continuamente variável, com duas polias e uma correia de aço, que muda sem degraus.
+- **CUSTO E LIMITE · MAIS MARCHAS?**: Mais marchas deixam o motor sempre na rotação certa, e já tem automático com dez marchas. Mas cada marcha a mais deixa o câmbio mais pesado, caro e difícil de consertar.
+- **MANUTENÇÃO · ÓLEO E EMBREAGEM**: O óleo do câmbio esquenta, se desgasta, e precisa de troca.
+- **O FUTURO · E O ELÉTRICO?**: E no carro elétrico? O motor tem força desde parado, então quase sempre basta uma marcha só.
+- **PRONTO · O CÂMBIO**: E pronto: a força do motor, na medida certa, até a roda.
+
+DICAS PARA POSTAR
+- Poste como Reels; a trilha e a narração já estão no vídeo.
+- Capa: use o capa.jpg desta pasta.
+- Se quiser, cole as fontes no primeiro comentário.
+- Narração: Chatterbox (MIT) com voz de referência do Kokoro (Apache-2.0); trilha sintetizada. Uso comercial liberado.

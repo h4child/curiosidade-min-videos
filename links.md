@@ -62,6 +62,8 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 065 Como funciona o esgoto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/065-como-funciona-o-esgoto/video.mp4
 - 066 Como funciona uma montanha-russa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/066-como-funciona-uma-montanha-russa/video.mp4
 - 067 Como funciona uma estrada de asfalto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/067-como-funciona-uma-estrada-de-asfalto/video.mp4
+- 075 Como funciona o pneu?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/075-como-funciona-o-pneu/video.mp4
+- 076 Como funciona o concreto armado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/076-como-funciona-o-concreto-armado/video.mp4
 ## Geologia
 
 - 012 Por que a Terra treme?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/012-por-que-a-terra-treme/video.mp4

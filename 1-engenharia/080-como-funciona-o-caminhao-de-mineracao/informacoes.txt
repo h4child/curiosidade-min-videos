@@ -1,5 +1,5 @@
 Como funciona o caminhão de mineração?
-Série: Engenharia, como funciona hoje (formato viral)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Engenharia, como funciona hoje (formato viral, versão detalhada)  |  Duração: 4:22  |  Formato: Reels vertical 9:16 (1080x1920)
 Final: versão Instagram (curte, salva e segue @curiosidade.min), em loop com o gancho do início. Textos dentro da área segura dos Reels.
 
 ==============================
@@ -20,22 +20,33 @@ HASHTAGS (separadas)
 #mineracao #engenharia #caminhao #motor #curiosidades #fatos #reels
 
 FONTES / CRÉDITOS
-- Mídia: Vídeos Pexels (licença livre): "Drone Aerial View of Mining Dump Truck" (K 8, ID 30911540, abertura, ilustrativa: mostra um caminhão articulado de obra, não o gigante de mina) e "Large bucket excavator loads coal into a large dump truck" (Vikash Singh, ID 17912075, baixado mas não usado na versão final).
+- Mídia: Vídeos Pexels (licença livre): "Drone Aerial View of Mining Dump Truck" (K 8, ID 30911540, abertura, ilustrativa: mostra um caminhão articulado de obra, não o gigante de mina) e "Excavator Loading Dump Truck in Open-Pit Mine" (Val А, ID 35650013, painel da cena da escavadeira carregando).
 - Fatos: Cat 797F (cat.com/en_US/products/new/equipment/off-highway-trucks/mining-trucks/18093014.html): carga nominal 363 t (400 ton US), motor Cat C175-20 de 20 cilindros e 4.000 hp (2.983 kW), cilindrada 106 L, pneus 59/80 R63, acionamento mecânico.
 - Fatos: Liebherr T 284 (liebherr.com, ficha técnica): carga 363 t, acionamento diesel-elétrico (alternador + motores de roda AC), frenagem dinâmica elétrica de 4.500 kW com grades de resistores, pneus 59/80R63.
+- Números extras do caminhão (Liebherr T 284, ficha técnica): redução de engrenagens 43,7:1; velocidade máx. 57-64 km/h; em rampa de 10%, 14,9 km/h a diesel e 23,9 km/h com trólebus; distribuição de peso 50/50 vazio e 33/67 carregado; peso vazio 242 t; caçamba ~42 t; 6-7 passadas de escavadeiras de 600-800 t. Cat 797F (cat.com): arrefecimento 1.160 L, tanque 3.785 L, cárter 319-390 L, caçamba 41-61 t, transmissão com conversor de torque.
 - Música: "Industrial Cinematic", Kevin MacLeod (incompetech.com), CC BY 4.0, a partir de 0:20, volume ~7%. Faixa do repositório privado videos_ia (assets/preview_music).
 - Narração: edge-tts pt-BR-AntonioNeural, ritmo +20% (equivalente ao pedido de ~1,12x; a voz Alex/Chatterbox não é usada neste guia).
 
 O QUE É APROXIMADO
+- Todos os números do roteiro vêm das fichas da Cat e da Liebherr (modelos diferentes; valores arredondados). "Quatro turbos" é do Cat C175. Suspensão hidropneumática (óleo + nitrogênio), freios a disco em óleo, telemetria, inclinação de ~10% das estradas, limite de calor do pneu e caminhões a bateria/hidrogênio em teste são descrições gerais do setor, sem número específico. 
 - "Mais de sessenta elefantes": 363 t dividido por ~5,5 t por elefante africano adulto dá ~66 (valor aproximado, não vem das fontes acima). "Mais de cinco litros por cilindro": 106 L / 20 = 5,3 L. "Quase 4 metros" de pneu: 59/80R63 dá ~4,0 m de diâmetro por cálculo (63 pol de aro + 2 x 80% de 59 pol). O Cat 797F tem transmissão mecânica; o roteiro diz "em muitos modelos" porque a descrição diesel-elétrica vale para Liebherr, Komatsu e outros, não para todos. Todos os desenhos são esquemáticos.
 
 DICAS DE VIRALIZAÇÃO APLICADAS
 - Gancho em letras grandes no primeiro quadro, sem cartão de título; 30-50 s; cena nova a cada 3-4 s; final "manda pra um amigo" que leva de volta ao gancho; legenda com gancho + 6-7 hashtags.
 
-ROTEIRO
-1. Este caminhão carrega trezentas e sessenta e três toneladas de uma vez. Isso é o peso de mais de sessenta elefantes!
-2. O motor tem vinte cilindros e quatro mil cavalos de potência. Cada cilindro tem mais de cinco litros.
-3. Mas o motor não gira as rodas direto. Em muitos modelos, ele gira um gerador, que faz eletricidade. Essa energia move motores elétricos dentro das rodas de trás.
-4. Na descida, os motores viram geradores e freiam o caminhão. A energia vira calor em grades de resistores.
-5. Cada pneu tem quase quatro metros de altura. Do lado dele, uma pessoa parece uma formiga.
-6. Manda pra um amigo e vê de novo: são mesmo sessenta elefantes? Curte, salva e segue o Curiosidade Min!
+ROTEIRO (narração completa)
+Este caminhão carrega trezentas e sessenta e três toneladas de uma vez. Isso é o peso de mais de sessenta elefantes! Hoje você vai ver, por dentro, como ele consegue andar com tudo isso.
+Por que construir um caminhão tão grande? Porque, numa mina, o que manda é o custo por tonelada. Um caminhão maior leva mais carga por viagem, e precisa de menos motoristas para mover a mesma pedra. Escavadeiras gigantes enchem a caçamba em cerca de seis ou sete passadas.
+Um dia de trabalho é sempre o mesmo ciclo. Ele é carregado, sobe a rampa da mina, descarrega e volta vazio. E repete isso dia e noite, em muitas minas, quase sem parar. Vazio, ele pesa mais de duzentas toneladas.
+O coração do caminhão é um motor diesel de vinte cilindros. Ele tem quatro mil cavalos de potência e mais de cem litros de cilindrada. Como em qualquer diesel, cada cilindro faz quatro tempos. Primeiro, ele puxa ar. Depois, comprime esse ar até ficar muito quente. Então o combustível é injetado, pega fogo sozinho e empurra o pistão para baixo. Por fim, o pistão sobe de novo e expulsa os gases pelo escapamento.
+Quatro turbos enchem os cilindros de ar, para queimar mais combustível a cada giro. Todo esse calor precisa ir embora: o sistema de arrefecimento leva mais de mil litros de líquido. E o tanque guarda cerca de três mil e oitocentos litros de diesel.
+Mas o motor não gira as rodas direto. Existem dois jeitos de levar essa força até o chão. O primeiro é mecânico. Um conversor de torque e uma transmissão de várias marchas levam a força às rodas de trás, como num caminhão comum, só que gigante.
+O segundo jeito é o diesel-elétrico, usado em muitos modelos. O motor gira um gerador, o alternador, que faz eletricidade. Essa corrente passa por um conversor eletrônico, que controla a potência com precisão. Depois ela chega a motores elétricos instalados dentro das rodas de trás. Cada motor gira uma redução de engrenagens que multiplica a força mais de quarenta vezes. Não há caixa de marchas: o computador só controla a tensão e a corrente.
+A velocidade máxima fica por volta de sessenta quilômetros por hora. Na subida, carregado, ela cai para uns quinze quilômetros por hora. Para ajudar, algumas minas instalam fios elétricos sobre a rampa, como num trólebus, e o caminhão sobe bem mais rápido.
+As estradas da mina são feitas sob medida. Elas são largas e têm inclinação em torno de dez por cento. Quando está vazio, o peso se divide meio a meio entre os eixos. Carregado, dois terços ficam nas rodas de trás.
+Descer com tanta carga é o maior desafio. Um caminhão carregado pode pesar mais de seiscentas toneladas. Os freios comuns esquentariam demais. Então, na descida, o sistema elétrico faz o caminho inverso: os motores das rodas viram geradores. A resistência que eles criam segura o caminhão, e a energia sai em forma de calor. Esse calor é jogado em grades de resistores no teto, ventiladas por grandes ventoinhas. Esse freio elétrico pode dissipar até quatro mil e quinhentos quilowatts. Quando o caminhão precisa parar de vez, entram os freios a disco, que em alguns modelos ficam banhados em óleo.
+Os pneus têm quase quatro metros de altura. Do lado deles, uma pessoa parece uma formiga. O grande limite do pneu é o calor: rodar rápido demais com carga demais pode derreter a borracha por dentro. Por isso, muitas minas controlam a velocidade e a carga, e acompanham a pressão dos pneus por sensores. A suspensão usa cilindros com óleo e gás nitrogênio, que funcionam como molas e amortecem os buracos.
+Para descarregar, cilindros hidráulicos levantam a caçamba, e a pedra escorre em segundos. A caçamba vazia já pesa mais de quarenta toneladas. O motorista sobe por uma escada até a cabine, lá no alto. De lá, ele enxerga pouco ao redor. Por isso, câmeras e radares avisam sobre carros pequenos e pessoas perto do caminhão.
+Por ser tão caro parado, o caminhão é monitorado o tempo todo. Um sistema de telemetria acompanha a saúde do motor, a localização e o desempenho. Para trocar um pneu, a mina usa uma máquina própria, porque ele é pesado demais para erguer à mão. Só o óleo do motor passa de trezentos litros.
+Muitas minas já usam caminhões autônomos, sem motorista, guiados por GPS e sensores. E já existem testes com caminhões a bateria e a hidrogênio, para cortar o diesel.
+Manda pra um amigo e vê de novo: são mesmo sessenta elefantes? Curte, salva e segue o Curiosidade Min!

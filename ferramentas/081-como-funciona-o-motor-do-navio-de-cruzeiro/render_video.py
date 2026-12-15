@@ -1,141 +1,93 @@
-"""Vídeo 081 - motor do navio de cruzeiro (como funciona). Viral: gancho no 1º quadro, cena nova a cada 3-4 s."""
-import math
+"""Vídeo 081 (versão longa) - motor do navio de cruzeiro. Gancho no 1º quadro; uma cena por frase."""
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import shorts_lib as L
-from vlib import *  # noqa: F401,F403
+from vlib2 import *  # noqa: F401,F403
+from v081.render_video import v_seis, v_bolas, v_direto, v_gerador, v_luzes, v_agua, v_pod, v_giro
 
 ROOT = Path(__file__).parent
 VID = ROOT / "assets" / "video"
 L.CAPTION_Y = H - 430
 
 
-def v_seis(img, draw, t, lt):
-    k = ease_out_cubic(clamp01(t / 1.2))
-    for i in range(6):
-        r, c = divmod(i, 3)
-        x, y = 90 + c * 300, 640 + r * 260
-        draw.rounded_rectangle([x, y + 40, x + 270, y + 220], radius=16, fill=(60, 64, 80), outline=WHITE, width=4)
-        if r == 0:
-            piston_bank(draw, x + 15, y, 4, t + i * 0.4, 0, w=50, h=120, gap=10)
-        else:
-            piston_bank(draw, x + 15, y, 4, t + i * 0.4, 0, w=50, h=120, gap=10)
-        draw.text((x + 135, y + 190), "MOTOR %d" % (i + 1), font=font(26), fill=WHITE, anchor="mm")
-    label(draw, CX, 1230, "%d.000 CAVALOS" % int(130 * k), 58, ORANGE)
-    label(draw, CX, 1300, "(CLASSE OASIS: 97 MW)", 30, WHITE)
-
-
-def v_bolas(img, draw, t, lt, balls=True):
-    R = 230
-    cy = 930
-    draw.ellipse([CX - R, cy - R, CX + R, cy + R], fill=(55, 60, 75), outline=WHITE, width=6)
-    for dx in ((-R / 2, R / 2) if balls else ()):
-        b = ease_out_cubic(clamp01(t / 0.6))
-        draw.ellipse([CX + dx - R / 2 * b, cy - R / 2 * b, CX + dx + R / 2 * b, cy + R / 2 * b], fill=WHITE, outline=BLACK, width=3)
-        for k in range(5):
-            a = k * 2 * math.pi / 5
-            draw.polygon([(CX + dx + 30 * math.cos(a + 0.3) * b, cy + 30 * math.sin(a + 0.3) * b),
-                          (CX + dx + 12 * math.cos(a + 0.6) * b, cy + 12 * math.sin(a + 0.6) * b),
-                          (CX + dx + 12 * math.cos(a) * b, cy + 12 * math.sin(a) * b)], fill=BLACK)
-    arrow(draw, CX - R, cy + R + 50, CX + R, cy + R + 50, YELLOW, 8, 24)
-    arrow(draw, CX + R, cy + R + 50, CX - R, cy + R + 50, YELLOW, 8, 24)
-    label(draw, CX, cy + R + 120, "46 CM", 56, YELLOW)
-
-
-def v_direto(img, draw, t, lt):
-    box(draw, 130, 700, 460, 860, "MOTOR", HOT, 46)
-    box(draw, 640, 700, 950, 860, "HÉLICE", (70, 70, 90), 46)
-    draw.line([470, 780, 630, 780], fill=SOFTRED, width=10)
-    pop = ease_out_cubic(clamp01(t / 0.4))
-    r = 70 * pop
-    draw.line([550 - r, 780 - r, 550 + r, 780 + r], fill=RED, width=22)
-    draw.line([550 - r, 780 + r, 550 + r, 780 - r], fill=RED, width=22)
-    label(draw, CX, 960, "NÃO GIRA DIRETO!", 56, SOFTRED)
-
-
-def v_gerador(img, draw, t, lt):
-    box(draw, 50, 700, 300, 840, "MOTOR DIESEL", HOT, 25)
-    box(draw, 380, 700, 600, 840, "GERADOR", PURPLE, 32)
-    box(draw, 680, 700, 1030, 840, "MOTOR ELÉTRICO", BLUE, 28)
-    draw.line([300, 770, 380, 770], fill=WHITE, width=8)
-    gear(draw, 340, 770, 24, t * 6, STEEL, 8)
-    flow_dots(draw, [(600, 770), (680, 770)], t, YELLOW, n=3)
-    lightning(draw, 640, 980, 1.5)
-    label(draw, CX, 1130, "DIESEL → ELETRICIDADE → HÉLICE", 36, YELLOW)
-
-
-def v_luzes(img, draw, t, lt):
-    draw.rectangle([250, 640, 830, 1240], fill=(40, 44, 60), outline=WHITE, width=5)
-    for r in range(8):
-        for c in range(5):
-            on = ((r * 7 + c * 3 + int(t * 3)) % 4) != 0
-            draw.rectangle([280 + c * 108, 670 + r * 70, 280 + c * 108 + 80, 670 + r * 70 + 48],
-                           fill=YELLOW if on else (70, 70, 90))
-    lightning(draw, 130, 900, 1.3)
-    ey = 1180 - 480 * (0.5 + 0.5 * math.sin(t * 2))
-    draw.rectangle([840, ey, 900, ey + 60], fill=STEEL, outline=WHITE, width=3)
-    label(draw, CX, 1320, "LUZES E ELEVADORES", 44, YELLOW)
-
-
-def v_agua(img, draw, t, lt):
-    draw.rectangle([60, 980, 1020, 1240], fill=(30, 90, 170))
-    for i in range(10):
-        x = 60 + i * 100 + 20 * math.sin(t * 2 + i)
-        draw.arc([x, 960, x + 100, 1000], 0, 180, fill=WHITE, width=4)
-    draw.rounded_rectangle([380, 700, 700, 900], radius=24, fill=(70, 70, 90), outline=WHITE, width=5)
-    draw.text((540, 800), "DESSALINIZADOR", font=font(32), fill=WHITE, anchor="mm")
-    flow_dots(draw, [(540, 1000), (540, 900)], t, WATERC, n=3, r=9)
-    for k in range(4):
-        a = (t * 0.7 + k / 4) % 1
-        x, y = 700 + 200 * a, 760 + 120 * a
-        draw.ellipse([x - 14, y - 14, x + 14, y + 14], fill=(160, 220, 255), outline=WHITE, width=2)
-    label(draw, CX, 1310, "ÁGUA DO MAR → ÁGUA DOCE", 42, WATERC)
-
-
-def _hull(draw, y):
-    draw.polygon([(CX, y - 380), (CX + 150, y - 230), (CX + 150, y + 330), (CX + 90, y + 400),
-                  (CX - 90, y + 400), (CX - 150, y + 330), (CX - 150, y - 230)], fill=(200, 205, 215), outline=WHITE)
-
-
-def v_pod(img, draw, t, lt):
+def v_thrusters(img, draw, t, lt):
+    from v081.render_video import _hull
     y = 850
     _hull(draw, y)
-    for dx in (-70, 70):
-        draw.ellipse([CX + dx - 38, y + 340, CX + dx + 38, y + 440], fill=(70, 70, 90), outline=WHITE, width=3)
-    label(draw, CX, 650, "ELE FICA SOB O CASCO", 36, YELLOW)
-    label(draw, CX, 1340, "AZIPOD = MOTOR + HÉLICE", 40, ORANGE)
+    for yy in (y - 250, y - 160, y + 200):
+        draw.rectangle([CX - 150, yy - 14, CX + 150, yy + 14], fill=(70, 70, 90), outline=WHITE, width=2)
+        a = 0.5 + 0.5 * math.sin(t * 5)
+        arrow(draw, CX - 150, yy, CX - 150 - 70 * a - 20, yy, WATERC, 8, 20)
+        arrow(draw, CX + 150, yy, CX + 150 + 70 * a + 20, yy, WATERC, 8, 20)
+    label(draw, CX, 1330, "THRUSTERS: HÉLICES LATERAIS", 38, YELLOW)
 
 
-def v_giro(img, draw, t, lt):
-    y = 850
-    _hull(draw, y)
-    ang = 2 * math.pi * ease_out_cubic(clamp01(t / 2.8))
-    for dx in (-70, 70):
-        cx, cy = CX + dx, y + 390
-        draw.ellipse([cx - 60, cy - 60, cx + 60, cy + 60], outline=YELLOW, width=3)
-        dx2, dy2 = 55 * math.cos(ang), 55 * math.sin(ang)
-        draw.line([cx - dx2, cy - dy2, cx + dx2, cy + dy2], fill=WHITE, width=16)
-        draw.ellipse([cx - 15, cy - 15, cx + 15, cy + 15], fill=HOT, outline=WHITE, width=2)
-    label(draw, CX, 650, "GIRA 360°: SEM LEME", 44, YELLOW)
+def v_seis_n(n):
+    def v(img, draw, t, lt):
+        for i in range(6):
+            r, c = divmod(i, 3)
+            x, y = 90 + c * 300, 640 + r * 260
+            on = i < n
+            draw.rounded_rectangle([x, y + 40, x + 270, y + 220], radius=16, fill=(60, 64, 80) if on else (35, 38, 50),
+                                   outline=WHITE if on else (90, 90, 110), width=4)
+            if on:
+                piston_bank(draw, x + 15, y, 4, t + i * 0.4, 0, w=50, h=120, gap=10)
+            draw.text((x + 135, y + 190), "MOTOR %d" % (i + 1), font=font(26), fill=WHITE if on else (110, 110, 130), anchor="mm")
+        label(draw, CX, 1260, "%d MOTORES LIGADOS" % n, 48, YELLOW)
+    return v
+
+
+def v_ventoinha_gas(img, draw, t, lt):
+    draw.rounded_rectangle([200, 700, 880, 1000], radius=30, fill=(50, 54, 72), outline=WHITE, width=5)
+    for k in range(5):
+        a = (t * 0.6 + k / 5) % 1
+        draw.ellipse([260 + a * 540 - 16, 780 - 16, 260 + a * 540 + 16, 780 + 16], fill=(150, 150, 160))
+    draw.text((CX, 900), "LAVADOR DE GASES", font=font(40), fill=WHITE, anchor="mm")
+    label(draw, CX, 1100, "TIRA O ENXOFRE DA FUMAÇA", 40, GREEN)
 
 
 S = {}
 S["abertura"] = [hook_scene(["130 MIL", "CAVALOS", "NUM NAVIO"], "hook", VID / "hook.mp4", [YELLOW, WHITE, WHITE]),
-                 make_scene("MOTORES", BLUE, "SEIS MOTORES", "DIESEL GIGANTES", v_seis)]
-S["cilindro"] = [make_scene("O CILINDRO", BLUE, "QUASE MEIO METRO", None, lambda i, d, t, lt: v_bolas(i, d, t, lt, False)),
-                 make_scene("O CILINDRO", BLUE, "2 BOLAS DE FUTEBOL", None, v_bolas)]
+                 make_scene("MOTORES", BLUE, "SEIS MOTORES", "DIESEL GIGANTES", v_seis),
+                 make_scene("O PLANO", ORANGE, "DA COMBUSTÃO", "ATÉ A HÉLICE", stat("DO DIESEL", "ATÉ A HÉLICE", YELLOW, 120))]
+S["motor"] = [make_scene("O MOTOR", BLUE, "QUATRO TEMPOS", None, ciclo(2)),
+              make_scene("O CILINDRO", BLUE, "QUASE MEIO METRO", None, lambda i, d, t, lt: v_bolas(i, d, t, lt, False)),
+              make_scene("O CILINDRO", BLUE, "2 BOLAS DE FUTEBOL", None, v_bolas),
+              make_scene("O MOTOR", BLUE, "3 DE 16 + 3 DE 12", "CILINDROS EM V", stat("3 × 16 + 3 × 12", "CILINDROS EM V", YELLOW, 130)),
+              make_scene("O MOTOR", BLUE, "GIRAM DEVAGAR", None, stat("< 1.000", "VOLTAS POR MINUTO", YELLOW, 170))]
+S["injecao"] = [make_scene("COMBUSTÍVEL", PURPLE, "INJEÇÃO ELETRÔNICA", None, stat("COMMON RAIL", "INJEÇÃO CONTROLADA POR COMPUTADOR", YELLOW, 120)),
+                make_scene("COMBUSTÍVEL", PURPLE, "NA HORA CERTA", None, bullets(["QUANDO INJETAR", "QUANTO INJETAR", "EM CADA CILINDRO"], PURPLE)),
+                make_scene("COMBUSTÍVEL", PURPLE, "MELHOR CONTROLE", None, bullets(["MELHOR CONTROLE DA CARGA", "MENOS MANUTENÇÃO"], GREEN)),
+                make_scene("TURBO", PURPLE, "TURBOCOMPRESSOR", None, flowv(["GASES DO ESCAPE", "TURBINA GIRA", "EMPURRA MAIS AR", "MAIS POTÊNCIA"])),
+                make_scene("RESFRIAMENTO", BLUE, "ÁGUA DO MAR", "LEVA O CALOR", flowv(["MOTOR QUENTE", "ÁGUA DE RESFRIAMENTO", "TROCADOR DE CALOR", "ÁGUA DO MAR"], None, [HOT, ORANGE, PURPLE, BLUE])),
+                make_scene("MEIO AMBIENTE", GREEN, "LAVADORES", "DE GASES", v_ventoinha_gas)]
 S["eletrico"] = [make_scene("COMO FUNCIONA", ORANGE, "NÃO GIRA A HÉLICE", None, v_direto),
-                 make_scene("COMO FUNCIONA", ORANGE, "DIESEL-ELÉTRICO", None, v_gerador)]
-S["hotel"] = [make_scene("BÔNUS", GREEN, "A MESMA ENERGIA", None, v_luzes),
-              make_scene("BÔNUS", GREEN, "ÁGUA DOCE DO MAR", None, v_agua)]
+                 make_scene("COMO FUNCIONA", ORANGE, "GERADORES", None, v_gerador),
+                 make_scene("COMO FUNCIONA", ORANGE, "DIESEL-ELÉTRICO", None, stat("DIESEL-ELÉTRICO", "MOTOR → GERADOR → QUADRO ELÉTRICO", YELLOW, 100)),
+                 make_scene("COMO FUNCIONA", ORANGE, "DOIS DESTINOS", None, flowv(["QUADRO ELÉTRICO", "PROPULSÃO (HÉLICES)", "RESTO DO NAVIO"], None, [PURPLE, BLUE, GREEN]))]
+S["uso"] = [make_scene("PROPULSÃO", BLUE, "MOTORES ELÉTRICOS", "GIRAM AS HÉLICES", stat("HÉLICES", "GIRADAS POR MOTORES ELÉTRICOS", YELLOW, 150)),
+            make_scene("RESTO DO NAVIO", GREEN, "LUZES, ELEVADORES", "COZINHAS...", v_luzes),
+            make_scene("VANTAGEM", ORANGE, "SÓ LIGA O", "QUE PRECISA", stat("SÓ O NECESSÁRIO", "LIGA OS MOTORES QUE PRECISA", YELLOW, 100)),
+            make_scene("NO PORTO", GREEN, "POUCOS MOTORES", None, v_seis_n(2)),
+            make_scene("A TODA VELOCIDADE", HOT, "OS SEIS JUNTOS", None, v_seis_n(6))]
 S["azipod"] = [make_scene("PROPULSÃO", PURPLE, "PODS GIRATÓRIOS", None, v_pod),
-               make_scene("PROPULSÃO", PURPLE, "AZIPOD", None, v_giro)]
+               make_scene("PROPULSÃO", PURPLE, "AZIPOD", None, v_giro),
+               make_scene("POTÊNCIA", PURPLE, "TRÊS AZIPODS", None, stat("3 × 20 MW", "NO HARMONY OF THE SEAS", YELLOW, 150)),
+               make_scene("MANOBRAS", BLUE, "THRUSTERS", None, v_thrusters)]
+S["controle"] = [make_scene("OPERAÇÃO", GREEN, "SALA DE CONTROLE", None, stat("24 HORAS", "ENGENHEIROS MONITORAM TUDO", YELLOW, 150)),
+                 make_scene("SENSORES", GREEN, "O QUE ELES MEDEM", None, bullets(["TEMPERATURA", "PRESSÃO", "VIBRAÇÃO"], GREEN)),
+                 make_scene("MANUTENÇÃO", GREEN, "TROCA ANTES", "DE QUEBRAR", stat("ANTES", "A PEÇA É TROCADA ANTES DE QUEBRAR", YELLOW, 170))]
+S["agua"] = [make_scene("BÔNUS", BLUE, "ÁGUA DOCE", "DO MAR", v_agua),
+             make_scene("BÔNUS", BLUE, "3.300 TONELADAS", "POR DIA", stat("3.300 t", "DE ÁGUA DOCE POR DIA (CLASSE OASIS)", WATERC, 170)),
+             make_scene("SEGURANÇA", GREEN, "SISTEMA DUPLICADO", None, bullets(["UM MOTOR FALHA", "OS OUTROS ASSUMEM"], GREEN))]
+S["futuro"] = [make_scene("FUTURO", ORANGE, "E O FUTURO?", None, stat("?", "O QUE VEM A SEGUIR", YELLOW, 300)),
+               make_scene("FUTURO", ORANGE, "GÁS NATURAL", "LIQUEFEITO", stat("GNL", "EMITE MENOS POLUENTES QUE O DIESEL", GREEN, 220))]
 S["desfecho"] = [make_desfecho_ig("AGORA VOCÊ SABE!", "CURIOSIDADE DE ENGENHARIA", "@curiosidade.min", "Mais engenharia todo dia")]
 
-ORDER = ["abertura", "cilindro", "eletrico", "hotel", "azipod", "desfecho"]
-SPLITS = {"abertura": [1, 1], "cilindro": [1, 1], "eletrico": [1, 1], "hotel": [1, 1], "azipod": [1, 1]}
+ORDER = ["abertura", "motor", "injecao", "eletrico", "uso", "azipod", "controle", "agua", "futuro", "desfecho"]
+SPLITS = {k: [1] * len(v) for k, v in S.items() if len(v) > 1}
 
 if __name__ == "__main__":
     L.render(ROOT, ORDER, S, SPLITS)

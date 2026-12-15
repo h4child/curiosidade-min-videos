@@ -81,6 +81,7 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 ## Curiosidades do dia a dia
 
 - 022 Por que a cebola faz chorar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/video.mp4
+- 079 Por que a chuva tem cheiro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/079-por-que-a-chuva-tem-cheiro/video.mp4
 
 ## Virais
 

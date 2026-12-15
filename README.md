@@ -6,7 +6,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 72 vídeos em 5 temas. Cada vídeo tem 
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 073), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 077; o 073 está reservado ao gêiser, PR #2, e o 074 à Grande Mancha Vermelha, PR #3), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -84,6 +84,8 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 065 | Como funciona o esgoto? | 1:50 | [065-como-funciona-o-esgoto](1-engenharia/065-como-funciona-o-esgoto/) |
 | 066 | Como funciona uma montanha-russa? | 1:55 | [066-como-funciona-uma-montanha-russa](1-engenharia/066-como-funciona-uma-montanha-russa/) |
 | 067 | Como funciona uma estrada de asfalto? | 1:59 | [067-como-funciona-uma-estrada-de-asfalto](1-engenharia/067-como-funciona-uma-estrada-de-asfalto/) |
+| 075 | Como funciona o pneu? | 1:25 | [075-como-funciona-o-pneu](1-engenharia/075-como-funciona-o-pneu/) |
+| 076 | Como funciona o concreto armado? | 1:20 | [076-como-funciona-o-concreto-armado](1-engenharia/076-como-funciona-o-concreto-armado/) |
 
 ## Geologia
 

@@ -1,0 +1,51 @@
+Como funciona o pneu?
+Série: Engenharia (como funciona + problemas resolvidos ao longo do tempo)  |  Duração: 1:25  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: videos_ia/videos/como-funciona-o-pneu (repositório privado)
+Final: versão Instagram (curte, salva e segue @curiosidade.min). Textos dentro da área segura dos Reels.
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Ele parece só borracha, mas segura um carro inteiro 🛞💨 Salva pra lembrar e manda pra quem entende de carro 👇
+
+Por dentro do pneu: o ar comprimido sustenta o peso, e cada parte nasceu de um problema resolvido ao longo do tempo: vulcanização (1839), pneu de ar (1888), negro de fumo, pneu sem câmara e pneu radial (1946). E os sulcos que escoam a água da chuva.
+
+Segue @curiosidade.min pra mais engenharia todo dia 🚀
+
+#engenharia #pneu #carros #borracha #historia #tecnologia #curiosidades #ciencia #reels
+
+Créditos: vídeos Pexels (uso livre); música Fox Tale Waltz Part 1, Kevin MacLeod (incompetech.com, CC BY 4.0).
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #pneu #carros #borracha #historia #tecnologia #curiosidades #ciencia #reels
+
+FONTES
+- Vídeos reais (Pexels, licença Pexels: uso livre, sem atribuição obrigatória): pneu girando (Alex Vo, 40308616), calibrando pneu (Ojyrai Films, 8651811), borracha (Syed Shahzaib, 27928827 e 27999064), pneu rolando (KoolShooters, 8104040), reparo de pneu (Tamoor Ahmed, 20713795), pneu na chuva (Erik Mclean, 13891268). Imagens ilustrativas: não mostram exatamente cada processo citado.
+- Vulcanização: Charles Goodyear, 1839 (patente em 1844) (Smithsonian / Encyclopaedia Britannica: "Charles Goodyear")
+- Pneu pneumático: John Boyd Dunlop, 1888, para o triciclo do filho (Britannica: "John Boyd Dunlop")
+- Negro de fumo como reforço da borracha, a partir do início do século XX (Britannica: "carbon black")
+- Pneu sem câmara (tubeless): anos 1940 (Goodrich, 1947)
+- Pneu radial: Michelin, 1946 (Michelin, história do pneu radial)
+- Música: Fox Tale Waltz Part 1, Kevin MacLeod (incompetech.com), CC BY 4.0.
+- Narração: edge-tts pt-BR-AntonioNeural. Gráficos e diagramas procedurais (Pillow).
+
+O QUE É APROXIMADO
+- "No começo do século vinte" (negro de fumo): data aproximada, a adoção foi gradual (~1910).
+- "Anos 1940" para o pneu sem câmara: o primeiro comercial é de 1947.
+- Os gráficos e desenhos são ilustrações, sem escala.
+
+ROTEIRO (narração)
+1. Como funciona um pneu? Ele parece só borracha, mas segura um carro inteiro. E cada parte dele nasceu de um problema.
+2. O segredo é o ar. O ar comprimido empurra para todos os lados e sustenta o peso do carro. A borracha só segura o ar.
+3. Primeiro problema: a borracha natural derrete no calor e racha no frio. Em mil oitocentos e trinta e nove, Charles Goodyear descobriu a vulcanização: borracha com enxofre e calor fica resistente e elástica.
+4. Segundo problema: as rodas duras sacudiam demais. Em mil oitocentos e oitenta e oito, John Dunlop criou o pneu cheio de ar, para o triciclo do filho.
+5. Terceiro problema: a borracha gastava rápido. No começo do século vinte, misturaram nela fuligem, o negro de fumo, e o pneu passou a durar muito mais.
+6. Quarto problema: um furo esvaziava o pneu na hora. Nos anos mil novecentos e quarenta, surgiu o pneu sem câmara, que perde ar muito mais devagar.
+7. Quinto problema: o pneu de camadas cruzadas esquentava e gastava rápido. Em mil novecentos e quarenta e seis, a Michelin lançou o pneu radial, com cintas de aço sob a borracha. Ele esquenta menos e dura mais.
+8. E na chuva? Os sulcos empurram a água para fora, e a borracha continua tocando o chão.
+9. Curte, salva e segue o Curiosidade Min pra mais engenharia!
+
+DICAS PARA POSTAR
+- Poste como Reels; narração e trilha já estão no vídeo. Capa: capa.jpg.
+- Estilo visual diferente dos vídeos 001-067: vídeo real de banco livre + diagramas simples em vez de ilustração completa.

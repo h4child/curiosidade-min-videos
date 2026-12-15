@@ -1,0 +1,49 @@
+Como funciona o concreto armado?
+Série: Engenharia (como funciona + problemas resolvidos ao longo do tempo)  |  Duração: 1:20  |  Formato: Reels vertical 9:16 (1080x1920)
+Vídeo: videos_ia/videos/como-funciona-o-concreto-armado (repositório privado)
+Final: versão Instagram (curte, salva e segue @curiosidade.min). Textos dentro da área segura dos Reels.
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Sozinho, o concreto tem um ponto fraco 🏗️ Salva e manda pra quem curte construção 👇
+
+Como o concreto armado sustenta prédios e pontes, e os problemas que a engenharia foi resolvendo: aço dentro do concreto (Monier, 1867), concreto protendido (Freyssinet, 1928), aditivos superplastificantes (anos 1970) e o cobrimento que protege o aço da ferrugem.
+
+Segue @curiosidade.min pra mais engenharia todo dia 🚀
+
+#engenharia #concreto #construcao #arquitetura #historia #tecnologia #curiosidades #ciencia #reels
+
+Créditos: música Ranz des Vaches, Kevin MacLeod (incompetech.com, CC BY 4.0).
+------------------------------
+
+HASHTAGS (separadas)
+#engenharia #concreto #construcao #arquitetura #historia #tecnologia #curiosidades #ciencia #reels
+
+FONTES
+- Concreto resiste bem à compressão e mal à tração (Portland Cement Association; livros-texto de estruturas)
+- Joseph Monier, patente de vasos de concreto com armação de aço, 1867 (Britannica: "reinforced concrete")
+- Eugène Freyssinet, concreto protendido, patente de 1928 (Britannica: "prestressed concrete")
+- Aditivos superplastificantes, difundidos a partir dos anos 1970 (ACI, "Chemical Admixtures")
+- Aço e concreto têm dilatação térmica parecida; o concreto alcalino protege o aço da corrosão (ACI / PCA)
+- Música: Ranz des Vaches, Kevin MacLeod (incompetech.com), CC BY 4.0.
+- Narração: edge-tts pt-BR-AntonioNeural. Desenhos 100% procedurais (Pillow).
+
+O QUE É APROXIMADO
+- "A partir dos anos setenta" (superplastificantes): difusão gradual, desenvolvidos desde os anos 1960.
+- "Vários centímetros" de cobrimento: depende da norma e do ambiente (tipicamente de 2 a 5 cm).
+- Os desenhos de vigas e poros são ilustrações, sem escala.
+
+ROTEIRO (narração)
+1. Como funciona o concreto armado? Ele sustenta prédios e pontes gigantes. Mas sozinho, o concreto tem um ponto fraco.
+2. O concreto aguenta muito peso apertando, mas rompe fácil quando é esticado. Numa viga que entorta, a parte de baixo racha.
+3. Primeiro problema: como resistir a ser esticado? Em mil oitocentos e sessenta e sete, o jardineiro Joseph Monier patenteou vasos de concreto com tela de aço dentro. O aço aguenta esticar, e o concreto aguenta apertar.
+4. E isso funciona porque aço e concreto dilatam quase igual com o calor, e o concreto protege o aço da ferrugem.
+5. Segundo problema: o concreto armado ainda racha um pouco sob carga. A partir de mil novecentos e vinte e oito, o engenheiro francês Eugène Freyssinet criou o concreto protendido: o aço é esticado antes, e aperta o concreto, que quase não racha.
+6. Terceiro problema: concreto com muita água fica poroso e fraco. A partir dos anos mil novecentos e setenta, os aditivos superplastificantes permitiram usar menos água, e fazer concreto bem mais resistente.
+7. Quarto problema: se a água chega no aço, ele enferruja e racha o concreto. Por isso o aço fica coberto por vários centímetros de concreto.
+8. Curte, salva e segue o Curiosidade Min pra mais engenharia!
+
+DICAS PARA POSTAR
+- Poste como Reels; narração e trilha já estão no vídeo. Capa: capa.jpg.
+- Estilo visual diferente dos vídeos 001-067 (desenho simples em vez de ilustração completa).

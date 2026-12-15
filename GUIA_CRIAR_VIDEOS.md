@@ -1,4 +1,4 @@
-# Como criar um vídeo novo (guia completo)
+9# Como criar um vídeo novo (guia completo)
 
 Serve para qualquer sessão (ou pessoa) criar um Reel só com este repositório. O código está em `ferramentas/`; o exemplo pronto para copiar está em `ferramentas/exemplo-video/` (é o vídeo do concreto armado; os clipes dele ficam no `videos_ia`, então troque os caminhos de `assets/video/` pelos seus clipes). Os vídeos antigos (001-067) foram feitos com outro processo (narração Chatterbox, ilustração completa) e não seguem este guia.
 
@@ -8,7 +8,6 @@ Serve para qualquer sessão (ou pessoa) criar um Reel só com este repositório.
 - **Área segura:** nada importante nos ~250 px de cima nem nos ~340 px de baixo (interface dos Reels). A legenda queimada fica em `L.CAPTION_Y = H - 430`.
 - **Mídia real antes de criar:** primeiro pesquisar na internet vídeos e fotos reais de licença livre (item 3). Diagramas feitos por código só onde não existir imagem que mostre o fato. **O vídeo sempre abre com vídeo real** (tela cheia), nunca com imagem parada.
 - **Fatos conferidos:** datas, nomes e números vêm de fontes (item 2). O que for aproximado vai em "O QUE É APROXIMADO" no `informacoes.txt`.
-- **Engenharia "como funciona":** além de explicar, mostrar os problemas resolvidos ao longo do tempo ("PROBLEMA n" -> "A SOLUÇÃO" e linha do tempo na tela). Curiosidades gerais (ciência, espaço, natureza) seguem a estrutura abertura -> fato -> explicação -> final.
 - Duração: 30 a 90 s (a biblioteca recusa narração fora de 15-45 s por padrão; para mais, passar `max_total=95` em `gen_narration`).
 - Não publicar no Instagram sem o Rodgger pedir.
 

@@ -1,0 +1,42 @@
+Como funciona o motor de um navio de cruzeiro?
+Série: Engenharia, como funciona hoje (formato viral)  |  Duração: 0:41  |  Formato: Reels vertical 9:16 (1080x1920)
+Final: versão Instagram (curte, salva e segue @curiosidade.min), em loop com o gancho do início. Textos dentro da área segura dos Reels.
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Um navio de cruzeiro esconde 130 mil cavalos no casco 🚢 Manda pra um amigo que ama cruzeiro 👇
+
+Na classe Oasis são seis motores diesel Wärtsilä 46, quase 97 megawatts no total. Cada cilindro tem 46 cm de diâmetro. Os motores não giram a hélice direto: giram geradores, e a eletricidade alimenta motores elétricos. A mesma energia acende as luzes, liga os elevadores e ainda faz água doce a partir do mar. A propulsão fica em pods giratórios, os azipods, que giram 360 graus.
+
+Segue @curiosidade.min pra mais engenharia todo dia 🚀
+
+#cruzeiro #navio #engenharia #motor #curiosidades #fatos #reels
+
+Créditos: vídeos Pexels (licença livre); música "Odyssey", Kevin MacLeod (incompetech.com), CC BY 4.0, a partir de 0:30, volume ~7%.
+------------------------------
+
+HASHTAGS (separadas)
+#cruzeiro #navio #engenharia #motor #curiosidades #fatos #reels
+
+FONTES / CRÉDITOS
+- Mídia: Vídeo Pexels (licença livre): "Aerial View of Cruise Ship on Open Sea" (Pimon Kumsri, ID 31198051, abertura, de 5 s a 17 s). Também baixado e usado em apenas um painel não utilizado: "Cruise Ship on Sea" (Albert Yu, ID 13085773).
+- Fatos: Wärtsilä, Oasis of the Seas (wartsila.com/marine/customer-segments/references/cruise/oasis-of-the-seas): seis motores Wärtsilä 46 (três de 16 e três de 12 cilindros), mais de 96 MW (97.020 kW), energia convertida em eletricidade também para o serviço de bordo, evaporadores que produzem água doce.
+- Fatos: Wärtsilä, enciclopédia (Azipod): propulsor elétrico em pod giratório com motor AC e hélice de passo fixo; o Harmony of the Seas tem três Azipods de 20 MW.
+- Fatos: Diâmetro do cilindro de 460 mm: especificação conhecida da família Wärtsilä 46 (não reconferida em página nesta sessão).
+- Música: "Odyssey", Kevin MacLeod (incompetech.com), CC BY 4.0, a partir de 0:30, volume ~7%. Faixa do repositório privado videos_ia (assets/preview_music).
+- Narração: edge-tts pt-BR-AntonioNeural, ritmo +20% (equivalente ao pedido de ~1,12x; a voz Alex/Chatterbox não é usada neste guia).
+
+O QUE É APROXIMADO
+- "Mais de cem mil cavalos": 97 MW = ~130 mil cv, valor da classe Oasis (outros cruzeiros têm menos). "Duas bolas de futebol lado a lado": bola oficial ~22 cm, 2 x 22 = 44 cm < 46 cm. "Giram 360 graus" e "quase dispensa o leme": vale para navios com azipods (Oasis usa azipods; navios com hélice convencional têm leme). Os desenhos dos motores (seis blocos com pistões) são esquemáticos, não mostram os motores reais.
+
+DICAS DE VIRALIZAÇÃO APLICADAS
+- Gancho em letras grandes no primeiro quadro, sem cartão de título; 30-50 s; cena nova a cada 3-4 s; final "manda pra um amigo" que leva de volta ao gancho; legenda com gancho + 6-7 hashtags.
+
+ROTEIRO
+1. Um navio de cruzeiro gigante esconde mais de cem mil cavalos de potência no casco. São seis motores diesel enormes!
+2. Cada cilindro desses motores tem quase meio metro de diâmetro. Cabem duas bolas de futebol lado a lado.
+3. Mas eles não giram a hélice direto. Eles giram geradores, e a eletricidade vai para motores elétricos.
+4. A mesma eletricidade acende as luzes e liga os elevadores. E ainda faz água doce a partir da água do mar.
+5. A propulsão fica em pods giratórios, os azipods. Eles giram em trezentos e sessenta graus, e o navio quase dispensa o leme.
+6. Manda pra um amigo que ama cruzeiro e vê de novo o começo. Curte, salva e segue o Curiosidade Min!

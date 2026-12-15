@@ -69,6 +69,7 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 014 Como se formam os diamantes?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/014-como-se-formam-os-diamantes/video.mp4
 - 015 Por que o mar é salgado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/015-por-que-o-mar-e-salgado/video.mp4
 - 016 Como se formam as cavernas?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/016-como-se-formam-as-cavernas/video.mp4
+- 073 O gêiser que erupciona na hora certa: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/073-geiser-old-faithful/video.mp4
 ## Psicologia do dia a dia
 
 - 017 Por que achamos que todo mundo está olhando?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/video.mp4

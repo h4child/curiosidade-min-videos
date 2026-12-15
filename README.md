@@ -6,7 +6,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 72 vídeos em 5 temas. Cada vídeo tem 
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 073), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 074), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -94,6 +94,7 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 014 | Como se formam os diamantes? | 1:45 | [014-como-se-formam-os-diamantes](2-geologia/014-como-se-formam-os-diamantes/) |
 | 015 | Por que o mar é salgado? | 1:42 | [015-por-que-o-mar-e-salgado](2-geologia/015-por-que-o-mar-e-salgado/) |
 | 016 | Como se formam as cavernas? | 1:37 | [016-como-se-formam-as-cavernas](2-geologia/016-como-se-formam-as-cavernas/) |
+| 073 | O gêiser que erupciona na hora certa | 0:35 | [073-geiser-old-faithful](2-geologia/073-geiser-old-faithful/) |
 
 ## Psicologia do dia a dia
 

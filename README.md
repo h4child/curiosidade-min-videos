@@ -84,8 +84,8 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 065 | Como funciona o esgoto? | 1:50 | [065-como-funciona-o-esgoto](1-engenharia/065-como-funciona-o-esgoto/) |
 | 066 | Como funciona uma montanha-russa? | 1:55 | [066-como-funciona-uma-montanha-russa](1-engenharia/066-como-funciona-uma-montanha-russa/) |
 | 067 | Como funciona uma estrada de asfalto? | 1:59 | [067-como-funciona-uma-estrada-de-asfalto](1-engenharia/067-como-funciona-uma-estrada-de-asfalto/) |
-| 080 | Como funciona o caminhão de mineração? (viral) | 0:43 | [080-como-funciona-o-caminhao-de-mineracao](1-engenharia/080-como-funciona-o-caminhao-de-mineracao/) |
-| 081 | Como funciona o motor de um navio de cruzeiro? (viral) | 0:41 | [081-como-funciona-o-motor-do-navio-de-cruzeiro](1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/) |
+| 080 | Como funciona o caminhão de mineração? (viral, detalhado) | 4:22 | [080-como-funciona-o-caminhao-de-mineracao](1-engenharia/080-como-funciona-o-caminhao-de-mineracao/) |
+| 081 | Como funciona o motor de um navio de cruzeiro? (viral, detalhado) | 2:30 | [081-como-funciona-o-motor-do-navio-de-cruzeiro](1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/) |
 | 075 | Como funciona o pneu? | 1:25 | [075-como-funciona-o-pneu](1-engenharia/075-como-funciona-o-pneu/) |
 | 076 | Como funciona o concreto armado? | 1:20 | [076-como-funciona-o-concreto-armado](1-engenharia/076-como-funciona-o-concreto-armado/) |
 
@@ -123,7 +123,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | # | Vídeo | Duração | Pasta |
 |---|---|---|---|
 | 068 | A Torre Eiffel cresce no verão? | 0:39 | [068-a-torre-eiffel-cresce-no-verao](5-virais/068-a-torre-eiffel-cresce-no-verao/) |
-| 069 | Por que a janela do avião é redonda? | 0:43 | [069-por-que-a-janela-do-aviao-e-redonda](5-virais/069-por-que-a-janela-do-aviao-e-redonda/) |
+| 069 | Por que a janela do avião é redonda? | 4:22 | [069-por-que-a-janela-do-aviao-e-redonda](5-virais/069-por-que-a-janela-do-aviao-e-redonda/) |
 | 070 | Por que o estômago não se digere? | 0:46 | [070-por-que-o-estomago-nao-se-digere](5-virais/070-por-que-o-estomago-nao-se-digere/) |
 | 071 | O lago que matou 1.700 pessoas em uma noite | 0:52 | [071-o-lago-que-matou-1700-pessoas-em-uma-noite](5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/) |
 | 072 | O cemitério de naves espaciais: ponto Nemo | 0:51 | [072-o-cemiterio-de-naves-espaciais-ponto-nemo](5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/) |

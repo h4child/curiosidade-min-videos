@@ -1,152 +1,192 @@
-"""Vídeo 080 - caminhão de mineração (como funciona). Viral: gancho no 1º quadro, cena nova a cada 3-4 s."""
-import math
+"""Vídeo 080 (versão longa) - caminhão de mineração. Gancho no 1º quadro; uma cena por frase."""
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import shorts_lib as L
-from vlib import *  # noqa: F401,F403
+from vlib2 import *  # noqa: F401,F403
+from v080.render_video import (v_elefantes, v_motor, v_direto, v_gerador, v_rodas, v_descida, v_grade,
+                               v_pneu, v_formiga)
 
 ROOT = Path(__file__).parent
 VID = ROOT / "assets" / "video"
 L.CAPTION_Y = H - 430
+GROUND = (120, 100, 80)
 
 
-def v_elefantes(img, draw, t, lt):
-    # 66 bolinhas (elefantes de ~5,5 t) enchendo a caçamba
-    n = int(66 * ease_out_cubic(clamp01(t / 2.6)))
-    truck(draw, 640, 1000, 0.95, ang=t * 2)
-    for i in range(n):
-        r, c = divmod(i, 11)
-        x, y = 300 + c * 30, 640 + r * 30
-        draw.ellipse([x - 12, y - 12, x + 12, y + 12], fill=(170, 175, 190), outline=WHITE, width=2)
-    label(draw, CX, 1230, "%d ELEFANTES" % max(n, 1), 56, YELLOW)
-    label(draw, CX, 1300, "363 TONELADAS", 38, WHITE)
+def v_ciclo(img, draw, t, lt):
+    pts = [(300, 760), (780, 760), (780, 1100), (300, 1100)]
+    names = ["CARREGA", "SOBE", "DESCARREGA", "VOLTA VAZIO"]
+    act = int(t / 1.0) % 4
+    for i, (p, n) in enumerate(zip(pts, names)):
+        box(draw, p[0] - 130, p[1] - 45, p[0] + 130, p[1] + 45, n, ORANGE if i == act else (60, 64, 90), 30)
+    loop = pts + [pts[0]]
+    for a, b in zip(loop[:-1], loop[1:]):
+        draw.line([a, b], fill=WHITE, width=5)
+    flow_dots(draw, loop, t, YELLOW, n=6, r=11, speed=0.25)
 
 
-def v_motor(img, draw, t, lt):
-    piston_bank(draw, 150, 700, 5, t, 0, w=70, h=160, gap=14)
-    piston_bank(draw, 560, 700, 5, t + 0.7, 0, w=70, h=160, gap=14)
-    draw.rectangle([120, 880, 960, 960], fill=(60, 64, 80), outline=WHITE, width=4)
-    label(draw, CX, 600, "20 CILINDROS", 60, YELLOW)
-    label(draw, CX, 1080, "4.000 CAVALOS", 64, ORANGE)
-    label(draw, CX, 1160, "(MOTOR DIESEL CAT C175-20)", 28, WHITE)
-
-
-def v_cilindro(img, draw, t, lt):
-    ph = 0.5 + 0.5 * math.sin(t * 6)
-    draw.rounded_rectangle([380, 620, 700, 1050], radius=20, fill=(55, 60, 75), outline=WHITE, width=5)
-    py = 650 + 170 * ph
-    draw.rectangle([395, py, 685, py + 90], fill=STEEL, outline=WHITE, width=3)
-    draw.line([540, py + 90, 540, 1130], fill=WHITE, width=14)
-    # garrafa de refrigerante 2 L ao lado
-    draw.rounded_rectangle([780, 800, 860, 1050], radius=22, fill=(150, 60, 40), outline=WHITE, width=3)
-    draw.rectangle([805, 760, 835, 800], fill=(150, 60, 40), outline=WHITE, width=3)
-    label(draw, 820, 1100, "2 L", 34, WHITE)
-    label(draw, 540, 1190, "+ DE 5 LITROS POR CILINDRO", 40, YELLOW)
-
-
-def v_direto(img, draw, t, lt):
-    box(draw, 130, 700, 460, 860, "MOTOR", HOT, 46)
-    box(draw, 640, 700, 950, 860, "RODAS", (70, 70, 90), 46)
-    draw.line([470, 780, 630, 780], fill=SOFTRED, width=10)
-    # X vermelho
-    pop = ease_out_cubic(clamp01(t / 0.4))
-    r = 70 * pop
-    draw.line([550 - r, 780 - r, 550 + r, 780 + r], fill=RED, width=22)
-    draw.line([550 - r, 780 + r, 550 + r, 780 - r], fill=RED, width=22)
-    label(draw, CX, 960, "NÃO GIRA DIRETO!", 56, SOFTRED)
-
-
-def v_gerador(img, draw, t, lt):
-    box(draw, 80, 700, 330, 840, "MOTOR DIESEL", HOT, 25)
-    box(draw, 420, 700, 670, 840, "GERADOR", PURPLE, 34)
-    box(draw, 760, 700, 1010, 840, "ELETRICIDADE", BLUE, 28)
-    draw.line([330, 770, 420, 770], fill=WHITE, width=8)
-    gear(draw, 375, 770, 26, t * 6, STEEL, 8)
-    flow_dots(draw, [(670, 770), (760, 770)], t, YELLOW, n=3)
-    lightning(draw, 880, 960, 1.4)
-    label(draw, CX, 1100, "O MOTOR GIRA UM GERADOR", 44, YELLOW)
-
-
-def v_rodas(img, draw, t, lt):
-    truck(draw, 640, 1050, 0.9, ang=t * 4)
-    wx, wy = 640 + 40 * 0.9, 1050 - 4
-    flow_dots(draw, [(330, 760), (330, 800), (830, 800), (830, 940), (wx, wy)], t, YELLOW, n=9, r=11, speed=0.45)
-    label(draw, CX, 640, "MOTORES ELÉTRICOS NAS RODAS", 40, YELLOW)
-    label(draw, CX, 1290, "DIESEL-ELÉTRICO", 52, ORANGE)
-
-
-def v_descida(img, draw, t, lt):
-    # rampa em descida
-    ang = 0.28
+def v_trolley(img, draw, t, lt):
+    ang = 0.22
     draw.polygon([(40, 760), (1040, 760 + 1000 * math.tan(ang)), (40, 1500)], fill=(95, 80, 65), outline=WHITE)
-    rot = ang
-    # caminhão sobre a rampa (desenhado em offscreen e rotacionado)
     lay = Image.new("RGBA", (1000, 600), (0, 0, 0, 0))
     d2 = ImageDraw.Draw(lay)
-    truck(d2, 560, 380, 0.7, ang=t * 3, glow=clamp01(lt * 2))
-    lay = lay.rotate(-math.degrees(rot), resample=Image.BICUBIC, center=(500, 300))
+    truck(d2, 560, 380, 0.7, ang=t * 4)
+    d2.line([100, 40, 960, 40], fill=YELLOW, width=6)
+    d2.line([370, 40, 420, 120], fill=YELLOW, width=6)
+    lay = lay.rotate(math.degrees(-ang), resample=Image.BICUBIC, center=(500, 300))
     img.paste(lay, (190, 560), lay)
-    label(draw, CX, 640, "DESCIDA: MOTORES VIRAM GERADORES", 34, YELLOW)
+    label(draw, CX, 640, "FIO ELÉTRICO SOBRE A RAMPA", 38, YELLOW)
+    label(draw, CX, 710, "14,9 → 23,9 KM/H (LIEBHERR T 284)", 28, WHITE)
 
 
-def v_grade(img, draw, t, lt):
-    heat = clamp01(lt * 1.6)
-    draw.rectangle([180, 700, 900, 1000], fill=(40, 40, 52), outline=WHITE, width=5)
-    for i in range(8):
-        x = 220 + i * 85
-        c = lerp_color((110, 110, 120), HOT, heat)
-        draw.line([x, 730, x, 970], fill=c, width=16)
-    for k in range(6):
-        a = (t * 0.8 + k / 6) % 1
-        draw.ellipse([260 + k * 110 - 18, 690 - 130 * a - 18, 260 + k * 110 + 18, 690 - 130 * a + 18],
-                     fill=lerp_color(HOT, (255, 220, 120), a))
-    label(draw, CX, 1090, "GRADES DE RESISTORES", 46, WHITE)
-    label(draw, CX, 1160, "ENERGIA VIRA CALOR", 46, HOT)
+def v_estrada(img, draw, t, lt):
+    draw.polygon([(60, 1100), (1020, 800), (1020, 1000), (60, 1260)], fill=(110, 95, 80), outline=WHITE)
+    draw.line([60, 1100, 1020, 800], fill=YELLOW, width=4)
+    draw.line([60, 1260, 1020, 1000], fill=YELLOW, width=4)
+    draw.line([60, 1100, 1020, 1100], fill=WHITE, width=3)
+    draw.line([1020, 800, 1020, 1100], fill=WHITE, width=3)
+    label(draw, 880, 1050, "≈ 10 %", 44, YELLOW)
+    arrow(draw, 300, 1000, 300, 1160, YELLOW, 6, 20)
+    arrow(draw, 300, 1160, 300, 1000, YELLOW, 6, 20)
+    label(draw, 200, 1080, "LARGA", 34, WHITE)
 
 
-def v_pneu(img, draw, t, lt):
-    k = ease_out_cubic(clamp01(t / 0.8))
-    r = 330 * k
-    cy = 1000
-    draw.ellipse([CX - r, cy - r, CX + r, cy + r], fill=(25, 25, 28), outline=WHITE, width=6)
-    draw.ellipse([CX - r * 0.5, cy - r * 0.5, CX + r * 0.5, cy + r * 0.5], fill=(140, 140, 145), outline=WHITE, width=4)
-    for kk in range(12):
-        a = t * 1.5 + kk * math.pi / 6
-        draw.line([CX + r * 0.55 * math.cos(a), cy + r * 0.55 * math.sin(a),
-                   CX + r * 0.95 * math.cos(a), cy + r * 0.95 * math.sin(a)], fill=(60, 60, 64), width=12)
-    arrow(draw, 960, cy - 330, 960, cy + 330, YELLOW, 8, 24)
-    arrow(draw, 960, cy + 330, 960, cy - 330, YELLOW, 8, 24)
-    label(draw, 890, cy, "4 m", 50, YELLOW)
+def v_eixos(loaded):
+    def v(img, draw, t, lt):
+        truck(draw, 640, 1000, 0.95, ang=0)
+        fx, rx = 350, 680
+        f, r = (33, 67) if loaded else (50, 50)
+        for x, p in ((fx, f), (rx, r)):
+            h = p * 5
+            draw.rectangle([x - 50, 1250 - h, x + 50, 1250], fill=ORANGE if loaded else BLUE, outline=WHITE, width=3)
+            draw.text((x, 1250 - h - 30), "%d%%" % p, font=font(46), fill=WHITE, anchor="mm")
+        label(draw, CX, 1330, "CARREGADO" if loaded else "VAZIO", 40, YELLOW)
+    return v
 
 
-def v_formiga(img, draw, t, lt):
-    ground = 1230
-    draw.ellipse([CX - 330 + 100, ground - 660, CX + 330 + 100, ground], fill=(25, 25, 28), outline=WHITE, width=6)
-    draw.ellipse([CX - 165 + 100, ground - 495, CX + 165 + 100, ground - 165], fill=(140, 140, 145), outline=WHITE, width=4)
-    pk = ease_out_cubic(clamp01(t / 0.5))
-    person(draw, 190, ground, 118 * pk, YELLOW)
-    label(draw, 190, ground + 60, "1,8 m", 34, YELLOW)
-    draw.line([60, ground, 1020, ground], fill=(120, 100, 80), width=6)
+def v_tilt(img, draw, t, lt):
+    k = ease_out_cubic(clamp01(t / 2.5))
+    truck(draw, 640, 1050, 0.9, tilt=0.6 * k)
+    for i in range(10):
+        a = (t * 0.8 + i / 10) % 1
+        if k > 0.4:
+            draw.ellipse([780 + 160 * a - 12, 790 + 330 * a * a - 12, 780 + 160 * a + 12, 790 + 330 * a * a + 12], fill=(120, 110, 100), outline=WHITE, width=2)
+    label(draw, CX, 640, "CILINDROS HIDRÁULICOS LEVANTAM", 34, YELLOW)
+
+
+def v_escada(img, draw, t, lt):
+    truck(draw, 700, 1100, 0.9)
+    k = clamp01(t / 4)
+    draw.line([240, 1230, 300, 870], fill=STEEL, width=8)
+    draw.line([262, 1230, 322, 870], fill=STEEL, width=8)
+    for i in range(7):
+        y = 1210 - i * 52
+        draw.line([244 + (1210 - y) * 0.165, y, 266 + (1210 - y) * 0.165, y], fill=STEEL, width=6)
+    person(draw, 180 + 100 * k, 1230 - 340 * k, 90, YELLOW)
+    label(draw, CX, 650, "ESCADA ATÉ A CABINE", 42, YELLOW)
+
+
+def v_radar(img, draw, t, lt):
+    truck(draw, 700, 1050, 0.9)
+    for k in range(3):
+        a = (t * 0.8 + k / 3) % 1
+        r = 60 + 330 * a
+        draw.arc([480 - r, 860 - r, 480 + r, 860 + r], 150, 210, fill=lerp_color(YELLOW, (60, 60, 80), a), width=8)
+    draw.rounded_rectangle([130, 1120, 250, 1180], radius=14, fill=SKY, outline=WHITE, width=3)
+    draw.ellipse([140, 1160, 170, 1190], fill=BLACK)
+    draw.ellipse([210, 1160, 240, 1190], fill=BLACK)
+    label(draw, CX, 650, "CÂMERAS E RADARES AVISAM", 38, YELLOW)
+
+
+def v_telemetria(img, draw, t, lt):
+    truck(draw, 520, 1050, 0.7)
+    for k in range(3):
+        a = (t * 0.7 + k / 3) % 1
+        r = 40 + 200 * a
+        draw.arc([520 - r, 640 - r, 520 + r, 640 + r], 220, 320, fill=lerp_color(CYAN, (60, 60, 80), a), width=8)
+    for i, (n, v) in enumerate((("MOTOR", 0.8), ("POSIÇÃO", 1.0), ("DESEMPENHO", 0.6))):
+        y = 760 + i * 70
+        draw.text((730, y), n, font=font(26), fill=WHITE, anchor="lm")
+        draw.rectangle([730, y + 18, 730 + 280 * v, y + 36], fill=GREEN)
+    label(draw, CX, 1330, "TELEMETRIA", 40, YELLOW)
+
+
+def v_autonomo(img, draw, t, lt):
+    truck(draw, 640, 1050, 0.9)
+    draw.ellipse([CX - 40, 640 - 40, CX + 40, 640 + 40], fill=BLUE, outline=WHITE, width=4)
+    draw.text((CX, 640), "GPS", font=font(30), fill=WHITE, anchor="mm")
+    flow_dots(draw, [(CX, 690), (500, 840)], t, CYAN, n=3, r=8)
+    label(draw, CX, 1330, "SEM MOTORISTA", 44, YELLOW)
 
 
 S = {}
-S["abertura"] = [L_hook := hook_scene(["363", "TONELADAS", "DE UMA VEZ"], "hook", VID / "hook.mp4", [YELLOW, WHITE, WHITE]),
-                 make_scene("PESO", ORANGE, "MAIS DE 60", "ELEFANTES", v_elefantes)]
+S["abertura"] = [hook_scene(["363", "TONELADAS", "DE UMA VEZ"], "hook", VID / "hook.mp4", [YELLOW, WHITE, WHITE]),
+                 make_scene("PESO", ORANGE, "MAIS DE 60", "ELEFANTES", v_elefantes),
+                 make_scene("O PLANO", ORANGE, "POR DENTRO", None, stat("POR DENTRO", "COMO ELE ANDA COM TUDO ISSO", YELLOW, 130))]
+S["porque"] = [make_scene("POR QUÊ?", BLUE, "TÃO GRANDE?", None, stat("?", "POR QUE CONSTRUIR TÃO GRANDE?", YELLOW, 300)),
+               make_scene("POR QUÊ?", BLUE, "O QUE MANDA", None, stat("CUSTO / t", "O CUSTO POR TONELADA", YELLOW, 150)),
+               make_scene("POR QUÊ?", BLUE, "UM GRANDE VENCE", None, bullets(["MAIS CARGA POR VIAGEM", "MENOS MOTORISTAS"], BLUE)),
+               make_scene("CARGA", ORANGE, "6 A 7 PASSADAS", None, panel("carga", VID / "carga.mp4", "ESCAVADEIRA ENCHE A CAÇAMBA", "EM CERCA DE 6 A 7 PASSADAS"))]
+S["ciclo"] = [make_scene("UM DIA", GREEN, "O MESMO CICLO", None, stat("CICLO", "O MESMO TRABALHO TODO DIA", YELLOW, 170)),
+              make_scene("UM DIA", GREEN, "CARREGA, SOBE...", None, v_ciclo),
+              make_scene("UM DIA", GREEN, "DIA E NOITE", None, stat("24 h", "EM MUITAS MINAS, QUASE SEM PARAR", YELLOW, 200)),
+              make_scene("PESO", GREEN, "VAZIO", None, stat("> 200 t", "O CAMINHÃO VAZIO", YELLOW, 170))]
 S["motor"] = [make_scene("O MOTOR", BLUE, "20 CILINDROS", None, v_motor),
-              make_scene("O MOTOR", BLUE, "CADA CILINDRO", "É ENORME", v_cilindro)]
-S["eletrico"] = [make_scene("COMO FUNCIONA", ORANGE, "MOTOR NÃO LIGA", "NAS RODAS", v_direto),
-                 make_scene("COMO FUNCIONA", ORANGE, "MOTOR + GERADOR", None, v_gerador),
-                 make_scene("COMO FUNCIONA", ORANGE, "MOTORES NAS RODAS", None, v_rodas)]
-S["freio"] = [make_scene("FREIO", PURPLE, "NA DESCIDA", None, v_descida),
-              make_scene("FREIO", PURPLE, "VIRA CALOR", None, v_grade)]
+              make_scene("O MOTOR", BLUE, "CILINDRADA", None, stat("106 L", "CILINDRADA TOTAL", YELLOW, 200)),
+              make_scene("O MOTOR", BLUE, "4 TEMPOS", None, stat("4 TEMPOS", "EM CADA CILINDRO", YELLOW, 170)),
+              make_scene("O MOTOR", BLUE, "PUXA AR", None, ciclo(0)),
+              make_scene("O MOTOR", BLUE, "COMPRIME", None, ciclo(1)),
+              make_scene("O MOTOR", BLUE, "COMBUSTÃO", None, ciclo(2)),
+              make_scene("O MOTOR", BLUE, "ESCAPE", None, ciclo(3))]
+S["motor2"] = [make_scene("O MOTOR", BLUE, "4 TURBOS", None, stat("4 TURBOS", "ENCHEM OS CILINDROS DE AR", YELLOW, 170)),
+               make_scene("ARREFECIMENTO", BLUE, "TIRA O CALOR", None, stat("1.160 L", "DE LÍQUIDO DE ARREFECIMENTO", WATERC, 170)),
+               make_scene("COMBUSTÍVEL", BLUE, "TANQUE", None, stat("3.800 L", "DE DIESEL NO TANQUE", YELLOW, 170))]
+S["mecanico"] = [make_scene("COMO FUNCIONA", ORANGE, "NÃO GIRA DIRETO", None, v_direto),
+                 make_scene("COMO FUNCIONA", ORANGE, "DOIS JEITOS", None, stat("2 JEITOS", "DE LEVAR A FORÇA AO CHÃO", YELLOW, 170)),
+                 make_scene("JEITO 1", PURPLE, "MECÂNICO", None, stat("MECÂNICO", "COMO NUM CAMINHÃO COMUM, SÓ QUE GIGANTE", YELLOW, 150)),
+                 make_scene("JEITO 1", PURPLE, "MECÂNICO", None, flowv(["MOTOR", "CONVERSOR DE TORQUE", "TRANSMISSÃO", "RODAS DE TRÁS"], None, [HOT, PURPLE, BLUE, GREEN]))]
+S["eletrico"] = [make_scene("JEITO 2", ORANGE, "DIESEL-ELÉTRICO", None, stat("DIESEL-ELÉTRICO", "USADO EM MUITOS MODELOS", YELLOW, 110)),
+                 make_scene("JEITO 2", ORANGE, "GERADOR", None, v_gerador),
+                 make_scene("JEITO 2", ORANGE, "CONTROLE", None, flowv(["ALTERNADOR", "CONVERSOR ELETRÔNICO", "CONTROLA A POTÊNCIA"], None, [PURPLE, BLUE, GREEN])),
+                 make_scene("JEITO 2", ORANGE, "MOTORES NAS RODAS", None, v_rodas),
+                 make_scene("JEITO 2", ORANGE, "MULTIPLICA A FORÇA", None, stat("43,7 : 1", "REDUÇÃO DE ENGRENAGENS (LIEBHERR T 284)", YELLOW, 170)),
+                 make_scene("JEITO 2", ORANGE, "SEM CÂMBIO", None, stat("SEM MARCHAS", "O COMPUTADOR CONTROLA TUDO", YELLOW, 130))]
+S["velocidade"] = [make_scene("VELOCIDADE", GREEN, "NO PLANO", None, stat("≈ 60 km/h", "VELOCIDADE MÁXIMA", YELLOW, 150)),
+                   make_scene("VELOCIDADE", GREEN, "NA SUBIDA", None, stat("≈ 15 km/h", "NA SUBIDA, CARREGADO", SOFTRED, 150)),
+                   make_scene("VELOCIDADE", GREEN, "TRÓLEBUS", None, v_trolley)]
+S["estrada"] = [make_scene("ESTRADA", GREEN, "SOB MEDIDA", None, stat("SOB MEDIDA", "AS ESTRADAS DA MINA", YELLOW, 150)),
+                make_scene("ESTRADA", GREEN, "LARGA E INCLINADA", None, v_estrada),
+                make_scene("PESO NOS EIXOS", GREEN, "VAZIO: 50 / 50", None, v_eixos(False)),
+                make_scene("PESO NOS EIXOS", GREEN, "CARREGADO: 33 / 67", None, v_eixos(True))]
+S["freio"] = [make_scene("FREIO", PURPLE, "O MAIOR DESAFIO", None, stat("DESCIDA", "O MAIOR DESAFIO", YELLOW, 170)),
+              make_scene("FREIO", PURPLE, "MUITO PESO", None, stat("> 600 t", "CARREGADO", YELLOW, 190)),
+              make_scene("FREIO", PURPLE, "FREIO COMUM", None, stat("FREIO COMUM", "ESQUENTARIA DEMAIS", SOFTRED, 130)),
+              make_scene("FREIO ELÉTRICO", PURPLE, "VIRAM GERADORES", None, v_descida),
+              make_scene("FREIO ELÉTRICO", PURPLE, "VIRA CALOR", None, stat("ENERGIA → CALOR", "A RESISTÊNCIA SEGURA O CAMINHÃO", HOT, 110)),
+              make_scene("FREIO ELÉTRICO", PURPLE, "GRADES NO TETO", None, v_grade),
+              make_scene("FREIO ELÉTRICO", PURPLE, "4.500 kW", None, stat("4.500 kW", "DISSIPADOS PELO FREIO ELÉTRICO", HOT, 170)),
+              make_scene("FREIO", PURPLE, "FREIO A DISCO", None, stat("DISCOS", "EM ALGUNS MODELOS, BANHADOS EM ÓLEO", YELLOW, 150))]
 S["pneu"] = [make_scene("PNEU", GREEN, "QUASE 4 METROS", None, v_pneu),
-             make_scene("PNEU", GREEN, "UMA FORMIGA", "AO LADO", v_formiga)]
+             make_scene("PNEU", GREEN, "UMA FORMIGA", "AO LADO", v_formiga),
+             make_scene("PNEU", GREEN, "O LIMITE", None, stat("CALOR", "O GRANDE LIMITE DO PNEU", HOT, 190)),
+             make_scene("PNEU", GREEN, "CONTROLE", None, bullets(["CONTROLA A VELOCIDADE", "CONTROLA A CARGA", "SENSORES DE PRESSÃO"], GREEN)),
+             make_scene("SUSPENSÃO", GREEN, "ÓLEO + NITROGÊNIO", None, susp())]
+S["cacamba"] = [make_scene("CAÇAMBA", ORANGE, "DESCARREGA", None, v_tilt),
+                make_scene("CAÇAMBA", ORANGE, "VAZIA JÁ PESA", None, stat("> 40 t", "A CAÇAMBA VAZIA", YELLOW, 190)),
+                make_scene("CABINE", ORANGE, "LÁ NO ALTO", None, v_escada),
+                make_scene("CABINE", ORANGE, "PONTO CEGO", None, stat("PONTO CEGO", "ELE ENXERGA POUCO AO REDOR", SOFTRED, 150)),
+                make_scene("SEGURANÇA", ORANGE, "CÂMERAS E RADARES", None, v_radar)]
+S["manut"] = [make_scene("MANUTENÇÃO", PURPLE, "CARO PARADO", None, stat("CARO PARADO", "MONITORADO O TEMPO TODO", YELLOW, 150)),
+              make_scene("MANUTENÇÃO", PURPLE, "TELEMETRIA", None, v_telemetria),
+              make_scene("MANUTENÇÃO", PURPLE, "TROCA DE PNEU", None, stat("PNEU", "TROCADO POR UMA MÁQUINA PRÓPRIA", YELLOW, 190)),
+              make_scene("MANUTENÇÃO", PURPLE, "SÓ O ÓLEO", None, stat("> 300 L", "SÓ O ÓLEO DO MOTOR", YELLOW, 190))]
+S["futuro"] = [make_scene("FUTURO", GREEN, "AUTÔNOMOS", None, v_autonomo),
+               make_scene("FUTURO", GREEN, "SEM DIESEL?", None, stat("BATERIA", "E HIDROGÊNIO: TESTES PARA CORTAR O DIESEL", GREEN, 170))]
 S["desfecho"] = [make_desfecho_ig("AGORA VOCÊ SABE!", "CURIOSIDADE DE ENGENHARIA", "@curiosidade.min", "Mais engenharia todo dia")]
 
-ORDER = ["abertura", "motor", "eletrico", "freio", "pneu", "desfecho"]
-SPLITS = {"abertura": [1, 1], "motor": [1, 1], "eletrico": [1, 1, 1], "freio": [1, 1], "pneu": [1, 1]}
+ORDER = ["abertura", "porque", "ciclo", "motor", "motor2", "mecanico", "eletrico", "velocidade", "estrada", "freio", "pneu", "cacamba", "manut", "futuro", "desfecho"]
+SPLITS = {k: [1] * len(v) for k, v in S.items() if len(v) > 1}
 
 if __name__ == "__main__":
     L.render(ROOT, ORDER, S, SPLITS)

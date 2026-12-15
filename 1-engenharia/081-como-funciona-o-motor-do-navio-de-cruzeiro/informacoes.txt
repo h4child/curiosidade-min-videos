@@ -1,5 +1,5 @@
 Como funciona o motor de um navio de cruzeiro?
-Série: Engenharia, como funciona hoje (formato viral)  |  Duração: 0:41  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Engenharia, como funciona hoje (formato viral, versão detalhada)  |  Duração: 2:30  |  Formato: Reels vertical 9:16 (1080x1920)
 Final: versão Instagram (curte, salva e segue @curiosidade.min), em loop com o gancho do início. Textos dentro da área segura dos Reels.
 
 ==============================
@@ -20,23 +20,29 @@ HASHTAGS (separadas)
 #cruzeiro #navio #engenharia #motor #curiosidades #fatos #reels
 
 FONTES / CRÉDITOS
-- Mídia: Vídeo Pexels (licença livre): "Aerial View of Cruise Ship on Open Sea" (Pimon Kumsri, ID 31198051, abertura, de 5 s a 17 s). Também baixado e usado em apenas um painel não utilizado: "Cruise Ship on Sea" (Albert Yu, ID 13085773).
+- Mídia: Vídeo Pexels (licença livre): "Aerial View of Cruise Ship on Open Sea" (Pimon Kumsri, ID 31198051, abertura, de 5 s a 17 s).
 - Fatos: Wärtsilä, Oasis of the Seas (wartsila.com/marine/customer-segments/references/cruise/oasis-of-the-seas): seis motores Wärtsilä 46 (três de 16 e três de 12 cilindros), mais de 96 MW (97.020 kW), energia convertida em eletricidade também para o serviço de bordo, evaporadores que produzem água doce.
 - Fatos: Wärtsilä, enciclopédia (Azipod): propulsor elétrico em pod giratório com motor AC e hélice de passo fixo; o Harmony of the Seas tem três Azipods de 20 MW.
 - Fatos: Diâmetro do cilindro de 460 mm: especificação conhecida da família Wärtsilä 46 (não reconferida em página nesta sessão).
+- Extras do navio (Wärtsilä, página da Oasis of the Seas): 4 propulsores laterais de 5,5 MW, injeção common rail com controle de carga e intervalos de revisão maiores, evaporadores com 3.300 t/dia de água. Harmony of the Seas: três Azipods de 20 MW (enciclopédia Wärtsilä). Gás natural liquefeito em navios novos, trocadores de calor com água do mar, lavadores de gases, sala de controle e redundância: descrição geral do setor, sem número.
 - Música: "Odyssey", Kevin MacLeod (incompetech.com), CC BY 4.0, a partir de 0:30, volume ~7%. Faixa do repositório privado videos_ia (assets/preview_music).
 - Narração: edge-tts pt-BR-AntonioNeural, ritmo +20% (equivalente ao pedido de ~1,12x; a voz Alex/Chatterbox não é usada neste guia).
 
 O QUE É APROXIMADO
+- Os "menos de mil voltas por minuto" são faixa geral dos motores médios de navio (Wärtsilä 46: da ordem de 500 rpm), sem página conferida nesta sessão. A água doce de 3.300 t/dia é da Oasis of the Seas. 
 - "Mais de cem mil cavalos": 97 MW = ~130 mil cv, valor da classe Oasis (outros cruzeiros têm menos). "Duas bolas de futebol lado a lado": bola oficial ~22 cm, 2 x 22 = 44 cm < 46 cm. "Giram 360 graus" e "quase dispensa o leme": vale para navios com azipods (Oasis usa azipods; navios com hélice convencional têm leme). Os desenhos dos motores (seis blocos com pistões) são esquemáticos, não mostram os motores reais.
 
 DICAS DE VIRALIZAÇÃO APLICADAS
 - Gancho em letras grandes no primeiro quadro, sem cartão de título; 30-50 s; cena nova a cada 3-4 s; final "manda pra um amigo" que leva de volta ao gancho; legenda com gancho + 6-7 hashtags.
 
-ROTEIRO
-1. Um navio de cruzeiro gigante esconde mais de cem mil cavalos de potência no casco. São seis motores diesel enormes!
-2. Cada cilindro desses motores tem quase meio metro de diâmetro. Cabem duas bolas de futebol lado a lado.
-3. Mas eles não giram a hélice direto. Eles giram geradores, e a eletricidade vai para motores elétricos.
-4. A mesma eletricidade acende as luzes e liga os elevadores. E ainda faz água doce a partir da água do mar.
-5. A propulsão fica em pods giratórios, os azipods. Eles giram em trezentos e sessenta graus, e o navio quase dispensa o leme.
-6. Manda pra um amigo que ama cruzeiro e vê de novo o começo. Curte, salva e segue o Curiosidade Min!
+ROTEIRO (narração completa)
+Um navio de cruzeiro gigante esconde mais de cem mil cavalos de potência no casco. São seis motores diesel enormes! Vamos ver como cada peça trabalha, da combustão até a hélice.
+Esses motores são de quatro tempos, como os de carro, só que muito maiores e mais lentos. Cada cilindro tem quase meio metro de diâmetro. Cabem duas bolas de futebol lado a lado. Três motores têm dezesseis cilindros, e três têm doze, todos em forma de V. Eles giram devagar, bem menos de mil voltas por minuto.
+A injeção de combustível é eletrônica, em um sistema chamado common rail. Ela controla quando e quanto combustível entra em cada cilindro. Isso melhora o controle da carga e espaça as manutenções. Turbocompressores usam os gases do escapamento para empurrar mais ar para dentro dos cilindros. Todo esse calor é levado embora por água, que é resfriada com água do mar em trocadores de calor. Muitos navios também têm lavadores de gases, que limpam o enxofre da fumaça.
+Mas esses motores não giram a hélice direto. Cada um gira um gerador, e a eletricidade vai para um grande quadro elétrico. É o sistema diesel-elétrico. Do quadro, a energia segue para dois lados: a propulsão e o resto do navio.
+Na propulsão, motores elétricos giram as hélices. No resto do navio, a energia acende as luzes, liga os elevadores, o ar-condicionado e as cozinhas. Esse jeito tem uma grande vantagem: o navio liga só os motores de que precisa. Parado no porto, poucos bastam. A toda velocidade, os seis trabalham juntos.
+A hélice fica num pod giratório, o azipod, com o motor elétrico dentro dele. Ele gira trezentos e sessenta graus, e por isso o navio quase dispensa o leme. Os maiores navios têm três azipods de vinte megawatts, como o Harmony of the Seas. Para manobrar no porto, existem hélices laterais, os thrusters, de cinco megawatts e meio cada.
+Uma equipe de engenheiros monitora tudo numa sala de controle, dia e noite. Sensores medem a temperatura, a pressão e a vibração de cada motor. Assim, uma peça pode ser trocada antes de quebrar.
+E os motores ainda ajudam a produzir água doce. O calor que sobra aquece a água do mar, que evapora e vira água potável: mais de três mil toneladas por dia, num navio dessa classe. Por segurança, o sistema é duplicado: se um motor falha, os outros assumem.
+E o futuro? Navios novos já queimam gás natural liquefeito, que emite menos poluentes que o diesel comum.
+Manda pra um amigo que ama cruzeiro e vê de novo o começo. Curte, salva e segue o Curiosidade Min!

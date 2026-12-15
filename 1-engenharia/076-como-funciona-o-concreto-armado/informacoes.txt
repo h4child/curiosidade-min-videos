@@ -14,20 +14,21 @@ Segue @curiosidade.min pra mais engenharia todo dia 🚀
 
 #engenharia #concreto #construcao #arquitetura #historia #tecnologia #curiosidades #ciencia #reels
 
-Créditos: música Ranz des Vaches, Kevin MacLeod (incompetech.com, CC BY 4.0).
+Créditos: vídeos Pexels (uso livre); música Ranz des Vaches, Kevin MacLeod (incompetech.com, CC BY 4.0).
 ------------------------------
 
 HASHTAGS (separadas)
 #engenharia #concreto #construcao #arquitetura #historia #tecnologia #curiosidades #ciencia #reels
 
 FONTES
+- Vídeos reais (Pexels, licença Pexels: uso livre, sem atribuição obrigatória): concretagem e armaduras de aço (Sergei Starostin, 39924258, 39924246, 39924253 e 39924273). Imagens ilustrativas: não mostram exatamente cada processo citado.
 - Concreto resiste bem à compressão e mal à tração (Portland Cement Association; livros-texto de estruturas)
 - Joseph Monier, patente de vasos de concreto com armação de aço, 1867 (Britannica: "reinforced concrete")
 - Eugène Freyssinet, concreto protendido, patente de 1928 (Britannica: "prestressed concrete")
 - Aditivos superplastificantes, difundidos a partir dos anos 1970 (ACI, "Chemical Admixtures")
 - Aço e concreto têm dilatação térmica parecida; o concreto alcalino protege o aço da corrosão (ACI / PCA)
 - Música: Ranz des Vaches, Kevin MacLeod (incompetech.com), CC BY 4.0.
-- Narração: edge-tts pt-BR-AntonioNeural. Desenhos 100% procedurais (Pillow).
+- Narração: edge-tts pt-BR-AntonioNeural. Gráficos e diagramas procedurais (Pillow).
 
 O QUE É APROXIMADO
 - "A partir dos anos setenta" (superplastificantes): difusão gradual, desenvolvidos desde os anos 1960.
@@ -46,4 +47,4 @@ ROTEIRO (narração)
 
 DICAS PARA POSTAR
 - Poste como Reels; narração e trilha já estão no vídeo. Capa: capa.jpg.
-- Estilo visual diferente dos vídeos 001-067 (desenho simples em vez de ilustração completa).
+- Estilo visual diferente dos vídeos 001-067: vídeo real de banco livre + diagramas simples em vez de ilustração completa.

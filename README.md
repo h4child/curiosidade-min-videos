@@ -1,12 +1,12 @@
 # Curiosidade MIN: vídeos prontos para postar
 
-Reels verticais 9:16 (1080x1920), pt-BR, 72 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
+Reels verticais 9:16 (1080x1920), pt-BR, 75 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
 ## Como encontrar
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 077; o 073 está reservado ao gêiser, PR #2, e o 074 à Grande Mancha Vermelha, PR #3), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 077; o 073 está reservado ao gêiser Old Faithful, PR #2 aberto), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -124,6 +124,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 070 | Por que o estômago não se digere? | 0:46 | [070-por-que-o-estomago-nao-se-digere](5-virais/070-por-que-o-estomago-nao-se-digere/) |
 | 071 | O lago que matou 1.700 pessoas em uma noite | 0:52 | [071-o-lago-que-matou-1700-pessoas-em-uma-noite](5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/) |
 | 072 | O cemitério de naves espaciais: ponto Nemo | 0:51 | [072-o-cemiterio-de-naves-espaciais-ponto-nemo](5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/) |
+| 074 | A tempestade que dura séculos: Grande Mancha Vermelha | 0:31 | [074-a-tempestade-que-dura-seculos](5-virais/074-a-tempestade-que-dura-seculos/) |
 
 ## Observações
 

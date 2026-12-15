@@ -1,0 +1,41 @@
+Como funciona o caminhão de mineração?
+Série: Engenharia, como funciona hoje (formato viral)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
+Final: versão Instagram (curte, salva e segue @curiosidade.min), em loop com o gancho do início. Textos dentro da área segura dos Reels.
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Este caminhão carrega o peso de 60 elefantes 🐘 Manda pra um amigo que acha que o carro dele é potente 👇
+
+Ele leva 363 toneladas por viagem. O motor diesel de 20 cilindros tem 4 mil cavalos, mas não gira as rodas direto: em muitos modelos ele gira um gerador, e motores elétricos dentro das rodas de trás fazem o caminhão andar. Na descida, esses motores viram geradores e freiam o caminhão, e a energia vira calor em grades de resistores. Cada pneu tem quase 4 metros de altura.
+
+Segue @curiosidade.min pra mais engenharia todo dia 🚀
+
+#mineracao #engenharia #caminhao #motor #curiosidades #fatos #reels
+
+Créditos: vídeos Pexels (licença livre); música "Industrial Cinematic", Kevin MacLeod (incompetech.com), CC BY 4.0, a partir de 0:20, volume ~7%.
+------------------------------
+
+HASHTAGS (separadas)
+#mineracao #engenharia #caminhao #motor #curiosidades #fatos #reels
+
+FONTES / CRÉDITOS
+- Mídia: Vídeos Pexels (licença livre): "Drone Aerial View of Mining Dump Truck" (K 8, ID 30911540, abertura, ilustrativa: mostra um caminhão articulado de obra, não o gigante de mina) e "Large bucket excavator loads coal into a large dump truck" (Vikash Singh, ID 17912075, baixado mas não usado na versão final).
+- Fatos: Cat 797F (cat.com/en_US/products/new/equipment/off-highway-trucks/mining-trucks/18093014.html): carga nominal 363 t (400 ton US), motor Cat C175-20 de 20 cilindros e 4.000 hp (2.983 kW), cilindrada 106 L, pneus 59/80 R63, acionamento mecânico.
+- Fatos: Liebherr T 284 (liebherr.com, ficha técnica): carga 363 t, acionamento diesel-elétrico (alternador + motores de roda AC), frenagem dinâmica elétrica de 4.500 kW com grades de resistores, pneus 59/80R63.
+- Música: "Industrial Cinematic", Kevin MacLeod (incompetech.com), CC BY 4.0, a partir de 0:20, volume ~7%. Faixa do repositório privado videos_ia (assets/preview_music).
+- Narração: edge-tts pt-BR-AntonioNeural, ritmo +20% (equivalente ao pedido de ~1,12x; a voz Alex/Chatterbox não é usada neste guia).
+
+O QUE É APROXIMADO
+- "Mais de sessenta elefantes": 363 t dividido por ~5,5 t por elefante africano adulto dá ~66 (valor aproximado, não vem das fontes acima). "Mais de cinco litros por cilindro": 106 L / 20 = 5,3 L. "Quase 4 metros" de pneu: 59/80R63 dá ~4,0 m de diâmetro por cálculo (63 pol de aro + 2 x 80% de 59 pol). O Cat 797F tem transmissão mecânica; o roteiro diz "em muitos modelos" porque a descrição diesel-elétrica vale para Liebherr, Komatsu e outros, não para todos. Todos os desenhos são esquemáticos.
+
+DICAS DE VIRALIZAÇÃO APLICADAS
+- Gancho em letras grandes no primeiro quadro, sem cartão de título; 30-50 s; cena nova a cada 3-4 s; final "manda pra um amigo" que leva de volta ao gancho; legenda com gancho + 6-7 hashtags.
+
+ROTEIRO
+1. Este caminhão carrega trezentas e sessenta e três toneladas de uma vez. Isso é o peso de mais de sessenta elefantes!
+2. O motor tem vinte cilindros e quatro mil cavalos de potência. Cada cilindro tem mais de cinco litros.
+3. Mas o motor não gira as rodas direto. Em muitos modelos, ele gira um gerador, que faz eletricidade. Essa energia move motores elétricos dentro das rodas de trás.
+4. Na descida, os motores viram geradores e freiam o caminhão. A energia vira calor em grades de resistores.
+5. Cada pneu tem quase quatro metros de altura. Do lado dele, uma pessoa parece uma formiga.
+6. Manda pra um amigo e vê de novo: são mesmo sessenta elefantes? Curte, salva e segue o Curiosidade Min!

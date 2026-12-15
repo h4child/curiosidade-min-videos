@@ -1,12 +1,12 @@
 # Curiosidade MIN: vídeos prontos para postar
 
-Reels verticais 9:16 (1080x1920), pt-BR, 78 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
+Reels verticais 9:16 (1080x1920), pt-BR, 80 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
 ## Como encontrar
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 080; o 073 está reservado a um PR aberto, #2), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 082; o 073 está reservado a um PR aberto, #2), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -84,6 +84,8 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 065 | Como funciona o esgoto? | 1:50 | [065-como-funciona-o-esgoto](1-engenharia/065-como-funciona-o-esgoto/) |
 | 066 | Como funciona uma montanha-russa? | 1:55 | [066-como-funciona-uma-montanha-russa](1-engenharia/066-como-funciona-uma-montanha-russa/) |
 | 067 | Como funciona uma estrada de asfalto? | 1:59 | [067-como-funciona-uma-estrada-de-asfalto](1-engenharia/067-como-funciona-uma-estrada-de-asfalto/) |
+| 080 | Como funciona o caminhão de mineração? (viral) | 0:43 | [080-como-funciona-o-caminhao-de-mineracao](1-engenharia/080-como-funciona-o-caminhao-de-mineracao/) |
+| 081 | Como funciona o motor de um navio de cruzeiro? (viral) | 0:41 | [081-como-funciona-o-motor-do-navio-de-cruzeiro](1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/) |
 | 075 | Como funciona o pneu? | 1:25 | [075-como-funciona-o-pneu](1-engenharia/075-como-funciona-o-pneu/) |
 | 076 | Como funciona o concreto armado? | 1:20 | [076-como-funciona-o-concreto-armado](1-engenharia/076-como-funciona-o-concreto-armado/) |
 
@@ -134,7 +136,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 080; o 073 está reservado a um PR aberto, #2).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 082; o 073 está reservado a um PR aberto, #2).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).

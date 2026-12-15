@@ -126,6 +126,15 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 072 | O cemitério de naves espaciais: ponto Nemo | 0:51 | [072-o-cemiterio-de-naves-espaciais-ponto-nemo](5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/) |
 | 074 | A tempestade que dura séculos: Grande Mancha Vermelha | 0:31 | [074-a-tempestade-que-dura-seculos](5-virais/074-a-tempestade-que-dura-seculos/) |
 
+## Padrão para vídeos novos (seguir sempre)
+
+- **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
+- **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
+- **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 077).
+- **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
+- O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).
+
 ## Observações
 
 - Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.

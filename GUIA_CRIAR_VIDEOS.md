@@ -13,14 +13,15 @@ Serve para qualquer sessão (ou pessoa) criar um Reel só com este repositório.
 
 ## 2. Roteiro
 
-1. Escolher o tema e pesquisar os fatos em fontes confiáveis (NASA, Britannica, universidades, fabricantes). Anotar a fonte de cada número.
-2. Escrever os `SEGMENTS` em `gerar_narracao.py`: lista `(nome, texto)`. Frases curtas, **com acento certo desde o início**, números por extenso ("mil oitocentos e sessenta e sete") para a voz ler direito. Não começar com "Você sabia".
-3. Cada frase vira uma cena (veja `SPLITS` no passo 5). A ordem das cenas tem de seguir a ordem em que os fatos são ditos.
-4. Último segmento: o final de Instagram ("Curte, salva e segue o Curiosidade Min pra mais ...!").
+1. **Escolher o tema ao acaso.** Se o Rodgger não indicar o assunto, o tema é aleatório: sorteie de qualquer área (natureza, corpo humano, história, tecnologia, animais, física, comida, cidades, linguagem, esportes, espaço, etc.), sem seguir os exemplos deste guia e sem repetir o tema ou a área do último vídeo do repositório (confira a lista no README). Nada neste guia indica um assunto: os exemplos (concreto armado, NASA) são só de como fazer.
+2. Pesquisar os fatos em fontes confiáveis para aquele tema (órgãos oficiais, enciclopédias, universidades, revistas científicas, fabricantes). Anotar a fonte de cada número.
+3. Escrever os `SEGMENTS` em `gerar_narracao.py`: lista `(nome, texto)`. Frases curtas, **com acento certo desde o início**, números por extenso ("mil oitocentos e sessenta e sete") para a voz ler direito. Não começar com "Você sabia".
+4. Cada frase vira uma cena (veja `SPLITS` no passo 5). A ordem das cenas tem de seguir a ordem em que os fatos são ditos.
+5. Último segmento: o final de Instagram ("Curte, salva e segue o Curiosidade Min pra mais ...!").
 
 ## 3. Mídia real (buscar ANTES de montar)
 
-Fontes que funcionaram:
+Fontes que funcionaram (use a que combinar com o tema; vale buscar outras também):
 - **NASA / JPL** (domínio público): `science.nasa.gov/photojournal` e `assets.science.nasa.gov` (GIF/MOV baixam com curl).
 - **Pexels** (licença livre, sem atribuição obrigatória): a página `pexels.com` dá 403 no curl, mas o arquivo baixa. Ache o link `videos.pexels.com/video-files/<id>/<arquivo>.mp4` (aparece como `file-url` no link "Edit in Canva" da página, por exemplo numa busca na web) e baixe com `curl -L -A "Mozilla/5.0" -o clipe.mp4 <url>`.
 - **Wikimedia Commons** (CC, exige atribuição): a API costuma dar 429 por muito tempo; se bloquear, use as outras fontes. Para vídeos grandes, a versão `transcoded/` 1080p resolve o 429.
@@ -56,7 +57,7 @@ Como usar:
 
 ## 6. Entrega neste repositório
 
-1. Pasta `tema/NNN-slug/` (temas: `1-engenharia`, `2-geologia`, `3-psicologia`, `4-curiosidades-do-dia-a-dia`, `5-virais`). NNN = próximo número livre (hoje: 078; o 073 está reservado ao gêiser Old Faithful, PR #2 aberto).
+1. Pasta `tema/NNN-slug/` (temas: `1-engenharia`, `2-geologia`, `3-psicologia`, `4-curiosidades-do-dia-a-dia`, `5-virais`). NNN = próximo número livre (hoje: 078; o 073 está reservado a um PR aberto, #2).
 2. Arquivos: `video.mp4` (o `_short_classica.mp4`), `capa.jpg` (`ffmpeg -ss 1 -i video.mp4 -frames:v 1 -q:v 2 capa.jpg`), `legenda.txt` (gancho + corpo + "Segue @curiosidade.min..." + hashtags + créditos), `hashtags.txt`, `informacoes.txt` (título, série, duração, fontes, créditos de mídia e música, o que é aproximado, roteiro, dicas).
 3. Atualizar a tabela do tema em `README.md` (número, título, duração, link da pasta), o contador de vídeos e o "próximo número livre", e `links.md`.
 4. **Push direto na `main`, sem PR** (pedido do Rodgger). Nunca publicar no Instagram sem ele pedir.

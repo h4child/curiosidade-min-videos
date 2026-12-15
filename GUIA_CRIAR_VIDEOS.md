@@ -56,7 +56,7 @@ Como usar:
 
 ## 6. Entrega neste repositório
 
-1. Pasta `tema/NNN-slug/` (temas: `1-engenharia`, `2-geologia`, `3-psicologia`, `4-curiosidades-do-dia-a-dia`, `5-virais`). NNN = próximo número livre (hoje: 077; o 073 está reservado ao gêiser Old Faithful, PR #2 aberto).
+1. Pasta `tema/NNN-slug/` (temas: `1-engenharia`, `2-geologia`, `3-psicologia`, `4-curiosidades-do-dia-a-dia`, `5-virais`). NNN = próximo número livre (hoje: 078; o 073 está reservado ao gêiser Old Faithful, PR #2 aberto).
 2. Arquivos: `video.mp4` (o `_short_classica.mp4`), `capa.jpg` (`ffmpeg -ss 1 -i video.mp4 -frames:v 1 -q:v 2 capa.jpg`), `legenda.txt` (gancho + corpo + "Segue @curiosidade.min..." + hashtags + créditos), `hashtags.txt`, `informacoes.txt` (título, série, duração, fontes, créditos de mídia e música, o que é aproximado, roteiro, dicas).
 3. Atualizar a tabela do tema em `README.md` (número, título, duração, link da pasta), o contador de vídeos e o "próximo número livre", e `links.md`.
 4. **Push direto na `main`, sem PR** (pedido do Rodgger). Nunca publicar no Instagram sem ele pedir.

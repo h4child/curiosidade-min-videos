@@ -90,3 +90,4 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 071 O lago que matou 1.700 pessoas em uma noite: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/video.mp4
 - 072 O cemitério de naves espaciais: ponto Nemo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/video.mp4
 - 074 A tempestade que dura séculos: Grande Mancha Vermelha: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/074-a-tempestade-que-dura-seculos/video.mp4
+- 077 Por que o pôr do sol em Marte é azul?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/077-por-que-o-por-do-sol-de-marte-e-azul/video.mp4

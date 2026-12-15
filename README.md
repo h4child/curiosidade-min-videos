@@ -133,6 +133,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
 - **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 077).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
+- **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).
 
 ## Observações

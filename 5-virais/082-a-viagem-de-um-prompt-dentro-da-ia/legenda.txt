@@ -1,0 +1,9 @@
+Aperta ENTER numa IA e sua frase faz uma viagem por uma cidade secreta 🤖 Salva pra rever e manda pra um amigo que usa IA todo dia 👇
+
+Tokens, embeddings, tensor, normalização, atenção com várias cabeças, feed forward, parâmetros, logits, softmax, amostragem e detokenização: o caminho completo do seu prompt até a resposta aparecer na tela, explicado passo a passo (a cidade e os bonequinhos são só pra imaginar).
+
+Segue @curiosidade.min pra mais curiosidades todo dia 🚀
+
+#inteligenciaartificial #ia #chatgpt #tecnologia #programacao #curiosidades #ciencia #reels
+
+Créditos: animação 3D própria, narração sintetizada (Chatterbox, licença MIT), música gerada por código.

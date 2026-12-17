@@ -1,0 +1,61 @@
+A viagem de um prompt dentro da IA
+Série: Virais (gancho + cidade da IA em 3D)  |  Duração: 4:06  |  Formato: Reels vertical 9:16 (1080x1920)
+Final: versão Instagram (curte/manda pra um amigo e segue @curiosidade.min), em loop com o gancho do início. Textos dentro da área segura dos Reels.
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+Aperta ENTER numa IA e sua frase faz uma viagem por uma cidade secreta 🤖 Salva pra rever e manda pra um amigo que usa IA todo dia 👇
+
+Tokens, embeddings, tensor, normalização, atenção com várias cabeças, feed forward, parâmetros, logits, softmax, amostragem e detokenização: o caminho completo do seu prompt até a resposta aparecer na tela, explicado passo a passo (a cidade e os bonequinhos são só pra imaginar).
+
+Segue @curiosidade.min pra mais curiosidades todo dia 🚀
+
+#inteligenciaartificial #ia #chatgpt #tecnologia #programacao #curiosidades #ciencia #reels
+
+Créditos: animação 3D própria, narração sintetizada (Chatterbox, licença MIT), música gerada por código.
+------------------------------
+
+HASHTAGS (separadas)
+#inteligenciaartificial #ia #chatgpt #tecnologia #programacao #curiosidades #ciencia #reels
+
+FONTES / CRÉDITOS
+- Conceitos: arquitetura Transformer ("Attention Is All You Need", Vaswani et al., 2017); tokenização por subpalavras (BPE); normalização de camada (Layer Normalization, Ba et al., 2016); conexões residuais (He et al., 2015); fatos sobre feed forward como memória de fatos ("Transformer Feed-Forward Layers Are Key-Value Memories", Geva et al., 2021); temperatura e amostragem de softmax.
+- Imagens: animação 3D própria feita por código (sem mídia de terceiros). Narração: Chatterbox multilíngue (MIT) com voz de referência gerada por Kokoro (Apache-2.0). Música de fundo gerada por código.
+
+O QUE É APROXIMADO
+- A "cidade da IA" e os personagens são metáforas visuais; nada disso existe fisicamente.
+- Os IDs (976, 18329...), os logits (6,1; 4,5...) e as probabilidades (70%, 15%...) são exemplos inventados para ilustrar.
+- Vocabulário de 50 mil a 200 mil tokens e "estica umas quatro vezes" valem para muitos modelos, mas variam por modelo. Normalização "com média perto de zero" descreve a LayerNorm; modelos que usam RMSNorm só ajustam a escala.
+- A codificação de posição varia (somada ao vetor, ou rotação nas queries e keys, como em RoPE).
+- Os "parâmetros" (110 bilhões no contador) são só uma ordem de grandeza; modelos grandes vão de dezenas a centenas de bilhões. A cabeça de atenção "gramática / quem é o ele / assunto" é um exemplo do que cabeças podem aprender, não uma regra fixa.
+- Pesquisadores sugerem que boa parte do conhecimento factual fica nas camadas feed forward; é uma hipótese bem apoiada, não um consenso total.
+- Pronúncia: termos em inglês foram escritos foneticamente para a voz ler direito.
+
+ROTEIRO
+1. Quando você aperta enter numa IA, sua pergunta embarca numa viagem por uma cidade secreta. Vem comigo, que a câmera vai entrar dentro do sistema.
+2. Tudo começa no prompt, o texto que você manda pra IA. Vamos seguir uma frase: o gato subiu no telhado.
+3. Primeiro, a frase entra na Fábrica de Tokens. O computador não lê letras, ele só entende números, então o texto precisa ser cortado em pedaços.
+4. Cada pedaço se chama token. Pode ser uma palavra inteira, um pedaço de palavra, um espaço ou um símbolo. Palavras raras são quebradas em vários tokens.
+5. Cada token recebe um número de identidade, o ID, tirado de um dicionário gigante chamado vocabulário. Ele tem de cinquenta mil a duzentos mil tokens.
+6. Só que um ID sozinho não diz nada. Então, no Bairro dos Vetores, cada ID vira um vetor, chamado embedding: uma lista de milhares de números.
+7. Esses números funcionam como coordenadas de significado. Gato e cachorro ficam em ruas vizinhas. Gato e geladeira moram em bairros bem distantes.
+8. Mas a ordem importa: o gato mordeu o cachorro não é o cachorro mordeu o gato. Por isso, a posição de cada token entra na conta, por uma codificação de posição.
+9. Agora, os vetores de todos os tokens formam uma tabela de números com várias dimensões: o tensor. Placas de vídeo são ótimas em multiplicar tensores, com milhares de contas ao mesmo tempo.
+10. Esse tensor sobe por uma torre de dezenas de andares, as camadas do transformer. Todos os andares repetem o mesmo esquema: normalização, atenção e feed forward.
+11. Na entrada de cada andar, a Lavagem de Escala faz a normalização. Ela ajusta os números pra uma escala parecida, com média perto de zero. Sem isso, os valores explodem ou somem, e o treino quebra.
+12. Aí chega a Torre da Atenção. Aqui, cada token cria três vetores: a query, que é a pergunta, a key, que é a etiqueta, e o value, que é o conteúdo.
+13. A query de um token é comparada com as keys dos tokens anteriores. Quanto mais combina, maior a nota de atenção.
+14. O softmax transforma as notas em porcentagens que somam cem. Depois, o token mistura os values nessa proporção e recebe o contexto. E ele só enxerga os tokens de trás, nunca os do futuro.
+15. Isso não acontece uma vez só: são dezenas de cabeças de atenção, em paralelo. Cada cabeça aprende a olhar um tipo de relação, como gramática, quem é o ele da frase, ou o assunto. No fim, as cabeças são juntadas.
+16. O resultado é somado ao que já existia, num atalho chamado conexão residual. É um elevador expresso, que deixa a informação original passar direto e ajuda o treino a funcionar.
+17. Depois da atenção, vem a Usina Feed Forward. Aqui, cada token é processado sozinho: o vetor é esticado pra um tamanho umas quatro vezes maior. Passa por uma função de ativação, que liga e desliga neurônios, e é comprimido de volta.
+18. Pesquisadores acreditam que boa parte dos fatos que o modelo sabe fica guardada nessa usina. A atenção move informação entre os tokens, e o feed forward processa cada token.
+19. Tudo isso é feito de parâmetros: os pesos, os números das matrizes que ficam dentro das contas. Um modelo grande tem de dezenas a centenas de bilhões deles, ajustados no treino até errar menos.
+20. No topo da torre, a última camada dá uma nota bruta, o logit, pra cada token do dicionário. Quanto maior o logit, mais a IA acha que aquele token é o próximo.
+21. O softmax transforma os logits em probabilidades. Por exemplo: telhado, setenta por cento. Muro, quinze. Sofá, cinco. O resto divide o que sobra.
+22. Agora, a Roleta da Amostragem sorteia o próximo token. A temperatura controla a roleta: baixa, e ela escolhe o mais provável. Alta, e ela arrisca, e a resposta fica mais criativa, ou mais maluca.
+23. O token sorteado é colado no fim da frase, e a viagem toda recomeça pra gerar o próximo. É um token por vez, até a IA gerar um token especial de fim de texto. Pra não refazer todas as contas, ela guarda as keys e values num cache.
+24. Por fim, a detokenização: os IDs viram pedaços de texto de novo. E a resposta vai aparecendo na sua tela, palavra por palavra, como se alguém estivesse digitando.
+25. Resumindo: texto vira tokens, tokens viram números, números viram vetores. A atenção liga o contexto, o feed forward processa, e o logit vira probabilidade, que vira palavra.
+26. Manda pra um amigo e pergunta: quantas viagens a IA fez pra te responder?

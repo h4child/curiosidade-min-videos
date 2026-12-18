@@ -1,0 +1,11 @@
+O que acontece quando você aperta ENTER numa IA? 🤖✨ Siga a viagem de uma frase por Lumenária, a Cidade das Camadas. Salva pra rever e manda pra um amigo curioso 👇
+
+Da mensagem aos tokens, dos tokens aos IDs, dos IDs aos embeddings e dos embeddings ao tensor: Íris, Téo e Nilo mostram o caminho passo a passo (a cidade é só uma metáfora visual; a máquina real é feita de dados, matrizes e circuitos).
+
+Episódio 1 da saga "A Cidade que Pensa". No próximo: a Cidade das Atenções.
+
+Curte, salva e segue @curiosidade.min pra não perder a viagem 🚀
+
+#inteligenciaartificial #ia #chatgpt #tecnologia #tokens #transformer #curiosidades #ciencia #reels
+
+Créditos: animação 2D/3D própria feita por código, narração sintetizada (Microsoft Edge TTS, vozes pt-BR), música e efeitos gerados por código.

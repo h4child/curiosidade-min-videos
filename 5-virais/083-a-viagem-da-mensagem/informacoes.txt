@@ -1,0 +1,30 @@
+A Viagem da Mensagem (Episódio 1 da saga "A Cidade que Pensa": o que acontece quando você aperta Enter?)
+Série: Virais (saga em episódios)  |  Duração: 5:07  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps)
+Final: versão Instagram (curte, salva e segue @curiosidade.min), com chamada para o próximo episódio. Textos dentro da área segura dos Reels.
+Fonte do roteiro: documento de produção "01_a_viagem_da_mensagem" (Rodgger), seguido cena a cena (8 cenas), com os diálogos e as ressalvas de rigor do documento.
+
+==============================
+LEGENDA PRONTA PARA COLAR NO INSTAGRAM
+------------------------------
+(ver legenda.txt)
+
+PERSONAGENS E VOZES
+- Narrador (Antonio, pt-BR), Íris (Francisca, pt-BR), Téo (Antonio com tom mais agudo), Nilo (Antonio com tom bem agudo e efeito metálico). Vozes sintetizadas pelo Microsoft Edge TTS (edge-tts); termos em inglês escritos de forma fonética para a voz.
+- Íris: casaco azul-petróleo e bússola de latão; Téo: cachecol cor de açafrão; Nilo: corpo modular de latão e porcelana.
+
+FONTES / CRÉDITOS
+- Conceitos: arquitetura Transformer ("Attention Is All You Need", Vaswani et al., 2017); tokenização por subpalavras (BPE e variantes); embeddings como consulta a uma tabela de parâmetros aprendidos; tensores como estruturas multidimensionais.
+- Imagens: animação própria feita por código (sem mídia de terceiros; sem imagem real, pois é uma fantasia visual). Música de fundo, tecla, portal e transições gerados por código.
+
+O QUE É APROXIMADO / METÁFORA
+- Lumenária, os envelopes, a mesa, a oficina, o arquivo, o tear e a praça são metáforas visuais; a máquina real não tem ruas nem operários.
+- A divisão "Máqu | inas | aprend | em | padr | ões | ." é ILUSTRATIVA: a divisão real depende do tokenizador e do vocabulário.
+- Os IDs (1842, 927, 5310...), o 427 e os valores dos vetores são exemplos inventados; o ID só é um endereço no vocabulário daquele tokenizador.
+- As dimensões de um embedding não têm etiquetas humanas simples ("tristeza", "animal"...).
+- A forma [lote, sequência, dimensão] é simplificada e varia conforme a arquitetura e a implementação.
+- Informação posicional (embeddings posicionais, RoPE etc.) fica para o episódio seguinte; o vídeo não diz que todos os modelos usam a mesma técnica.
+- Os cubos de Nilo (escalar, vetor, matriz, tensor) são uma representação visual.
+- Sobre a abertura: a regra do canal pede abrir com vídeo real; aqui o episódio é uma animação fantástica pedida no roteiro, então não há filmagem real.
+
+ROTEIRO (narração)
+Ver o documento de produção; o vídeo usa o texto das 8 cenas: portão, câmara das mensagens, mesa de preparação, oficina dos tokens, arquivo dos identificadores, tear dos embeddings, praça das dimensões e porta da cidade interior, mais a chamada final (curte, salva e segue).

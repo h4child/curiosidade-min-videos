@@ -96,3 +96,4 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 080 Como funciona o caminhão de mineração?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/080-como-funciona-o-caminhao-de-mineracao/video.mp4
 - 081 Como funciona o motor de um navio de cruzeiro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/video.mp4
 - 082 A viagem de um prompt dentro da IA: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/082-a-viagem-de-um-prompt-dentro-da-ia/video.mp4
+- 083 A viagem da mensagem (Ep. 1, A Cidade que Pensa): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/083-a-viagem-da-mensagem/video.mp4

@@ -1,0 +1,26 @@
+A Cidade das Atenções (Episódio 2 da saga "A Cidade que Pensa": como o Transformer relaciona os tokens)
+Série: Virais (saga em episódios)  |  Duração: 5:18  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps)
+Final: versão Instagram (curte, salva e segue @curiosidade.min), com chamada para o próximo episódio ("A Fábrica da Resposta"). Textos dentro da área segura dos Reels.
+Fonte do roteiro: documento de produção "02_a_cidade_das_atencoes" (Rodgger), seguido cena a cena (9 cenas), com diálogos e ressalvas de rigor do documento (as ressalvas aparecem também em plaquinhas na tela).
+
+PERSONAGENS E VOZES
+- Narrador (Antonio, pt-BR), Íris (Francisca, pt-BR), Téo (Antonio, tom mais agudo), Nilo (aparece, sem falas neste episódio), Mestre Vértice (novo: Antonio, tom grave e mais lento, com leve eco).
+- Mestre Vértice: manto escuro com linhas geométricas bordadas, óculos, barba curta e instrumento de medição com ponteiros.
+- Vozes sintetizadas pelo Microsoft Edge TTS; termos em inglês escritos de forma fonética para a voz.
+
+FONTES / CRÉDITOS
+- Conceitos: "Attention Is All You Need" (Vaswani et al., 2017); LayerNorm (Ba et al., 2016); RMSNorm (Zhang e Sennrich, 2019); RoPE (Su et al., 2021); GELU (Hendrycks e Gimpel); SwiGLU (Shazeer, 2020); conexões residuais (He et al., 2015).
+- Imagens: animação própria feita por código (sem mídia de terceiros; fantasia visual pedida no roteiro, sem filmagem real). Música, transições e efeitos gerados por código.
+- Os números mostrados em escores, Softmax, LayerNorm/RMSNorm (barras) e máscara causal são calculados de verdade a partir de valores de exemplo inventados.
+
+O QUE É APROXIMADO / METÁFORA
+- A cidade, as torres, lanternas, selos, pontes, galerias e fábricas são metáforas; o modelo não contém bibliotecários, espelhos nem trabalhadores.
+- A frase de exemplo ("O cão persegue o menino"), os escores (2, 6, 10, 1, 5), d=16 (÷4) e os mapas de atenção das 4 cabeças são ilustrativos. Os mapas são fictícios; cabeças reais têm padrões variados e sem função semântica fixa.
+- As três técnicas de posição (embedding posicional, RoPE e "outras variantes") NÃO são usadas ao mesmo tempo por todo modelo: o vídeo diz que depende da arquitetura.
+- LayerNorm e RMSNorm são mostradas como técnicas diferentes; a ordem pré-norm/pós-norm varia entre modelos.
+- Q, K e V são projeções lineares aprendidas; "consulta/chave/valor" é só analogia. Peso de atenção maior não é "importância" universal.
+- A máscara causal vale para modelos de linguagem causais (geração); o vídeo mostra o cálculo sem máscara e com máscara.
+- Multi-cabeça: sem função fixa por cabeça. Feed-forward: aplicada por posição, com parâmetros compartilhados entre posições; GELU e SwiGLU como exemplos; dimensão interna normalmente maior.
+- Parâmetros são fixos na inferência comum; o vídeo não mostra treinamento. Residual mostrado como soma do caminho direto com a saída do bloco, conforme a arquitetura.
+- O bloco da última cena (norma, atenção, resíduo, norma, feed-forward, resíduo) é um desenho típico, não o único.
+- Sobre a abertura: a regra do canal pede abrir com vídeo real; aqui é animação fantástica pedida no roteiro.

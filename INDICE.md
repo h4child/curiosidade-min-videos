@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **89 vídeos** (001 a 089).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **92 vídeos** (001 a 092).
 
-**Próximo número livre: 090.**
+**Próximo número livre: 093.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -99,3 +99,6 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 087 | A bola de 660 toneladas que segura o Taipei 101 | Virais | 0:39 | `5-virais/087-a-bola-gigante-que-segura-um-arranha-ceu` | Uma bola de 660 toneladas segura este prédio! 🤯 A bola de 660 toneladas que segura o Taipei 101 Manda pra um amigo e segue @curiosidade.min |
 | 088 | O que acontece quando um raio atinge um avião | Virais | 0:38 | `5-virais/088-o-que-acontece-quando-um-raio-atinge-um-aviao` | Um raio atinge um avião e ninguém se fere! 🤯 O que acontece quando um raio atinge um avião Manda pra um amigo e segue @curiosidade.min |
 | 089 | A lâmpada acesa desde 1901 | Virais | 0:38 | `5-virais/089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos` | Esta lâmpada está acesa desde 1901! 🤯 A lâmpada acesa desde 1901 Manda pra um amigo e segue @curiosidade.min |
+| 090 | O trem não tem volante e não sai do trilho | Virais | 0:36 | `5-virais/090-por-que-o-trem-nao-sai-do-trilho` | Por que o trem não sai do trilho? A roda cônica faz a curva sozinha |
+| 091 | Por que as pontes têm dentes no chão | Virais | 0:35 | `5-virais/091-por-que-as-pontes-tem-dentes-no-chao` | Por que as pontes têm dentes no chão? O toc-toc tem um motivo |
+| 092 | A fumaça das usinas não é fumaça | Virais | 0:37 | `5-virais/092-a-fumaca-das-usinas-nao-e-fumaca` | Essa "fumaça" das usinas não é fumaça! É só vapor de água |

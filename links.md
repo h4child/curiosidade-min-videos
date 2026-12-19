@@ -107,3 +107,9 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 090 O trem não tem volante e não sai do trilho: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/090-por-que-o-trem-nao-sai-do-trilho/video.mp4
 - 091 Por que as pontes têm dentes no chão: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/091-por-que-as-pontes-tem-dentes-no-chao/video.mp4
 - 092 A fumaça das usinas não é fumaça: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/092-a-fumaca-das-usinas-nao-e-fumaca/video.mp4
+- 093 Por que o gelo flutua?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/093-por-que-o-gelo-flutua/video.mp4
+- 094 Por que a bicicleta não cai quando anda?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/094-por-que-a-bicicleta-nao-cai/video.mp4
+- 095 O rastro branco do avião não é fumaça: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/095-o-rastro-branco-dos-avioes/video.mp4
+- 096 O mel que nunca estraga: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/096-o-mel-que-nunca-estraga/video.mp4
+- 097 Por que a panela de pressão cozinha mais rápido?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/097-por-que-a-panela-de-pressao-cozinha-mais-rapido/video.mp4
+- 098 O gato sempre cai de pé?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/098-o-gato-sempre-cai-de-pe/video.mp4

@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **92 vídeos** (001 a 092).
 
-**Próximo número livre: 093.**
+**Próximo número livre: 099.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -104,3 +104,9 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 090 | O trem não tem volante e não sai do trilho | Virais | 0:36 | `5-virais/090-por-que-o-trem-nao-sai-do-trilho` | Por que o trem não sai do trilho? 🚆 A roda cônica faz a curva sozinha | (ver descrição) |
 | 091 | Por que as pontes têm dentes no chão | Virais | 0:35 | `5-virais/091-por-que-as-pontes-tem-dentes-no-chao` | Por que as pontes têm dentes no chão? 🌉 O toc-toc tem um motivo | (ver descrição) |
 | 092 | A fumaça das usinas não é fumaça | Virais | 0:37 | `5-virais/092-a-fumaca-das-usinas-nao-e-fumaca` | Essa "fumaça" das usinas não é fumaça! ☁️ É só vapor de água | (ver descrição) |
+| 093 | Por que o gelo flutua? | Virais | 0:37 | `5-virais/093-por-que-o-gelo-flutua` | O gelo boia na água, e isso salva a vida nos lagos! 🧊🐟 Por que o gelo flutua? Por causa da estrutura de anéis das moléculas. | (ver descrição) |
+| 094 | Por que a bicicleta não cai quando anda? | Virais | 0:37 | `5-virais/094-por-que-a-bicicleta-nao-cai` | A bicicleta não cai por causa do giroscópio. A verdade é outra! 🚲 Por que a bicicleta fica em pé quando anda? Pela geometria do garfo. | (ver descrição) |
+| 095 | O rastro branco do avião não é fumaça | Virais | 0:36 | `5-virais/095-o-rastro-branco-dos-avioes` | O rastro branco do avião NÃO é fumaça! ✈️☁️ É vapor virando gelo a -50 °C. | (ver descrição) |
+| 096 | O mel que nunca estraga | Virais | 0:34 | `5-virais/096-o-mel-que-nunca-estraga` | Este mel tem milhares de anos e ainda serve! 🍯 Por que o mel nunca estraga? Pouca água, muita acidez e enzima de abelha. | (ver descrição) |
+| 097 | Por que a panela de pressão cozinha mais rápido? | Virais | 0:37 | `5-virais/097-por-que-a-panela-de-pressao-cozinha-mais-rapido` | Panela de pressão cozinha em 20 minutos o que levaria horas! 🍲 Mais pressão, água mais quente. | (ver descrição) |
+| 098 | O gato sempre cai de pé? | Virais | 0:38 | `5-virais/098-o-gato-sempre-cai-de-pe` | Todo gato cai de pé? 🐱 A ciência explica o giro do gato no ar. | (ver descrição) |

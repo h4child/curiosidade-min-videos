@@ -142,6 +142,12 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 090 | O trem não tem volante e não sai do trilho | 0:36 | [090-por-que-o-trem-nao-sai-do-trilho](5-virais/090-por-que-o-trem-nao-sai-do-trilho/) |
 | 091 | Por que as pontes têm dentes no chão | 0:35 | [091-por-que-as-pontes-tem-dentes-no-chao](5-virais/091-por-que-as-pontes-tem-dentes-no-chao/) |
 | 092 | A fumaça das usinas não é fumaça | 0:37 | [092-a-fumaca-das-usinas-nao-e-fumaca](5-virais/092-a-fumaca-das-usinas-nao-e-fumaca/) |
+| 093 | Por que o gelo flutua? | 0:37 | [093-por-que-o-gelo-flutua](5-virais/093-por-que-o-gelo-flutua/) |
+| 094 | Por que a bicicleta não cai quando anda? | 0:37 | [094-por-que-a-bicicleta-nao-cai](5-virais/094-por-que-a-bicicleta-nao-cai/) |
+| 095 | O rastro branco do avião não é fumaça | 0:36 | [095-o-rastro-branco-dos-avioes](5-virais/095-o-rastro-branco-dos-avioes/) |
+| 096 | O mel que nunca estraga | 0:34 | [096-o-mel-que-nunca-estraga](5-virais/096-o-mel-que-nunca-estraga/) |
+| 097 | Por que a panela de pressão cozinha mais rápido? | 0:37 | [097-por-que-a-panela-de-pressao-cozinha-mais-rapido](5-virais/097-por-que-a-panela-de-pressao-cozinha-mais-rapido/) |
+| 098 | O gato sempre cai de pé? | 0:38 | [098-o-gato-sempre-cai-de-pe](5-virais/098-o-gato-sempre-cai-de-pe/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 

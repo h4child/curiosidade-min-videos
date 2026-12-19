@@ -148,6 +148,12 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 096 | O mel que nunca estraga | 0:34 | [096-o-mel-que-nunca-estraga](5-virais/096-o-mel-que-nunca-estraga/) |
 | 097 | Por que a panela de pressão cozinha mais rápido? | 0:37 | [097-por-que-a-panela-de-pressao-cozinha-mais-rapido](5-virais/097-por-que-a-panela-de-pressao-cozinha-mais-rapido/) |
 | 098 | O gato sempre cai de pé? | 0:38 | [098-o-gato-sempre-cai-de-pe](5-virais/098-o-gato-sempre-cai-de-pe/) |
+| 099 | Por que o trovão chega depois do raio? | 0:42 | [099-por-que-o-trovao-chega-depois-do-raio](5-virais/099-por-que-o-trovao-chega-depois-do-raio/) |
+| 100 | Por que jogam sal na estrada com gelo? | 0:43 | [100-por-que-jogam-sal-no-gelo](5-virais/100-por-que-jogam-sal-no-gelo/) |
+| 101 | Por que a Lua mostra sempre a mesma face? | 0:46 | [101-por-que-a-lua-mostra-sempre-a-mesma-face](5-virais/101-por-que-a-lua-mostra-sempre-a-mesma-face/) |
+| 102 | Como funciona o para-raios? | 0:40 | [102-como-funciona-o-para-raios](5-virais/102-como-funciona-o-para-raios/) |
+| 103 | Por que o paraquedas segura uma pessoa no ar? | 0:42 | [103-por-que-o-paraquedas-segura-uma-pessoa](5-virais/103-por-que-o-paraquedas-segura-uma-pessoa/) |
+| 104 | Por que o bumerangue volta? | 0:44 | [104-por-que-o-bumerangue-volta](5-virais/104-por-que-o-bumerangue-volta/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 

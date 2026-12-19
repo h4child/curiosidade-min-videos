@@ -1,0 +1,16 @@
+Por que o trovão chega depois do raio?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+
+Fatos: Luz ~300.000 km/s; som no ar ~340 m/s (~3 s por km); canal do raio pode chegar a ~30.000 °C; regra dos 30 segundos para buscar abrigo.
+Roteiro
+1. Você vê o raio primeiro e só escuta o trovão depois, e isso tem explicação.
+2. A luz viaja a trezentos mil quilômetros por segundo, então chega quase na hora.
+3. Já o som anda só uns trezentos e quarenta metros por segundo.
+4. Ou seja, o som leva cerca de três segundos para andar um quilômetro.
+5. Conte os segundos entre o clarão e o barulho, e divida por três.
+6. O resultado é a distância do raio, em quilômetros.
+7. O trovão é o estalo do ar: o raio esquenta o caminho a uns trinta mil graus.
+8. O ar se expande tão rápido que cria uma onda de choque, e ela vira som.
+9. Ele ronca porque o som vem de pontos diferentes do raio, em tempos diferentes.
+10. Se o intervalo for menor que trinta segundos, a tempestade está perto e é hora de se abrigar.

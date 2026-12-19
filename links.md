@@ -113,3 +113,9 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 096 O mel que nunca estraga: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/096-o-mel-que-nunca-estraga/video.mp4
 - 097 Por que a panela de pressão cozinha mais rápido?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/097-por-que-a-panela-de-pressao-cozinha-mais-rapido/video.mp4
 - 098 O gato sempre cai de pé?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/098-o-gato-sempre-cai-de-pe/video.mp4
+- 099 Por que o trovão chega depois do raio?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/099-por-que-o-trovao-chega-depois-do-raio/video.mp4
+- 100 Por que jogam sal na estrada com gelo?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/100-por-que-jogam-sal-no-gelo/video.mp4
+- 101 Por que a Lua mostra sempre a mesma face?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/101-por-que-a-lua-mostra-sempre-a-mesma-face/video.mp4
+- 102 Como funciona o para-raios?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/102-como-funciona-o-para-raios/video.mp4
+- 103 Por que o paraquedas segura uma pessoa no ar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/103-por-que-o-paraquedas-segura-uma-pessoa/video.mp4
+- 104 Por que o bumerangue volta?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/104-por-que-o-bumerangue-volta/video.mp4

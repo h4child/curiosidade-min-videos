@@ -104,3 +104,6 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 087 A bola de 660 toneladas que segura o Taipei 101: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/087-a-bola-gigante-que-segura-um-arranha-ceu/video.mp4
 - 088 O que acontece quando um raio atinge um avião: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/088-o-que-acontece-quando-um-raio-atinge-um-aviao/video.mp4
 - 089 A lâmpada acesa desde 1901: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos/video.mp4
+- 090 O trem não tem volante e não sai do trilho: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/090-por-que-o-trem-nao-sai-do-trilho/video.mp4
+- 091 Por que as pontes têm dentes no chão: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/091-por-que-as-pontes-tem-dentes-no-chao/video.mp4
+- 092 A fumaça das usinas não é fumaça: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/092-a-fumaca-das-usinas-nao-e-fumaca/video.mp4

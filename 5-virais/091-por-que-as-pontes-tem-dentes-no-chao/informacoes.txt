@@ -1,0 +1,14 @@
+Por que as pontes têm dentes no chão
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+
+Fatos: juntas de dilatação absorvem a variação de comprimento por temperatura. Aço dilata ~12 µm/m/°C: 1 km com variação de ~40 °C dá cerca de 48 cm (valor aproximado).
+Roteiro
+1. Todo mundo já sentiu o toc-toc ao entrar numa ponte, e ele existe por um motivo importante.
+2. O aço e o concreto crescem com o calor e encolhem com o frio.
+3. Uma ponte de um quilômetro pode variar perto de meio metro entre o inverno e o verão.
+4. Por isso os engenheiros deixam uma folga entre as partes da pista, chamada junta de dilatação.
+5. Essa folga tem dentes de metal que se encaixam, e o carro passa sem cair no buraco.
+6. Sem a folga, o calor empurraria uma parte contra a outra, e a pista poderia trincar ou entortar.
+7. O mesmo acontece em estradas de concreto, calçadas e até em grandes prédios.
+8. O toc-toc que você sente é a ponte respirando com a temperatura.

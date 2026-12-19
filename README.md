@@ -139,6 +139,9 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 087 | A bola de 660 toneladas que segura o Taipei 101 | 0:39 | [087-a-bola-gigante-que-segura-um-arranha-ceu](5-virais/087-a-bola-gigante-que-segura-um-arranha-ceu/) |
 | 088 | O que acontece quando um raio atinge um avião | 0:38 | [088-o-que-acontece-quando-um-raio-atinge-um-aviao](5-virais/088-o-que-acontece-quando-um-raio-atinge-um-aviao/) |
 | 089 | A lâmpada acesa desde 1901 | 0:38 | [089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos](5-virais/089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos/) |
+| 090 | O trem não tem volante e não sai do trilho | 0:36 | [090-por-que-o-trem-nao-sai-do-trilho](5-virais/090-por-que-o-trem-nao-sai-do-trilho/) |
+| 091 | Por que as pontes têm dentes no chão | 0:35 | [091-por-que-as-pontes-tem-dentes-no-chao](5-virais/091-por-que-as-pontes-tem-dentes-no-chao/) |
+| 092 | A fumaça das usinas não é fumaça | 0:37 | [092-a-fumaca-das-usinas-nao-e-fumaca](5-virais/092-a-fumaca-das-usinas-nao-e-fumaca/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 

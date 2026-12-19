@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **104 vídeos** (001 a 104).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **105 vídeos** (001 a 105).
 
-**Próximo número livre: 105.**
+**Próximo número livre: 106.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -116,3 +116,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 102 | Como funciona o para-raios? | Virais | 0:40 | `5-virais/102-como-funciona-o-para-raios` | Como o para-raios protege o prédio? ⚡🏠 Ele dá um caminho fácil pro raio chegar ao chão. | (ver descrição) |
 | 103 | Por que o paraquedas segura uma pessoa no ar? | Virais | 0:42 | `5-virais/103-por-que-o-paraquedas-segura-uma-pessoa` | Como um paraquedas segura uma pessoa no ar? 🪂 Quanto maior a área, mais o ar freia a queda. | (ver descrição) |
 | 104 | Por que o bumerangue volta? | Virais | 0:44 | `5-virais/104-por-que-o-bumerangue-volta` | Por que o bumerangue volta pra mão? 🪃 Asa + giro = curva fechada. | (ver descrição) |
+| 105 | Por que jogam milhões de litros de água no foguete? | Virais | 0:43 | `5-virais/105-por-que-jogam-agua-no-foguete` | Por que jogam milhões de litros de água no foguete na decolagem? 🚀💦 Não é pra apagar fogo: é pra abafar o barulho que destruiria tudo. | Supressão de som com água; vídeos reais da NASA |

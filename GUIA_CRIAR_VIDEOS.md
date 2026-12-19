@@ -27,6 +27,14 @@ Fontes que funcionaram (use a que combinar com o tema; vale buscar outras també
 - **Wikimedia Commons** (CC, exige atribuição): a API costuma dar 429 por muito tempo; se bloquear, use as outras fontes. Para vídeos grandes, a versão `transcoded/` 1080p resolve o 429.
 - Pixabay: licença livre, mas o download direto pode exigir navegador.
 
+**Ferramenta pronta: `ferramentas/midia.py`** (só `python3` + `ffmpeg`/`curl`):
+- `midia.py nasa "tema"` e `midia.py ia "tema"` listam vídeos de domínio público (NASA; Internet Archive só com licença de domínio público/CC0 ou coleção Prelinger/NASA). Funcionam sem chave.
+- Pexels: com `PEXELS_API_KEY` (grátis em pexels.com/api) use `midia.py pexels-busca "tema"` (vídeos verticais); sem chave, ache o id numa busca na web e use `midia.py baixa pexels <id> <pasta>` (testado: baixa o arquivo pelo id).
+- `midia.py baixa <nasa|ia|pexels> <id> <pasta>` baixa e anota fonte, título e licença em `<pasta>/creditos.json` (use no `informacoes.txt`).
+- `midia.py prep <entrada> <saida.mp4> <ini> <dur>` corta, deixa 1080x1920 30 fps sem áudio; `midia.py quadros <video> <png>` faz a folha de contato para ver ANTES de usar (corte trechos sem cartão de título, marca d'água ou corte de cena no meio).
+- Nos virais (pipeline do lote 8: `stagev3.py` + `vcommon.py`), basta pôr o clipe preparado em `<video>/clips/<nome>.mp4` e `clip='<nome>'` na cena: o fundo vira o vídeo real e só o texto/chips ficam por cima. A abertura sempre usa clipe real. Exemplo: 105.
+- Pixabay (se precisar): a URL direta do vídeo aparece no HTML da busca como `file-url=`.
+
 Como usar:
 - Olhar um quadro de cada clipe antes de usar (ffmpeg `-ss 3 -frames:v 1`).
 - Cortar e padronizar: `ffmpeg -ss <ini> -t <dur> -i orig.mp4 -an -vf "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720" -c:v libx264 -crf 22 -pix_fmt yuv420p -r 30 clipe.mp4` (painel 16:9) ou `scale=1080:1920:...,crop=1080:1920` (abertura em tela cheia a partir de vídeo vertical; de um 16:9, `scale=-2:1920,crop=1080:1920`).
@@ -57,7 +65,7 @@ Como usar:
 
 ## 6. Entrega neste repositório
 
-1. Pasta `tema/NNN-slug/` (temas: `1-engenharia`, `2-geologia`, `3-psicologia`, `4-curiosidades-do-dia-a-dia`, `5-virais`). NNN = próximo número livre (hoje: 084; o 073 está reservado a um PR aberto, #2).
+1. Pasta `tema/NNN-slug/` (temas: `1-engenharia`, `2-geologia`, `3-psicologia`, `4-curiosidades-do-dia-a-dia`, `5-virais`). NNN = próximo número livre (hoje: 106; veja o INDICE.md).
 2. Arquivos: `video.mp4` (o `_short_classica.mp4`), `capa.jpg` (`ffmpeg -ss 1 -i video.mp4 -frames:v 1 -q:v 2 capa.jpg`), `legenda.txt` (gancho + corpo + "Segue @curiosidade.min..." + hashtags + créditos), `hashtags.txt`, `informacoes.txt` (título, série, duração, fontes, créditos de mídia e música, o que é aproximado, roteiro, dicas).
 3. Atualizar a tabela do tema em `README.md` (número, título, duração, link da pasta), o contador de vídeos e o "próximo número livre", e `links.md`.
 4. **Push direto na `main`, sem PR** (pedido do Rodgger). Nunca publicar no Instagram sem ele pedir.

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **92 vídeos** (001 a 092).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **104 vídeos** (001 a 104).
 
-**Próximo número livre: 099.**
+**Próximo número livre: 105.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -110,3 +110,9 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 096 | O mel que nunca estraga | Virais | 0:34 | `5-virais/096-o-mel-que-nunca-estraga` | Este mel tem milhares de anos e ainda serve! 🍯 Por que o mel nunca estraga? Pouca água, muita acidez e enzima de abelha. | (ver descrição) |
 | 097 | Por que a panela de pressão cozinha mais rápido? | Virais | 0:37 | `5-virais/097-por-que-a-panela-de-pressao-cozinha-mais-rapido` | Panela de pressão cozinha em 20 minutos o que levaria horas! 🍲 Mais pressão, água mais quente. | (ver descrição) |
 | 098 | O gato sempre cai de pé? | Virais | 0:38 | `5-virais/098-o-gato-sempre-cai-de-pe` | Todo gato cai de pé? 🐱 A ciência explica o giro do gato no ar. | (ver descrição) |
+| 099 | Por que o trovão chega depois do raio? | Virais | 0:42 | `5-virais/099-por-que-o-trovao-chega-depois-do-raio` | Por que você vê o raio antes de ouvir o trovão? ⚡ Conta que dá pra saber a distância da tempestade. | (ver descrição) |
+| 100 | Por que jogam sal na estrada com gelo? | Virais | 0:43 | `5-virais/100-por-que-jogam-sal-no-gelo` | Por que jogam sal na estrada com gelo? 🧂🧊 O sal faz a água precisar de mais frio pra congelar. | (ver descrição) |
+| 101 | Por que a Lua mostra sempre a mesma face? | Virais | 0:46 | `5-virais/101-por-que-a-lua-mostra-sempre-a-mesma-face` | A Lua mostra sempre a mesma face pra gente 🌙 e o motivo não é ela estar parada. | (ver descrição) |
+| 102 | Como funciona o para-raios? | Virais | 0:40 | `5-virais/102-como-funciona-o-para-raios` | Como o para-raios protege o prédio? ⚡🏠 Ele dá um caminho fácil pro raio chegar ao chão. | (ver descrição) |
+| 103 | Por que o paraquedas segura uma pessoa no ar? | Virais | 0:42 | `5-virais/103-por-que-o-paraquedas-segura-uma-pessoa` | Como um paraquedas segura uma pessoa no ar? 🪂 Quanto maior a área, mais o ar freia a queda. | (ver descrição) |
+| 104 | Por que o bumerangue volta? | Virais | 0:44 | `5-virais/104-por-que-o-bumerangue-volta` | Por que o bumerangue volta pra mão? 🪃 Asa + giro = curva fechada. | (ver descrição) |

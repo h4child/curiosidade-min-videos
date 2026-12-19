@@ -1,0 +1,15 @@
+Como funciona o para-raios?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+
+Fatos: Para-raios (Franklin, década de 1750): captor + condutor de descida + aterramento; gaiola de Faraday em edifícios grandes; manutenção/inspeção periódica é essencial.
+Roteiro
+1. Uma simples haste de metal no alto protege tudo que está embaixo do raio.
+2. Ele foi inventado por Benjamin Franklin, na década de mil setecentos e cinquenta.
+3. A ideia não é afastar o raio, e sim dar a ele um caminho fácil.
+4. O metal conduz eletricidade muito melhor que o telhado, a madeira ou o ar.
+5. Um cabo grosso leva a corrente do topo até o chão, sem passar pela casa.
+6. No chão, hastes enterradas espalham a corrente na terra, e ela se dissipa.
+7. A ponta fina concentra o campo elétrico, e o raio tende a escolher esse ponto.
+8. Prédios grandes usam uma malha de metal ao redor, a gaiola de Faraday, que guia a corrente.
+9. Mas precisa de manutenção: cabo solto ou sem aterramento não protege nada.

@@ -71,6 +71,7 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 014 Como se formam os diamantes?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/014-como-se-formam-os-diamantes/video.mp4
 - 015 Por que o mar é salgado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/015-por-que-o-mar-e-salgado/video.mp4
 - 016 Como se formam as cavernas?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/016-como-se-formam-as-cavernas/video.mp4
+- 073 O gêiser que erupciona na hora certa (Old Faithful): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/073-geiser-old-faithful/video.mp4
 ## Psicologia do dia a dia
 
 - 017 Por que achamos que todo mundo está olhando?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/video.mp4
@@ -98,3 +99,8 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 082 A viagem de um prompt dentro da IA: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/082-a-viagem-de-um-prompt-dentro-da-ia/video.mp4
 - 083 A viagem da mensagem (Ep. 1, A Cidade que Pensa): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/083-a-viagem-da-mensagem/video.mp4
 - 084 A Cidade das Atenções (Ep. 2, A Cidade que Pensa): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/084-a-cidade-das-atencoes/video.mp4
+- 085 Por que o passarinho não leva choque no fio?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/085-por-que-o-passarinho-nao-leva-choque-no-fio/video.mp4
+- 086 A ponte que dançou até cair (Tacoma Narrows, 1940): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/086-a-ponte-que-dancou-ate-cair/video.mp4
+- 087 A bola de 660 toneladas que segura o Taipei 101: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/087-a-bola-gigante-que-segura-um-arranha-ceu/video.mp4
+- 088 O que acontece quando um raio atinge um avião: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/088-o-que-acontece-quando-um-raio-atinge-um-aviao/video.mp4
+- 089 A lâmpada acesa desde 1901: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos/video.mp4

@@ -6,7 +6,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 82 vídeos em 5 temas. Cada vídeo tem 
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 084; o 073 está reservado a um PR aberto, #2), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 090), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -98,6 +98,7 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 014 | Como se formam os diamantes? | 1:45 | [014-como-se-formam-os-diamantes](2-geologia/014-como-se-formam-os-diamantes/) |
 | 015 | Por que o mar é salgado? | 1:42 | [015-por-que-o-mar-e-salgado](2-geologia/015-por-que-o-mar-e-salgado/) |
 | 016 | Como se formam as cavernas? | 1:37 | [016-como-se-formam-as-cavernas](2-geologia/016-como-se-formam-as-cavernas/) |
+| 073 | O gêiser que erupciona na hora certa (Old Faithful) | 0:35 | [073-geiser-old-faithful](2-geologia/073-geiser-old-faithful/) |
 
 ## Psicologia do dia a dia
 
@@ -133,13 +134,18 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 082 | A viagem de um prompt dentro da IA (cidade da IA, versão completa) | 4:06 | [082-a-viagem-de-um-prompt-dentro-da-ia](5-virais/082-a-viagem-de-um-prompt-dentro-da-ia/) |
 | 083 | A viagem da mensagem (Ep. 1 da saga "A Cidade que Pensa") | 5:07 | [083-a-viagem-da-mensagem](5-virais/083-a-viagem-da-mensagem/) |
 | 084 | A Cidade das Atenções (Ep. 2 da saga "A Cidade que Pensa") | 5:18 | [084-a-cidade-das-atencoes](5-virais/084-a-cidade-das-atencoes/) |
+| 085 | Por que o passarinho não leva choque no fio? | 0:35 | [085-por-que-o-passarinho-nao-leva-choque-no-fio](5-virais/085-por-que-o-passarinho-nao-leva-choque-no-fio/) |
+| 086 | A ponte que dançou até cair (Tacoma Narrows, 1940) | 0:37 | [086-a-ponte-que-dancou-ate-cair](5-virais/086-a-ponte-que-dancou-ate-cair/) |
+| 087 | A bola de 660 toneladas que segura o Taipei 101 | 0:39 | [087-a-bola-gigante-que-segura-um-arranha-ceu](5-virais/087-a-bola-gigante-que-segura-um-arranha-ceu/) |
+| 088 | O que acontece quando um raio atinge um avião | 0:38 | [088-o-que-acontece-quando-um-raio-atinge-um-aviao](5-virais/088-o-que-acontece-quando-um-raio-atinge-um-aviao/) |
+| 089 | A lâmpada acesa desde 1901 | 0:38 | [089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos](5-virais/089-a-lampada-que-esta-acesa-ha-mais-de-cem-anos/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 084; o 073 está reservado a um PR aberto, #2).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 090).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).

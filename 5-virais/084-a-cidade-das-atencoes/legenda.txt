@@ -1,0 +1,11 @@
+Como o Transformer decide quais palavras se relacionam? 🏙️🔍 No Episódio 2 de "A Cidade que Pensa", Íris, Téo e Nilo entram na Cidade das Atenções com o Mestre Vértice. Salva pra rever e manda pra um amigo curioso 👇
+
+Posição, normalização, Query/Key/Value, escores e Softmax, atenção multi-cabeça, rede feed-forward, parâmetros e conexões residuais: tudo em 5 minutos (a cidade é só uma metáfora visual; a máquina real é feita de números, matrizes e circuitos).
+
+Episódio 2 da saga "A Cidade que Pensa". No próximo: a Fábrica da Resposta.
+
+Curte, salva e segue @curiosidade.min pra não perder a viagem 🚀
+
+#inteligenciaartificial #ia #chatgpt #transformer #atencao #machinelearning #tecnologia #curiosidades #ciencia #reels
+
+Créditos: animação 2D própria feita por código, narração sintetizada (Microsoft Edge TTS, vozes pt-BR), música e efeitos gerados por código.

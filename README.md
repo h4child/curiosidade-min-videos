@@ -132,6 +132,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 078 | Por que os flamingos são cor-de-rosa? | 0:51 | [078-por-que-os-flamingos-sao-cor-de-rosa](5-virais/078-por-que-os-flamingos-sao-cor-de-rosa/) |
 | 082 | A viagem de um prompt dentro da IA (cidade da IA, versão completa) | 4:06 | [082-a-viagem-de-um-prompt-dentro-da-ia](5-virais/082-a-viagem-de-um-prompt-dentro-da-ia/) |
 | 083 | A viagem da mensagem (Ep. 1 da saga "A Cidade que Pensa") | 5:07 | [083-a-viagem-da-mensagem](5-virais/083-a-viagem-da-mensagem/) |
+| 084 | A Cidade das Atenções (Ep. 2 da saga "A Cidade que Pensa") | 5:18 | [084-a-cidade-das-atencoes](5-virais/084-a-cidade-das-atencoes/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 

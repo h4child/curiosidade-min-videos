@@ -6,7 +6,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 82 vídeos em 5 temas. Cada vídeo tem 
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 090), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 106), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -154,13 +154,14 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 102 | Como funciona o para-raios? | 0:40 | [102-como-funciona-o-para-raios](5-virais/102-como-funciona-o-para-raios/) |
 | 103 | Por que o paraquedas segura uma pessoa no ar? | 0:42 | [103-por-que-o-paraquedas-segura-uma-pessoa](5-virais/103-por-que-o-paraquedas-segura-uma-pessoa/) |
 | 104 | Por que o bumerangue volta? | 0:44 | [104-por-que-o-bumerangue-volta](5-virais/104-por-que-o-bumerangue-volta/) |
+| 105 | Por que jogam milhões de litros de água no foguete? | 0:43 | [105-por-que-jogam-agua-no-foguete](5-virais/105-por-que-jogam-agua-no-foguete/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 090).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 106).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).

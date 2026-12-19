@@ -1,0 +1,22 @@
+Por que jogam milhões de litros de água no foguete?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Primeiro viral com TRECHOS REAIS: 8 das 9 cenas usam vídeo real da NASA como fundo (a cena do número usa texto por cima).
+
+Fatos: Sistema de supressão de som da NASA: ~450.000 galões (Artemis I) / ~400.000 galões (Artemis II, ~1,5 milhão de litros) liberados por gravidade a partir de tanques elevados em ~30 s; reduz a energia acústica refletida pela plataforma; água também ajuda no calor; nuvem branca = vapor. O volume varia por missão. Fonte: nasa.gov (Pad 39B water flow tests). Mídia: vídeos de domínio público da NASA (Artemis II Water Deluge Test; Artemis I Launch).
+O QUE É APROXIMADO: o volume de água varia por missão (450 mil galões no teste do Artemis I, ~400 mil no Artemis II); "1,5 milhão de litros" arredonda 400 mil galões. O tempo de ~30 s é o do teste de fluxo.
+Créditos de mídia (todos domínio público, NASA; baixados por ferramentas/midia.py):
+- nasa_KSC-20231024-MH-CSH01-0001-Artemis_II_Water_Deluge_Test_39_B-M1718 (Artemis II Water Deluge Test, KSC, 24/10/2023)
+- nasa_KSC-20231024-RV-JBP01-0001-Artemis_II_Water_Deluge_Test_Drone_Direct-M1718 (drone, mesmo teste)
+- nasa_A1Launch (Artemis I Launch Collage, 2022)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Na decolagem, jogam mais de um milhão de litros de água debaixo do foguete, e não é para apagar fogo.
+2. O motivo é o barulho: um foguete é tão barulhento que o som pode destruí-lo.
+3. As ondas de som batem no chão e voltam para cima, e podem rachar a estrutura e os equipamentos.
+4. Uma cortina de água absorve boa parte dessa energia sonora, e o barulho cai muito.
+5. Na plataforma da Nasa, quatrocentos mil galões descem em cerca de trinta segundos.
+6. A água fica em enormes tanques no alto da torre e cai só pela gravidade.
+7. E aquela nuvem branca não é fumaça: é vapor, da água que evapora com o calor.
+8. A água também esfria a plataforma, que recebe um jato de gases muito quente.
+9. Sem essa chuva, a própria decolagem machucaria o foguete.

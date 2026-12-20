@@ -156,7 +156,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 104 | Por que o bumerangue volta? | 0:44 | [104-por-que-o-bumerangue-volta](5-virais/104-por-que-o-bumerangue-volta/) |
 | 105 | Por que jogam milhões de litros de água no foguete? | 0:43 | [105-por-que-jogam-agua-no-foguete](5-virais/105-por-que-jogam-agua-no-foguete/) |
 | 106 | A viagem de uma gota de sangue | 0:10 | [106-a-viagem-de-uma-gota-de-sangue](5-virais/106-a-viagem-de-uma-gota-de-sangue/) |
-| 107 | Por que o avião voa? | 0:40 | [107-por-que-o-aviao-voa](5-virais/107-por-que-o-aviao-voa/) |
+| 107 | Por que o avião voa? | 0:59 | [107-por-que-o-aviao-voa](5-virais/107-por-que-o-aviao-voa/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 

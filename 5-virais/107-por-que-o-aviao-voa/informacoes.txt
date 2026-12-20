@@ -1,17 +1,21 @@
 Por que o avião voa?
-Série: Virais (reels curtos)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos)  |  Duração: 0:59  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Abertura com trecho real da NASA (túnel de vento, asa de teste); 3D feito com three.js + Remotion e jogo de câmeras de cinema (dolly, travelling, órbita, crane, tilt, dolly zoom, câmera que segue a ação).
+Abertura com trecho real da NASA (túnel de vento, asa de teste); 3D feito com three.js + Remotion e jogo de câmeras de cinema (20 planos: dolly, travelling, órbita, crane, tilt, dolly zoom, câmera que segue a ação).
+Versão 2: inclui o papel da velocidade (sustentação ∝ v²), a corrida na pista, empuxo x arrasto e flaps.
 
 Roteiro
 1. Quase todo mundo explica errado por que um avião voa.
 2. Dizem que o ar de cima faz um caminho maior e precisa chegar junto com o de baixo.
 3. Mas não é verdade: o ar de cima chega muito antes.
-4. O segredo é que a asa fica inclinada e empurra o ar para baixo.
-5. E, pela terceira lei de Newton, o ar empurra a asa para cima.
-6. Além disso, o ar que curva sobre a asa tem menos pressão, e isso ajuda a puxar o avião.
-7. Um avião de trezentas toneladas fica no ar porque joga uma montanha de ar para baixo.
-8. Ele não flutua. Ele empurra o ar, e o ar empurra de volta.
-O QUE É APROXIMADO: o fluxo de ar é uma simulação estilizada (não é CFD); perfil de asa NACA 2412; o avião é um modelo simplificado.
+4. A asa inclinada empurra o ar para baixo e, pela terceira lei de Newton, o ar empurra a asa para cima.
+5. Mas tem um detalhe: isso só acontece se o ar passar rápido pela asa.
+6. A sustentação cresce com o quadrado da velocidade: dobrou a velocidade, são quatro vezes mais força.
+7. Por isso o avião corre na pista: uma asa parada não sustenta nada.
+8. Quem dá essa velocidade são os motores: o empuxo vence o arrasto do ar.
+9. Em baixa velocidade, os flaps aumentam a curvatura da asa e ajudam a sustentar.
+10. Assim, trezentas toneladas ficam no ar: velocidade, asa inclinada e motores juntos.
+11. Ele não flutua. Ele empurra o ar, e o ar empurra de volta.
+O QUE É APROXIMADO: o fluxo de ar é uma simulação estilizada (não é CFD); perfil NACA 2412; avião, flaps e escalas das setas são simplificados; velocidade em km/h da decolagem é ilustrativa.
 Trecho real: NASA, "NASA Uses Wind Tunnel to Test Advanced Air Mobility Aircraft Wing" (LRC), domínio público, https://images.nasa.gov/details/LRC_2025_B714_V_RVLT_Project_14x22_Wind_Tunnel_Tiltwing_Test_Video_for_Public_Affairs_V0002068
 Música: sintetizada (sem direitos).

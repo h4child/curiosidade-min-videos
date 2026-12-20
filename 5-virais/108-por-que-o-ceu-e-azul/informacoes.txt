@@ -1,0 +1,21 @@
+Por que o céu é azul?
+Série: Virais (reels curtos)  |  Duração: 0:58  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Abertura com imagem real da NASA (horizonte da Terra visto da Estação Espacial); 3D feito com three.js + Remotion e jogo de câmeras de cinema (22 planos: dolly, travelling, órbita, crane, tilt, pan, dolly zoom, dutch).
+Fatores cobertos: espalhamento de Rayleigh (moléculas menores que o comprimento de onda, intensidade ∝ 1/λ⁴, azul ≈ 10x vermelho), por que não é violeta (o Sol emite menos violeta, a atmosfera absorve parte dele, os olhos enxergam mal essa cor), pôr do sol (caminho maior no ar), nuvens brancas (gotas grandes, espalhamento igual) e céu preto sem atmosfera.
+
+Roteiro
+1. O céu é azul por causa do mar? Não.
+2. A luz do Sol parece branca, mas é a soma de todas as cores do arco-íris.
+3. Na atmosfera, ela esbarra em moléculas de nitrogênio e oxigênio, bem menores que a sua onda.
+4. Elas espalham a luz para todos os lados: é o espalhamento de Rayleigh.
+5. E espalham muito mais o azul: quase dez vezes mais que o vermelho.
+6. Mas então por que o céu não é violeta, que espalha ainda mais?
+7. O Sol emite menos violeta, a atmosfera absorve parte dele, e nossos olhos o enxergam mal.
+8. O que sobra chega aos olhos como azul-claro.
+9. No pôr do sol, a luz atravessa muito mais ar: o azul se perde e sobra o vermelho.
+10. Já as nuvens são brancas: as gotas são grandes e espalham todas as cores por igual.
+11. Sem atmosfera, como na Lua, o céu é preto. O azul está no ar, não no mar.
+O QUE É APROXIMADO: as alturas das colunas (espalhamento, emissão do Sol, absorção e sensibilidade do olho) são valores ilustrativos de 5 cores; a espessura da atmosfera e o tamanho das moléculas estão exagerados; o fator "10x" vem de (700/400)^4 ≈ 9,4.
+Imagens reais: NASA, "Top 20 Earth Images of 2020" (JSC), domínio público, id jscm001441_Top_20_Earth_Images_of_2020-4kMP4 (https://images.nasa.gov/details/jscm001441_Top_20_Earth_Images_of_2020-4kMP4)
+Música: sintetizada (sem direitos).

@@ -1,0 +1,17 @@
+Por que o avião voa?
+Série: Virais (reels curtos)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Abertura com trecho real da NASA (túnel de vento, asa de teste); 3D feito com three.js + Remotion e jogo de câmeras de cinema (dolly, travelling, órbita, crane, tilt, dolly zoom, câmera que segue a ação).
+
+Roteiro
+1. Quase todo mundo explica errado por que um avião voa.
+2. Dizem que o ar de cima faz um caminho maior e precisa chegar junto com o de baixo.
+3. Mas não é verdade: o ar de cima chega muito antes.
+4. O segredo é que a asa fica inclinada e empurra o ar para baixo.
+5. E, pela terceira lei de Newton, o ar empurra a asa para cima.
+6. Além disso, o ar que curva sobre a asa tem menos pressão, e isso ajuda a puxar o avião.
+7. Um avião de trezentas toneladas fica no ar porque joga uma montanha de ar para baixo.
+8. Ele não flutua. Ele empurra o ar, e o ar empurra de volta.
+O QUE É APROXIMADO: o fluxo de ar é uma simulação estilizada (não é CFD); perfil de asa NACA 2412; o avião é um modelo simplificado.
+Trecho real: NASA, "NASA Uses Wind Tunnel to Test Advanced Air Mobility Aircraft Wing" (LRC), domínio público, https://images.nasa.gov/details/LRC_2025_B714_V_RVLT_Project_14x22_Wind_Tunnel_Tiltwing_Test_Video_for_Public_Affairs_V0002068
+Música: sintetizada (sem direitos).

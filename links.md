@@ -121,3 +121,4 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 104 Por que o bumerangue volta?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/104-por-que-o-bumerangue-volta/video.mp4
 - 105 Por que jogam milhões de litros de água no foguete?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/105-por-que-jogam-agua-no-foguete/video.mp4
 - 106 A viagem de uma gota de sangue: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/106-a-viagem-de-uma-gota-de-sangue/video.mp4
+- 107 Por que o avião voa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/107-por-que-o-aviao-voa/video.mp4

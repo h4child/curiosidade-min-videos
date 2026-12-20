@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **106 vídeos** (001 a 106).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **107 vídeos** (001 a 107).
 
-**Próximo número livre: 107.**
+**Próximo número livre: 108.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -118,3 +118,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 104 | Por que o bumerangue volta? | Virais | 0:44 | `5-virais/104-por-que-o-bumerangue-volta` | Por que o bumerangue volta pra mão? 🪃 Asa + giro = curva fechada. | (ver descrição) |
 | 105 | Por que jogam milhões de litros de água no foguete? | Virais | 0:43 | `5-virais/105-por-que-jogam-agua-no-foguete` | Por que jogam milhões de litros de água no foguete na decolagem? 🚀💦 Não é pra apagar fogo: é pra abafar o barulho que destruiria tudo. | Supressão de som com água; vídeos reais da NASA |
 | 106 | A viagem de uma gota de sangue | Virais | 0:10 | `5-virais/106-a-viagem-de-uma-gota-de-sangue` | A viagem de uma gota de sangue 🩸 Do coração até o capilar: como as hemácias levam o oxigênio para cada tecido. | Coração; artéria; capilar; hemácia; troca de oxigênio; feito com three.js + Remotion |
+| 107 | Por que o avião voa? | Virais | 0:40 | `5-virais/107-por-que-o-aviao-voa` | Por que o avião voa? ✈️ O que te ensinaram sobre a asa está errado: o ar de cima chega ANTES, e o avião voa porque empurra o ar para baixo. | Mito do mesmo tempo de trânsito; asa inclinada empurra o ar para baixo; 3ª lei de Newton; menor pressão em cima; 300 t de avião; trecho real da NASA; three.js + Remotion com jogo de câmeras |

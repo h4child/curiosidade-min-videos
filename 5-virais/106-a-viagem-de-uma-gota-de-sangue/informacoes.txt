@@ -1,0 +1,11 @@
+A viagem de uma gota de sangue
+Série: Virais (reels curtos)  |  Duração: 0:10  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%, acelerada 1,1x para caber em 10 s). Sem pedido de compartilhar no final.
+Feito com three.js (3D) + Remotion (montagem, legendas, áudio). Código: repositório videos_ia, pasta remotion-threejs/. É um teste do novo motor; modelo do corpo estilizado, não anatomicamente exato.
+
+Roteiro
+1. A cada batimento, seu coração impulsiona o sangue pelo corpo.
+2. Pelas artérias, milhões de células transportam oxigênio.
+3. Assim, cada tecido recebe o oxigênio necessário para viver.
+O QUE É APROXIMADO: proporções (hemácias, vasos e células do tecido) são artísticas, fora de escala.
+Música: sintetizada (sem direitos).

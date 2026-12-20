@@ -155,6 +155,7 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 103 | Por que o paraquedas segura uma pessoa no ar? | 0:42 | [103-por-que-o-paraquedas-segura-uma-pessoa](5-virais/103-por-que-o-paraquedas-segura-uma-pessoa/) |
 | 104 | Por que o bumerangue volta? | 0:44 | [104-por-que-o-bumerangue-volta](5-virais/104-por-que-o-bumerangue-volta/) |
 | 105 | Por que jogam milhões de litros de água no foguete? | 0:43 | [105-por-que-jogam-agua-no-foguete](5-virais/105-por-que-jogam-agua-no-foguete/) |
+| 106 | A viagem de uma gota de sangue | 0:10 | [106-a-viagem-de-uma-gota-de-sangue](5-virais/106-a-viagem-de-uma-gota-de-sangue/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 

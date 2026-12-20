@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **105 vídeos** (001 a 105).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **106 vídeos** (001 a 106).
 
-**Próximo número livre: 106.**
+**Próximo número livre: 107.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -117,3 +117,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 103 | Por que o paraquedas segura uma pessoa no ar? | Virais | 0:42 | `5-virais/103-por-que-o-paraquedas-segura-uma-pessoa` | Como um paraquedas segura uma pessoa no ar? 🪂 Quanto maior a área, mais o ar freia a queda. | (ver descrição) |
 | 104 | Por que o bumerangue volta? | Virais | 0:44 | `5-virais/104-por-que-o-bumerangue-volta` | Por que o bumerangue volta pra mão? 🪃 Asa + giro = curva fechada. | (ver descrição) |
 | 105 | Por que jogam milhões de litros de água no foguete? | Virais | 0:43 | `5-virais/105-por-que-jogam-agua-no-foguete` | Por que jogam milhões de litros de água no foguete na decolagem? 🚀💦 Não é pra apagar fogo: é pra abafar o barulho que destruiria tudo. | Supressão de som com água; vídeos reais da NASA |
+| 106 | A viagem de uma gota de sangue | Virais | 0:10 | `5-virais/106-a-viagem-de-uma-gota-de-sangue` | A viagem de uma gota de sangue 🩸 Do coração até o capilar: como as hemácias levam o oxigênio para cada tecido. | Coração; artéria; capilar; hemácia; troca de oxigênio; feito com three.js + Remotion |

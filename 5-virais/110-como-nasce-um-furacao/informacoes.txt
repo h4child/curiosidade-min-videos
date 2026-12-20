@@ -1,0 +1,18 @@
+Como nasce um furacão?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: 9 de 9 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Furacões precisam de oceano com ~26,5 °C ou mais, ar úmido que sobe e libera calor latente, pressão baixa no centro e efeito de Coriolis (fraco perto do equador, por isso não se formam a menos de ~5° de latitude). Categoria 5 (escala Saffir-Simpson): ventos de 252 km/h ou mais. Fonte: NOAA/NASA. Mídia: 'ISS Views of Hurricane Dorian' (NASA JSC, 2019, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): ISS Views of Hurricane Dorian - September 2, 2019 (NASA JSC, id jsc2019m000806_Hurricane_Dorian_190902)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Visto da Estação Espacial, um furacão parece um redemoinho perfeito, e ele nasce de uma receita simples.
+2. Tudo começa num oceano com mais de vinte e seis graus, que evapora muita água e alimenta a tempestade.
+3. O ar quente e úmido sobe, o vapor vira nuvem e libera calor, que faz subir ainda mais ar.
+4. Embaixo, fica uma região de pressão baixa, e o ar em volta corre para preencher esse vazio.
+5. Como a Terra gira, esse ar não vai reto: ele entra torcendo, e a tempestade começa a rodar.
+6. No centro, forma-se o olho, uma área calma, e o vento mais forte fica na parede em volta dele.
+7. Nos mais fortes, os ventos passam de duzentos e cinquenta quilômetros por hora.
+8. Em terra ou em mar frio, ele perde a fonte de calor e vai enfraquecendo.
+9. Perto do equador, a rotação da Terra é fraca demais, por isso quase não nascem furacões ali.

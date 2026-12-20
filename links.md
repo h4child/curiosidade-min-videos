@@ -124,3 +124,9 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 107 Por que o avião voa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/107-por-que-o-aviao-voa/video.mp4
 - 108 Por que o céu é azul?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/108-por-que-o-ceu-e-azul/video.mp4
 - 109 Por que os astronautas flutuam?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/109-por-que-os-astronautas-flutuam/video.mp4
+- 110 Como nasce um furacão?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/110-como-nasce-um-furacao/video.mp4
+- 111 Por que o Sol e a Lua têm o mesmo tamanho no céu?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/111-por-que-o-sol-e-a-lua-tem-o-mesmo-tamanho/video.mp4
+- 112 Por que existem as auroras?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/112-por-que-existem-as-auroras/video.mp4
+- 113 O Sol não está pegando fogo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/113-o-sol-nao-esta-pegando-fogo/video.mp4
+- 114 Como um robô dirige sozinho em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/114-como-um-robo-dirige-sozinho-em-marte/video.mp4
+- 115 Os bonecos que foram à Lua antes dos astronautas: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/115-os-bonecos-que-foram-a-lua-antes-dos-astronautas/video.mp4

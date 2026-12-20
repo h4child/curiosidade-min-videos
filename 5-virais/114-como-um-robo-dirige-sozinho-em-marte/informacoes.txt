@@ -1,0 +1,18 @@
+Como um robô dirige sozinho em Marte?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: 9 de 9 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Atraso de sinal Terra-Marte (um sentido): ~4 a ~24 min conforme a distância (55 a 400 milhões de km). Perseverance usa câmeras de navegação, AutoNav (mapa 3D do terreno, escolha de caminho e desvio de perigos), e um elemento computacional dedicado à visão que permite 'pensar enquanto dirige'. Equipe do JPL planeja e envia comandos uma vez por sol (dia marciano). Fonte: NASA/JPL. Mídia: 'How Perseverance Drives on Mars' (NASA JPL, 2022, domínio público; mistura de animação e imagens reais).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): How Perseverance Drives on Mars (NASA JPL, 2022, id JPL-20220405-M2020f-0001-How Perseverance Drives on Mars-1080cc)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Controlar um robô em Marte com joystick é impossível, e a culpa é da velocidade da luz.
+2. Um sinal de rádio leva de quatro a vinte e quatro minutos para chegar lá, dependendo de onde Marte está.
+3. Então a equipe na Terra planeja o dia inteiro e manda um pacote de instruções por dia marciano.
+4. Para dirigir, o Perseverance usa câmeras de navegação que fotografam o terreno à frente.
+5. Ele compara as imagens, monta um mapa em três dimensões e marca o que é pedra, buraco ou areia fofa.
+6. Depois traça sozinho um caminho seguro, desvia dos perigos e anda alguns metros.
+7. Ele tem um computador só para visão, que permite pensar enquanto anda, em vez de parar a cada passo.
+8. Se algo parecer perigoso, ele para e espera, porque ninguém pode socorrer o robô.
+9. Assim ele anda sozinho entre as rochas de Marte, a centenas de milhões de quilômetros de casa.

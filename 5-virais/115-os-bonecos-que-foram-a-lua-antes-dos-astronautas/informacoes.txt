@@ -1,0 +1,18 @@
+Os bonecos que foram à Lua antes dos astronautas
+Série: Virais (reels curtos com gancho)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: 9 de 9 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Artemis I (NASA): 16/11/2022 a 11/12/2022 (25,5 dias), sem tripulação; manequim 'Commander Moonikin Campos' no assento do comandante com sensores de aceleração/vibração/radiação; torsos 'Helga' e 'Zohar' (fantomas de tecido que imita ossos e órgãos, do experimento MARE com a Agência Espacial Alemã/Israelense); Zohar usou o colete AstroRad. Distância máxima da Terra ~432.000 km, ~64.000 km além da Lua. Reentrada ≈ 40.000 km/h, ~2.800 °C. Fonte: NASA. Mídia: 'Artemis I Moon Mission - Launch to Splashdown Highlights' (NASA, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA's Artemis I Moon Mission - Launch to Splashdown Highlights (NASA HQ, 2023)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Os primeiros a voltar à Lua, depois de cinquenta anos, foram bonecos.
+2. Em dois mil e vinte e dois, a cápsula Orion fez a missão Artemis Um, sem ninguém dentro.
+3. O comandante era o Múnikin Câmpos, um manequim com sensores no assento.
+4. Os sensores mediram vibração, aceleração e radiação, para ver o que um astronauta sentiria.
+5. Atrás, dois torsos, Hélga e Zôar, feitos de materiais que imitam ossos e órgãos.
+6. Só um deles usou um colete contra radiação, para comparar a diferença.
+7. A viagem durou vinte e cinco dias e chegou a mais de sessenta mil quilômetros além da Lua.
+8. Na volta, a cápsula entrou na atmosfera a quase quarenta mil quilômetros por hora, com um calor de uns dois mil e oitocentos graus.
+9. Esses dados ajudaram a preparar as missões com astronautas de verdade.

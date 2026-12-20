@@ -1,0 +1,17 @@
+Por que o Sol e a Lua têm o mesmo tamanho no céu?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:46  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: 8 de 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Diâmetro do Sol ≈ 400x o da Lua e distância ≈ 400x maior (razão varia ~ com a órbita). Umbra de eclipse total: até ~267 km de largura; totalidade máxima ~7 min 32 s; velocidade da sombra ≥ ~1.700 km/h no equador (mais de 1.000 km/h). Inclinação da órbita lunar ≈ 5°. A Lua se afasta ~3,8 cm/ano (medido por refletores laser deixados pelas missões Apollo). Fonte: NASA. Mídia: 'The Moon's Role in a Solar Eclipse' (NASA GSFC/LRO, 2017) e 'EPIC view of the 2017 Total Solar Eclipse' (NASA), domínio público; partes são animações da NASA.
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): The Moon's Role in a Solar Eclipse (NASA GSFC/LRO, 2017, id GSFC_20170721_LRO_m12648_SolarEclipse) e An EPIC View of the 2017 Total Solar Eclipse (NASA GSFC, id GSFC_20170822_Total_m12690_Eclipse)
+Música: sintetizada (sem direitos).
+Roteiro
+1. O Sol é quatrocentas vezes maior que a Lua, e mesmo assim, no céu, os dois têm o mesmo tamanho.
+2. Isso acontece porque o Sol também está quatrocentas vezes mais longe, e as duas coisas se compensam.
+3. Num eclipse solar, a Lua passa exatamente entre o Sol e a Terra e bloqueia a luz.
+4. Essa sombra cai na Terra como um círculo escuro, com no máximo duzentos e sessenta quilômetros de largura.
+5. E ela corre pelo planeta a mais de mil quilômetros por hora.
+6. Quem está dentro dela vê a noite no meio do dia, por no máximo sete minutos e meio.
+7. Por que não tem eclipse todo mês? Porque a órbita da Lua é inclinada, e quase sempre ela passa por cima ou por baixo do Sol.
+8. E um dia isso acaba: a Lua se afasta quase quatro centímetros por ano, e vai ficar pequena demais para cobrir o Sol.

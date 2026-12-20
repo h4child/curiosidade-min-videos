@@ -1,0 +1,17 @@
+Por que existem as auroras?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: 8 de 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Auroras: partículas do vento solar guiadas pelo campo magnético terrestre colidem com gases da alta atmosfera (~100 km; verde = oxigênio ~100-250 km, vermelho = oxigênio acima de ~200 km, azul/roxo = nitrogênio). Ocorrem em anéis em torno dos polos magnéticos. STEVE: fenômeno identificado por observadores amadores no Canadá e estudado pela NASA. Fonte: NASA. Mídia: 'The Aurora Named STEVE' (NASA GSFC, 2018, domínio público; imagens cedidas por fotógrafos).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): The Aurora Named STEVE (NASA GSFC, 2018, id GSFC_20180314_Aurora_m12865_Steve; imagens cedidas por fotógrafos)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Essa luz verde dançando no céu é uma tempestade do Sol batendo no nosso planeta.
+2. O Sol joga o tempo todo partículas carregadas no espaço, o chamado vento solar.
+3. A Terra tem um campo magnético, que funciona como um escudo e desvia quase tudo isso.
+4. Mas o campo magnético guia parte dessas partículas até as regiões perto dos polos.
+5. Lá em cima, a uns cem quilômetros de altura, elas batem nos gases do ar e fazem eles brilharem.
+6. O oxigênio brilha em verde e, mais no alto, em vermelho. O nitrogênio dá tons de azul e roxo.
+7. Elas aparecem num anel em volta de cada polo: no norte, aurora boreal, no sul, aurora austral.
+8. E há um tipo diferente, uma faixa roxa chamada Steve, descoberta por fotógrafos amadores.

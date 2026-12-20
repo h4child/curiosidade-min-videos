@@ -1,0 +1,18 @@
+O Sol não está pegando fogo
+Série: Virais (reels curtos com gancho)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: 9 de 9 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Núcleo solar ≈ 15 milhões °C; fusão de hidrogênio em hélio (cadeia próton-próton); ≈ 4,3 milhões de toneladas de massa convertidas em energia por segundo; luz leva ~8 min 20 s até a Terra; energia pode levar de dezenas de milhares a mais de cem mil anos para sair do núcleo (estimativas variam); fotosfera ≈ 5.500 °C, coroa > 1 milhão °C; idade ≈ 4,6 bilhões de anos, restam ~5 bilhões. Fonte: NASA. Mídia: 'SDO: Year 5' (NASA GSFC, 2015, domínio público; imagens reais do Solar Dynamics Observatory em falsa cor).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): SDO: Year 5 (NASA GSFC, 2015, id GSFC_20150211_SDO_m11742_Year5)
+Música: sintetizada (sem direitos).
+Roteiro
+1. O Sol não está pegando fogo. O que acontece lá dentro é muito mais poderoso que o fogo.
+2. Fogo precisa de oxigênio, e no espaço não tem. O Sol brilha por outro motivo: a fusão nuclear.
+3. No centro, a quinze milhões de graus, átomos de hidrogênio são esmagados e viram hélio.
+4. Cada fusão perde um pouquinho de massa, que vira energia, como na famosa equação de Einstein.
+5. O Sol transforma uns quatro milhões de toneladas de matéria em luz a cada segundo.
+6. Essa energia pode levar mais de cem mil anos para sair do núcleo até a superfície.
+7. Mas da superfície até a Terra, a luz faz a viagem em só oito minutos.
+8. A superfície é bem mais fria, cerca de cinco mil e quinhentos graus. A coroa, acima dela, passa de um milhão.
+9. E o combustível ainda dura mais ou menos cinco bilhões de anos.

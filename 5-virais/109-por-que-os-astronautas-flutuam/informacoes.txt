@@ -1,0 +1,19 @@
+Por que os astronautas flutuam?
+Série: Virais (reels curtos)  |  Duração: 0:58  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Abertura e meio com imagens reais da NASA (astronauta flutuando na ISS; a ISS sobre a Terra); 3D com three.js + Remotion e jogo de câmeras de cinema (dolly, travelling, órbita, crane, dolly zoom, câmera que acompanha, dutch).
+Conteúdo: gravidade a 400 km ainda ≈ 89% da superfície; flutuar = queda livre; canhão de Newton; velocidade orbital ≈ 7,7 km/s (28.000 km/h), volta em ~90 min; tudo dentro cai junto; analogia do elevador em queda.
+
+Roteiro
+1. Astronauta flutua porque lá em cima não tem gravidade? Não.
+2. A quatrocentos quilômetros de altura, a gravidade ainda é quase noventa por cento da que sentimos aqui.
+3. Eles flutuam porque estão em queda livre, junto com a estação.
+4. Imagine um canhão no alto de uma montanha: quanto mais forte o tiro, mais longe a bala cai.
+5. Com a velocidade certa, a Terra se curva por baixo na mesma medida em que a bala cai. Ela nunca chega ao chão.
+6. Essa velocidade é de vinte e oito mil quilômetros por hora: a estação dá uma volta na Terra a cada noventa minutos.
+7. Tudo lá dentro cai junto, na mesma taxa: o astronauta, a comida, a água. Por isso ninguém aperta o chão.
+8. É a mesma sensação de um elevador em queda: o chão cai junto e o peso some.
+9. Não falta gravidade lá em cima: falta chão. Eles estão caindo o tempo todo, e errando a Terra.
+O QUE É APROXIMADO: no canhão de Newton a montanha e a altura são exageradas e a órbita é desenhada circular; a ISS orbita a ~400 km (g ≈ 8,7 m/s², cerca de 89% de 9,8); a velocidade orbital ≈ 7,66 km/s e o período ≈ 92 min.
+Imagens reais: NASA, "Step Inside the International Space Station (Full Tour)", domínio público, id Step_Inside_the_Station-4K-Clean (https://images.nasa.gov/details/Step_Inside_the_Station-4K-Clean)
+Música: sintetizada (sem direitos).

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **108 vídeos** (001 a 108).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **109 vídeos** (001 a 109).
 
-**Próximo número livre: 109.**
+**Próximo número livre: 110.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -120,3 +120,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 106 | A viagem de uma gota de sangue | Virais | 0:10 | `5-virais/106-a-viagem-de-uma-gota-de-sangue` | A viagem de uma gota de sangue 🩸 Do coração até o capilar: como as hemácias levam o oxigênio para cada tecido. | Coração; artéria; capilar; hemácia; troca de oxigênio; feito com three.js + Remotion |
 | 107 | Por que o avião voa? | Virais | 0:59 | `5-virais/107-por-que-o-aviao-voa` | Por que o avião voa? ✈️ O que te ensinaram sobre a asa está errado: o ar de cima chega ANTES, e o avião só voa se tiver velocidade, porque a sustentação cresce com o quadrado dela. | Mito do tempo de trânsito; asa inclinada empurra o ar; 3ª lei de Newton; sustentação ∝ v²; corrida na pista; empuxo x arrasto; flaps; 300 t; trecho real da NASA; three.js + Remotion com jogo de câmeras |
 | 108 | Por que o céu é azul? | Virais | 0:58 | `5-virais/108-por-que-o-ceu-e-azul` | Por que o céu é azul? 🌌 Não é por causa do mar: o ar espalha o azul quase dez vezes mais que o vermelho. | Rayleigh (1/λ⁴); por que não violeta (Sol, atmosfera, olhos); pôr do sol; nuvens brancas; céu preto sem ar; imagem real da NASA; three.js + Remotion com jogo de câmeras |
+| 109 | Por que os astronautas flutuam? | Virais | 0:58 | `5-virais/109-por-que-os-astronautas-flutuam` | Astronauta flutua porque lá em cima não tem gravidade? Não! 🧑‍🚀 É queda livre: a 400 km a gravidade ainda é ~89%, e eles erram a Terra o tempo todo. | Queda livre; canhão de Newton; 28.000 km/h; elevador em queda; trechos reais da NASA; three.js + Remotion com jogo de câmeras |

@@ -6,7 +6,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 82 vídeos em 5 temas. Cada vídeo tem 
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 146), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 152), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -195,13 +195,19 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 143 | O primeiro passo na Lua foi ao vivo | 0:45 | [143-o-primeiro-passo-na-lua-ao-vivo](5-virais/143-o-primeiro-passo-na-lua-ao-vivo/) |
 | 144 | Como se monta um avião experimental em 1 minuto | 0:38 | [144-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/144-como-se-monta-um-aviao-experimental-em-1-minuto/) |
 | 145 | Como o Perseverance pousou em Marte? | 0:42 | [145-como-o-perseverance-pousou-em-marte](5-virais/145-como-o-perseverance-pousou-em-marte/) |
+| 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |
+| 147 | Os astronautas bebem o próprio xixi reciclado | 0:38 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |
+| 148 | Como é sair da Estação Espacial? | 0:40 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |
+| 149 | Como correr sem peso no espaço? | 0:36 | [149-como-correr-sem-peso-no-espaco](5-virais/149-como-correr-sem-peso-no-espaco/) |
+| 150 | Um laser mede o gelo lá do espaço | 0:36 | [150-um-laser-mede-o-gelo-do-espaco](5-virais/150-um-laser-mede-o-gelo-do-espaco/) |
+| 151 | Como o espaço enxerga um incêndio? | 0:35 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 146).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 152).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).

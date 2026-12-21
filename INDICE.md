@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **145 vídeos** (001 a 145).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **151 vídeos** (001 a 151).
 
-**Próximo número livre: 146.**
+**Próximo número livre: 152.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -157,3 +157,9 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 143 | O primeiro passo na Lua foi ao vivo | Virais | 0:45 | `5-virais/143-o-primeiro-passo-na-lua-ao-vivo` | O primeiro passo na Lua foi ao vivo 🌕👨‍🚀 Em 1969, 600 milhões de pessoas viram Neil Armstrong pisar na Lua pela TV. Imagens históricas da NASA. | na televisão; pequeno passo; buzz aldrin; a bandeira; o espelho; collins; trechos reais da NASA; jogo de câmeras |
 | 144 | Como se monta um avião experimental em 1 minuto | Virais | 0:38 | `5-virais/144-como-se-monta-um-aviao-experimental-em-1-minuto` | Um avião montado em 1 minuto ✈️⏩ O X-59 da NASA, do esqueleto ao avião pronto, em time-lapse real. Imagens da NASA. | o esqueleto; as peças chegam; a pele; o motor; quase trinta metros; um objetivo; trechos reais da NASA; jogo de câmeras |
 | 145 | Como o Perseverance pousou em Marte? | Virais | 0:42 | `5-virais/145-como-o-perseverance-pousou-em-marte` | Os 7 minutos de terror em Marte 🔴🪂 Escudo, paraquedas, foguetes e um guindaste aéreo: assim o Perseverance pousou sozinho. Animação oficial da NASA/JPL. | entrada; o paraquedas; vendo o chão; foguetes; guindaste no céu; sem controle remoto; trechos reais da NASA; jogo de câmeras |
+| 146 | O telescópio Hubble que nasceu míope | Virais | 0:46 | `5-virais/146-o-telescopio-hubble-que-nasceu-miope` | O telescópio que nasceu míope 🔭 O Hubble foi lançado com um defeito no espelho e ganhou óculos no espaço. Imagens e animações da NASA. | acima do ar; fotos borradas; um erro de nada; óculos para o hubble; funcionou; imagens incríveis; trechos reais da NASA; jogo de câmeras |
+| 147 | Os astronautas bebem o próprio xixi reciclado | Virais | 0:38 | `5-virais/147-os-astronautas-bebem-xixi-reciclado` | Eles bebem o próprio xixi reciclado 💧👨‍🚀 A Estação Espacial recupera 98% da água. Isso vai ser essencial para chegar a Marte. Imagens da NASA. | água é cara; coleta total; a máquina; 98 por cento; quase nada se perde; na terra; trechos reais da NASA; jogo de câmeras |
+| 148 | Como é sair da Estação Espacial? | Virais | 0:40 | `5-virais/148-como-e-sair-da-estacao-espacial` | Como é sair da Estação Espacial? 🧑‍🚀🌍 Seis horas lá fora, preso por cabos, depois de treinar numa piscina gigante. Imagens da NASA. | lá fora; o traje; preso por cabos; a piscina; réplica da estação; braço robótico; trechos reais da NASA; jogo de câmeras |
+| 149 | Como correr sem peso no espaço? | Virais | 0:36 | `5-virais/149-como-correr-sem-peso-no-espaco` | Como correr sem peso no espaço? 🏃‍♂️🚀 Cinto, tiras e duas horas por dia para o corpo não enfraquecer. Imagens da NASA. | ossos fracos; 2 horas por dia; a esteira; preso na esteira; cada passo pesa; musculação a vácuo; trechos reais da NASA; jogo de câmeras |
+| 150 | Um laser mede o gelo lá do espaço | Virais | 0:36 | `5-virais/150-um-laser-mede-o-gelo-do-espaco` | Um laser mede o gelo lá do espaço 🧊🛰️ O ICESat-2 dispara 10 mil pulsos por segundo e mede geleiras em frações de centímetro. Animações da NASA. | lá em cima; laser; ida e volta; tempo vira altura; geleiras; gelo no mar; trechos reais da NASA; jogo de câmeras |
+| 151 | Como o espaço enxerga um incêndio? | Virais | 0:35 | `5-virais/151-como-o-espaco-ve-um-incendio` | Como o espaço enxerga um incêndio 🔥🛰️ Satélites da NASA mostram fumaça e focos de fogo na Califórnia, e até uma câmera a 1 milhão de km. Imagens da NASA. | califórnia, 2017; pontos de fogo; para onde vai; fumaça gigante; o instrumento epic; tempestades; trechos reais da NASA; jogo de câmeras |

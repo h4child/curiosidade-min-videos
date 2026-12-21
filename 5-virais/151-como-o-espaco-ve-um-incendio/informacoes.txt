@@ -1,0 +1,17 @@
+Como o espaço enxerga um incêndio?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Outubro de 2017, incêndios na Califórnia vistos por satélites da NASA (Terra/MODIS em infravermelho térmico, imagens visíveis e o instrumento EPIC no satélite DSCOVR, a cerca de 1,5 milhão de km da Terra). Mídia: 'NASA Satellites See Wildfires from Space' (NASA GSFC, 2017, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA Satellites See Wildfires from Space (NASA, id GSFC_20171011_Satellite_m12742_Wildfires, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Do espaço, a fumaça de um incêndio aparece como uma enorme nuvem cinza.
+2. Em outubro de dois mil e dezessete, satélites da NASA acompanharam os incêndios na Califórnia.
+3. Câmeras que enxergam calor mostram os focos de fogo como pontos vermelhos.
+4. Assim, cientistas e bombeiros sabem onde o fogo está e para onde ele anda.
+5. A fumaça é tão grande que aparece a mais de um milhão de quilômetros da Terra.
+6. Quem vê isso é o EPIC, um instrumento que olha a Terra inteira de longe.
+7. Os satélites acompanham também tempestades e nuvens de poeira.
+8. Cada imagem ajuda a planejar a resposta e a proteger quem mora perto do fogo.

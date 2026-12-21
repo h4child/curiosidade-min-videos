@@ -1,0 +1,17 @@
+O telescópio Hubble que nasceu míope
+Série: Virais (reels curtos com gancho)  |  Duração: 0:46  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Hubble: lançado em 24/04/1990 pelo ônibus espacial Discovery (STS-31), órbita de ~540-550 km; o espelho principal (2,4 m) tinha aberração esférica (erro de ~2 micrômetros); em dez/1993 a missão STS-61 instalou o corretor COSTAR e a câmera WFPC2; foram 5 missões de reparo (1993-2009). Mídia: 'HST SM4 Hubble Deploy' (NASA GSFC, 2008) e 'Hubble's 29th Anniversary' (NASA GSFC, 2019), domínio público; parte são animações.
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): HST SM4 Hubble Deploy (NASA, id GSFC_20080822_HST_m10235_Deploy, domínio público); Hubble's 29th Anniversary (NASA, id GSFC_20190424_HST_m13189_Hubble29, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. O Hubble foi levado ao espaço por um ônibus espacial, em mil novecentos e noventa.
+2. Ele foi solto a uns quinhentos e cinquenta quilômetros de altura, acima da atmosfera, que embaça a visão dos telescópios no chão.
+3. Mas as primeiras fotos saíram borradas, porque o espelho principal tinha um defeito minúsculo.
+4. O erro era bem menor que a espessura de um fio de cabelo, e foi o bastante para estragar a imagem.
+5. Em mil novecentos e noventa e três, astronautas foram até lá e instalaram uma espécie de óculos para o telescópio.
+6. Funcionou. Desde então, ele recebeu mais quatro visitas de reparo, a última em dois mil e nove.
+7. Hoje ele tem mais de trinta e cinco anos e ainda faz imagens como esta, de uma galáxia a quase três milhões de anos-luz.
+8. Um defeito que quase acabou com o projeto virou uma das histórias de maior sucesso da ciência.

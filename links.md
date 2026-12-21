@@ -160,3 +160,9 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 143 O primeiro passo na Lua foi ao vivo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/143-o-primeiro-passo-na-lua-ao-vivo/video.mp4
 - 144 Como se monta um avião experimental em 1 minuto: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/144-como-se-monta-um-aviao-experimental-em-1-minuto/video.mp4
 - 145 Como o Perseverance pousou em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/145-como-o-perseverance-pousou-em-marte/video.mp4
+- 146 O telescópio Hubble que nasceu míope: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/146-o-telescopio-hubble-que-nasceu-miope/video.mp4
+- 147 Os astronautas bebem o próprio xixi reciclado: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/147-os-astronautas-bebem-xixi-reciclado/video.mp4
+- 148 Como é sair da Estação Espacial?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/148-como-e-sair-da-estacao-espacial/video.mp4
+- 149 Como correr sem peso no espaço?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/149-como-correr-sem-peso-no-espaco/video.mp4
+- 150 Um laser mede o gelo lá do espaço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/150-um-laser-mede-o-gelo-do-espaco/video.mp4
+- 151 Como o espaço enxerga um incêndio?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/151-como-o-espaco-ve-um-incendio/video.mp4

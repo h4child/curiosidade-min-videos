@@ -1,0 +1,17 @@
+Como correr sem peso no espaço?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Astronautas na ISS se exercitam ~2 h/dia (esteira T2, bicicleta e dispositivo de resistência ARED, que usa cilindros a vácuo). Perda óssea em microgravidade da ordem de ~1% por mês nos ossos que sustentam peso. Mídia: 'How to Run in Microgravity' (NASA JSC, 2023, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cómo correr en microgravedad (How to Run in Microgravity-Spanish) (NASA, id jsc2023m000211_Frank Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. No espaço, ninguém pesa nada, e isso faz mal para o corpo.
+2. Sem carga, os ossos perdem cerca de um por cento de massa por mês, e os músculos enfraquecem.
+3. Por isso, os astronautas se exercitam cerca de duas horas por dia.
+4. Um dos aparelhos é uma esteira presa à parede da estação.
+5. Para não sair flutuando, o astronauta usa um cinto e tiras que o puxam contra a esteira.
+6. Assim, cada passo faz força de verdade, e o corpo recebe o estímulo que a gravidade daria.
+7. Tem também máquina de musculação que usa vácuo no lugar de pesos.
+8. Mesmo assim, depois de meses, voltar a andar na Terra exige reabilitação.

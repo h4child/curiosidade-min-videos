@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **151 vídeos** (001 a 151).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **152 vídeos** (001 a 151 e 172).
 
-**Próximo número livre: 152.**
+**Próximo número livre: 173 (152-171 reservados para o lote do dia a dia).**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -163,3 +163,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 149 | Como correr sem peso no espaço? | Virais | 0:36 | `5-virais/149-como-correr-sem-peso-no-espaco` | Como correr sem peso no espaço? 🏃‍♂️🚀 Cinto, tiras e duas horas por dia para o corpo não enfraquecer. Imagens da NASA. | ossos fracos; 2 horas por dia; a esteira; preso na esteira; cada passo pesa; musculação a vácuo; trechos reais da NASA; jogo de câmeras |
 | 150 | Um laser mede o gelo lá do espaço | Virais | 0:36 | `5-virais/150-um-laser-mede-o-gelo-do-espaco` | Um laser mede o gelo lá do espaço 🧊🛰️ O ICESat-2 dispara 10 mil pulsos por segundo e mede geleiras em frações de centímetro. Animações da NASA. | lá em cima; laser; ida e volta; tempo vira altura; geleiras; gelo no mar; trechos reais da NASA; jogo de câmeras |
 | 151 | Como o espaço enxerga um incêndio? | Virais | 0:35 | `5-virais/151-como-o-espaco-ve-um-incendio` | Como o espaço enxerga um incêndio 🔥🛰️ Satélites da NASA mostram fumaça e focos de fogo na Califórnia, e até uma câmera a 1 milhão de km. Imagens da NASA. | califórnia, 2017; pontos de fogo; para onde vai; fumaça gigante; o instrumento epic; tempestades; trechos reais da NASA; jogo de câmeras |
+| 172 | O polvo tem 3 corações e sangue azul | Virais | 0:35 | `5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul` | O polvo tem 3 corações e sangue azul 🐙💙 Dois bombeiam para as brânquias e um para o corpo. Segue @curiosidade.min para mais curiosidades todo dia! | polvo; corações; sangue azul; trechos reais da NOAA; gancho centralizado; loop |

@@ -166,3 +166,4 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 149 Como correr sem peso no espaço?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/149-como-correr-sem-peso-no-espaco/video.mp4
 - 150 Um laser mede o gelo lá do espaço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/150-um-laser-mede-o-gelo-do-espaco/video.mp4
 - 151 Como o espaço enxerga um incêndio?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/151-como-o-espaco-ve-um-incendio/video.mp4
+- 172 O polvo tem 3 corações e sangue azul: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/video.mp4

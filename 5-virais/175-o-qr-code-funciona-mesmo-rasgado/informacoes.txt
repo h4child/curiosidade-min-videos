@@ -1,0 +1,17 @@
+O QR code funciona mesmo rasgado
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado na tela; fecho com chamada de engajamento e último quadro igual ao primeiro (loop visual).
+Trechos reais: todas as 8 cenas usam vídeo real do Pexels como fundo (nenhuma cena desenhada). Jogo de câmeras variado por cena.
+
+Fatos: QR codes usam correção de erros Reed-Solomon (1960) com níveis L (~7%), M (~15%), Q (~25%) e H (~30%) de recuperação; três padrões de localização nos cantos indicam posição e orientação. Mídia: vídeos Pexels 8830587, 7287317, 8384433, 5226464.
+Créditos de mídia: Pexels 8830587 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/8830587/); Pexels 7287317 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/7287317/); Pexels 8384433 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/8384433/)
+Música: sintetizada (sem direitos).
+Roteiro
+1. O QR code funciona mesmo rasgado. Em alguns casos, quase um terço dele pode sumir.
+2. O truque se chama correção de erros: o código guarda dados repetidos escondidos.
+3. Ele usa uma matemática de mil novecentos e sessenta, a de Reed e Solomon.
+4. A mesma que salva os dados de um CD arranhado e as imagens de sondas no espaço.
+5. Os três quadrados grandes dos cantos mostram ao celular a posição e a rotação.
+6. Por isso dá para ler de lado, de cabeça para baixo ou torto.
+7. Mas tem limite: passou de trinta por cento danificado, no nível mais forte, e ele não abre.
+8. Manda pra um amigo que escaneia tudo torto!

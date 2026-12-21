@@ -176,3 +176,10 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 170 Como o ferro de passar alisa a roupa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/video.mp4
 - 171 Como o Perseverance pousou em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/171-como-o-perseverance-pousou-em-marte/video.mp4
 - 172 O polvo tem 3 corações e sangue azul: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/video.mp4
+- 173 O camaleão não muda de cor para se esconder: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/173-o-camaleao-nao-muda-de-cor-para-se-esconder/video.mp4
+- 174 O arco-íris não é um arco, é um círculo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/174-o-arco-iris-e-um-circulo-completo/video.mp4
+- 175 O QR code funciona mesmo rasgado: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/175-o-qr-code-funciona-mesmo-rasgado/video.mp4
+- 176 O concreto não seca, ele endurece: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/176-o-concreto-nao-seca-ele-endurece/video.mp4
+- 177 A nota de dinheiro não é de papel: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/177-a-nota-de-dinheiro-nao-e-papel/video.mp4
+- 178 O OK nasceu de uma piada em 1839: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/178-o-ok-nasceu-de-uma-piada/video.mp4
+- 179 A pedra que flutua na água: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/179-a-pedra-que-flutua-na-agua/video.mp4

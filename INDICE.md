@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **172 vídeos** (001 a 172).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **179 vídeos** (001 a 179).
 
-**Próximo número livre: 173.**
+**Próximo número livre: 180.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -184,3 +184,10 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 170 | Como o ferro de passar alisa a roupa? | Virais | 0:32 | `5-virais/170-como-o-ferro-de-passar-alisa-a-roupa` | Como o ferro de passar alisa a roupa? 👕 Calor solta as fibras, o peso estica, e o frio fixa. | fibras dobradas; calor afrouxa; esfria e firma; termostato; cenas 3D; jogo de câmeras |
 | 171 | Como o Perseverance pousou em Marte? | Virais | 0:42 | `5-virais/171-como-o-perseverance-pousou-em-marte` | Os 7 minutos de terror em Marte 🔴🪂 Escudo, paraquedas, foguetes e um guindaste aéreo: assim o Perseverance pousou sozinho. Animação oficial da NASA/JPL. | entrada; o paraquedas; vendo o chão; foguetes; guindaste no céu; sem controle remoto; trechos reais da NASA; jogo de câmeras |
 | 172 | O polvo tem 3 corações e sangue azul | Virais | 0:35 | `5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul` | O polvo tem 3 corações e sangue azul 🐙💙 Dois bombeiam para as brânquias e um para o corpo. Segue @curiosidade.min para mais curiosidades todo dia! | polvo; corações; sangue azul; trechos reais da NOAA; gancho centralizado; loop |
+| 173 | O camaleão não muda de cor para se esconder | Virais | 0:37 | `5-virais/173-o-camaleao-nao-muda-de-cor-para-se-esconder` | O camaleão NÃO muda de cor para se esconder 🦎 A cor muda com humor, calor e cristais na pele. Você sabia? Comenta sim ou não! Segue @curiosidade.min para mais! | quem manda é o humor; cristais na pele; azul ou vermelho; cor e calor; rivais; camuflagem; trechos reais do Pexels; jogo de câmeras |
+| 174 | O arco-íris não é um arco, é um círculo | Virais | 0:34 | `5-virais/174-o-arco-iris-e-um-circulo-completo` | O arco-íris não é um arco, é um círculo completo 🌈 Do chão a gente só vê metade. Segue @curiosidade.min para mais curiosidades todo dia! | o chão esconde; gota = prisma; a luz entra e volta; nas suas costas; do avião; o seu arco; trechos reais do Pexels; jogo de câmeras |
+| 175 | O QR code funciona mesmo rasgado | Virais | 0:37 | `5-virais/175-o-qr-code-funciona-mesmo-rasgado` | O QR code funciona mesmo rasgado 📱 Ele guarda dados repetidos que corrigem o que sumiu. Manda pra um amigo que escaneia tudo torto! Segue @curiosidade.min para mais! | dados extras; matemática de 1960; a mesma do cd; os três quadrados; de lado ou torto; tem limite; trechos reais do Pexels; jogo de câmeras |
+| 176 | O concreto não seca, ele endurece | Virais | 0:33 | `5-virais/176-o-concreto-nao-seca-ele-endurece` | O concreto NÃO seca, ele endurece por reação química 🏗️ Até debaixo d'água! Qual obra vem a seguir? Comenta uma palavra! Segue @curiosidade.min para mais! | cimento + água; até debaixo d'água; molhar ajuda; em 1 dia; 28 dias; anos; trechos reais do Pexels; jogo de câmeras |
+| 177 | A nota de dinheiro não é de papel | Virais | 0:31 | `5-virais/177-a-nota-de-dinheiro-nao-e-papel` | A nota de dinheiro não é de papel 💵 É feita de algodão! Papel ou tecido? Comenta o que você achava! Segue @curiosidade.min para mais curiosidades! | algodão; dobras; papel comum; na lavagem; segurança; plástico; trechos reais do Pexels; jogo de câmeras |
+| 178 | O OK nasceu de uma piada em 1839 | Virais | 0:36 | `5-virais/178-o-ok-nasceu-de-uma-piada` | O OK nasceu de uma piada em 1839 💬 Era a sigla de 'oll korrect', um erro de escrita de brincadeira. Deixa o like se você usa OK todo dia! Segue @curiosidade.min! | moda das siglas; oll korrect; só o ok sobreviveu; 1840; no mundo todo; palavra global; trechos reais do Pexels; jogo de câmeras |
+| 179 | A pedra que flutua na água | Virais | 0:34 | `5-virais/179-a-pedra-que-flutua-na-agua` | Existe pedra que flutua na água 🌋 É a pedra-pome: lava cheia de bolhas presas. Manda pra um amigo que não acreditaria nisso! Segue @curiosidade.min para mais! | lava cheia de gás; a pressão cai; bolhas presas; mais vazio; balsas de pedra; 2019; trechos reais do Pexels; jogo de câmeras |

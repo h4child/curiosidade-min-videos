@@ -1,0 +1,17 @@
+Os anéis de Saturno vão sumir
+Série: Virais (reels curtos com gancho)  |  Duração: 0:41  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Anéis de Saturno: principalmente gelo de água, extensão de centenas de milhares de km, espessura típica de ~10 m (algumas dezenas de m). A Cassini orbitou Saturno de 2004 a 2017 (13 anos). 'Chuva dos anéis' (ring rain): material cai nos anéis para a atmosfera, impulsionado por gravidade e campo magnético; estimativas de vida dos anéis: ~100 a ~300 milhões de anos. Estudos com dados da Cassini sugerem idade abaixo de ~100 milhões de anos (debatido). Mídia: 'Cassini's Infrared Saturn (Directors Cut)' (NASA GSFC, 2017) e 'Saturn's Record-Setting Storm' (NASA GSFC, 2012), domínio público.
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cassini's Infrared Saturn (Directors Cut) (NASA, id GSFC_20170912_Cassini_m12709_CIRS_Long, domínio público); Saturn's Record-Setting Storm (NASA, id GSFC_20121025_Saturn_m11038_Storm, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Os anéis de Saturno são lindos, mas não vão durar para sempre.
+2. Eles são feitos de bilhões de pedaços de gelo, de grãos de poeira a blocos do tamanho de uma casa.
+3. Eles se estendem por centenas de milhares de quilômetros, mas em muitos lugares têm só dez metros de espessura.
+4. A sonda Cassini passou treze anos estudando Saturno e seus anéis.
+5. Ela mostrou que os anéis estão perdendo material, e o gelo cai sobre Saturno.
+6. A gravidade e o campo magnético do planeta puxam esse gelo, que cai na atmosfera como chuva.
+7. Nesse ritmo, eles podem desaparecer em algumas centenas de milhões de anos.
+8. Alguns estudos dizem que eles têm menos de cem milhões de anos. Os dinossauros podem nem ter visto os anéis.

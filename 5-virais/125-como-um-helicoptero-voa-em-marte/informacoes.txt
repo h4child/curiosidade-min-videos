@@ -1,0 +1,17 @@
+Como um helicóptero voa em Marte?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Ingenuity (NASA/JPL): massa 1,8 kg, hélices contrarrotativas de ~2.400 rpm (cerca de 5x um helicóptero terrestre), atmosfera de Marte ~1% da densidade da Terra (equivalente a ~30 km de altitude), gravidade ~38% da terrestre. Primeiro voo em 19/04/2021 (39 s); demonstração planejada de 5 voos; total de 72 voos até janeiro de 2024. Mídia: 'NASA's Ingenuity Mars Helicopter: The First Aircraft on Mars' (NASA JPL, 2020, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA’s Ingenuity Mars Helicopter: The First Aircraft on Mars (NASA, id JPL-20200713-TECHf-0001-Mars Helicopter Mission Overview, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Marte tem um ar tão fino que um helicóptero comum simplesmente cairia.
+2. O Ingenuity foi até lá preso na barriga do rover Perseverance.
+3. O ar de Marte tem só um por cento da densidade do da Terra, como voar a trinta quilômetros de altura.
+4. Por isso as hélices giram a duas mil e quatrocentas voltas por minuto, quase cinco vezes mais que num helicóptero na Terra.
+5. Ele é leve, pesa só um quilo e oitocentos gramas, e a gravidade de Marte ajuda.
+6. Marte fica longe demais para controlar com joystick, então ele voa sozinho, seguindo um plano.
+7. O primeiro voo, em abril de dois mil e vinte e um, durou menos de um minuto, mas foi o primeiro voo motorizado em outro planeta.
+8. O plano era só cinco voos, mas ele fez setenta e dois antes de parar, em janeiro de dois mil e vinte e quatro.

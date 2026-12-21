@@ -1,0 +1,16 @@
+Como a NASA vê a chuva do espaço?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: GPM Core Observatory (NASA/JAXA, lançado em 2014) carrega o radar DPR de dupla frequência e o radiômetro de micro-ondas GMI, que medem chuva e neve em 3D. O produto IMERG combina dados de uma constelação de satélites e gera mapas globais de precipitação a cada 30 minutos. Mídia: 'GPM 2015: One Year of Storms' (NASA GSFC, 2016, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): GPM 2015: One Year of Storms (NASA, id GSFC_20160104_GPM_m12113_GPMYear2015, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. A NASA mede a chuva do planeta inteiro olhando de cima, com um satélite chamado GPM.
+2. Ele tem um radar e sensores de micro-ondas que enxergam dentro das nuvens, camada por camada.
+3. Assim dá para ver como a tempestade é por dentro, em três dimensões.
+4. Os cientistas veem o olho de um furacão e onde a chuva é mais forte em volta dele.
+5. O GPM mede não só chuva, mas também neve.
+6. Com esses dados dá para antecipar riscos de enchentes e deslizamentos.
+7. A cada meia hora, juntando vários satélites, sai um mapa de chuva do mundo inteiro.

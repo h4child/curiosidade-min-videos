@@ -1,0 +1,17 @@
+Como é o tempo em Marte?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Marte: temperatura média ~ -60 °C; pressão atmosférica ~0,6% da terrestre (≈1%), composição ~95% CO2; amplitude diária de dezenas de graus (Jezero, nov/2021: máx. ~-20 °C, mín. ~-78 °C). Perseverance usa o conjunto MEDA; InSight registrou vento e terremotos marcianos; tempestades de poeira globais ocorrem a cada alguns anos terrestres (ex.: 2018). Mídia: 'How's the Weather on Mars?' (NASA JPL, 2021, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): How’s the Weather on Mars? (NASA Mars Report) (November 15, 2021) (NASA, id JPL-20211115-MARSf-0001-Hows the Weather on Mars, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Em Marte também faz tempo, e os robôs de lá medem o clima todo dia.
+2. A temperatura média é de uns sessenta graus abaixo de zero, e entre o dia e a noite a diferença passa de cinquenta graus.
+3. O ar é quase todo gás carbônico e tem só um por cento da pressão do nosso.
+4. O Perseverance tem sensores de vento, temperatura, umidade e poeira num mastro.
+5. O vento levanta poeira e forma redemoinhos que andam pelo chão.
+6. De vez em quando, uma tempestade de poeira cobre o planeta inteiro por meses.
+7. A sonda InSight, parada no chão, ouviu o vento e sentiu tremores de Marte.
+8. Entender o clima de Marte ajuda a planejar a chegada dos astronautas.

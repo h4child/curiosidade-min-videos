@@ -1,0 +1,17 @@
+O mergulho final da sonda Cassini
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Cassini (NASA/ESA/ASI) orbitou Saturno de 2004 a 2017. O 'Grand Finale' foram 22 mergulhos entre os anéis e o planeta (vão de ~2.000 km) e terminou em 15/09/2017 com a entrada na atmosfera (~122.000 km/h), para evitar contaminar luas potencialmente habitáveis (Encélado e Titã). Mídia: 'Cassini's Infrared Saturn (Directors Cut)' (NASA GSFC, 2017, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cassini's Infrared Saturn (Directors Cut) (NASA, id GSFC_20170912_Cassini_m12709_CIRS_Long, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Depois de treze anos em órbita de Saturno, a sonda Cassini estava ficando sem combustível.
+2. Se ela ficasse à deriva, poderia bater numa lua que talvez tenha vida e contaminá-la.
+3. Então a NASA planejou um final: vinte e duas voltas passando entre Saturno e seus anéis, onde nenhuma sonda tinha entrado.
+4. Esse vão tem só uns dois mil quilômetros de largura, e uma pedrinha poderia destruir a nave.
+5. Nesses mergulhos, ela mediu a gravidade, o campo magnético e a atmosfera como nunca antes.
+6. No dia quinze de setembro de dois mil e dezessete, ela mergulhou na atmosfera de Saturno, mandando dados até o fim.
+7. Ela se desfez como uma estrela cadente, a mais de cem mil quilômetros por hora.
+8. O que a Cassini descobriu continua rendendo estudos até hoje.

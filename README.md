@@ -6,7 +6,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 82 vídeos em 5 temas. Cada vídeo tem 
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 116), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 146), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -165,13 +165,43 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 113 | O Sol não está pegando fogo | 0:48 | [113-o-sol-nao-esta-pegando-fogo](5-virais/113-o-sol-nao-esta-pegando-fogo/) |
 | 114 | Como um robô dirige sozinho em Marte? | 0:48 | [114-como-um-robo-dirige-sozinho-em-marte](5-virais/114-como-um-robo-dirige-sozinho-em-marte/) |
 | 115 | Os bonecos que foram à Lua antes dos astronautas | 0:45 | [115-os-bonecos-que-foram-a-lua-antes-dos-astronautas](5-virais/115-os-bonecos-que-foram-a-lua-antes-dos-astronautas/) |
+| 116 | O que acontece quando dois buracos negros se encontram? | 0:37 | [116-o-que-acontece-quando-dois-buracos-negros-se-encontram](5-virais/116-o-que-acontece-quando-dois-buracos-negros-se-encontram/) |
+| 117 | Como o Telescópio Webb enxerga o passado? | 0:35 | [117-como-o-telescopio-webb-enxerga-o-passado](5-virais/117-como-o-telescopio-webb-enxerga-o-passado/) |
+| 118 | Os anéis de Saturno vão sumir | 0:41 | [118-os-aneis-de-saturno-vao-sumir](5-virais/118-os-aneis-de-saturno-vao-sumir/) |
+| 119 | A lua de Saturno com um oceano escondido | 0:36 | [119-a-lua-de-saturno-com-um-oceano-escondido](5-virais/119-a-lua-de-saturno-com-um-oceano-escondido/) |
+| 120 | A tempestade que deu a volta em Saturno | 0:35 | [120-a-tempestade-que-deu-a-volta-em-saturno](5-virais/120-a-tempestade-que-deu-a-volta-em-saturno/) |
+| 121 | O que é um cometa de verdade? | 0:47 | [121-o-que-e-um-cometa-de-verdade](5-virais/121-o-que-e-um-cometa-de-verdade/) |
+| 122 | A Lua está encolhendo | 0:43 | [122-a-lua-esta-encolhendo](5-virais/122-a-lua-esta-encolhendo/) |
+| 123 | A nave que anda empurrada pela luz do Sol | 0:37 | [123-nave-que-anda-empurrada-pela-luz-do-sol](5-virais/123-nave-que-anda-empurrada-pela-luz-do-sol/) |
+| 124 | A sonda que toca o Sol sem derreter | 0:42 | [124-a-sonda-que-toca-o-sol-sem-derreter](5-virais/124-a-sonda-que-toca-o-sol-sem-derreter/) |
+| 125 | Como um helicóptero voa em Marte? | 0:44 | [125-como-um-helicoptero-voa-em-marte](5-virais/125-como-um-helicoptero-voa-em-marte/) |
+| 126 | Como a Estação Espacial gera energia? | 0:38 | [126-como-a-estacao-espacial-gera-energia](5-virais/126-como-a-estacao-espacial-gera-energia/) |
+| 127 | Como nasce uma ilha nova? | 0:39 | [127-como-nasce-uma-ilha-nova](5-virais/127-como-nasce-uma-ilha-nova/) |
+| 128 | Por que a Lua fica vermelha no eclipse? | 0:42 | [128-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/128-por-que-a-lua-fica-vermelha-no-eclipse/) |
+| 129 | Como a NASA vê a chuva do espaço? | 0:32 | [129-como-a-nasa-ve-a-chuva-do-espaco](5-virais/129-como-a-nasa-ve-a-chuva-do-espaco/) |
+| 130 | A NASA pegou um pedaço de um asteroide | 0:45 | [130-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/130-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
+| 131 | A Terra à noite é um mapa de gente | 0:35 | [131-a-terra-a-noite-e-um-mapa-de-gente](5-virais/131-a-terra-a-noite-e-um-mapa-de-gente/) |
+| 132 | O buraco na camada de ozônio está se curando? | 0:39 | [132-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/132-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
+| 133 | A explosão no Sol que mexe com a Terra | 0:34 | [133-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/133-a-explosao-no-sol-que-mexe-com-a-terra/) |
+| 134 | O robô que caçaria água na Lua | 0:36 | [134-o-robo-que-cacaria-agua-na-lua](5-virais/134-o-robo-que-cacaria-agua-na-lua/) |
+| 135 | A estrela que gira 700 vezes por segundo | 0:35 | [135-a-estrela-que-gira-700-vezes-por-segundo](5-virais/135-a-estrela-que-gira-700-vezes-por-segundo/) |
+| 136 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [136-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/136-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
+| 137 | Marte já teve um rio enorme | 0:36 | [137-marte-ja-teve-um-rio-enorme](5-virais/137-marte-ja-teve-um-rio-enorme/) |
+| 138 | Como é o tempo em Marte? | 0:37 | [138-como-e-o-tempo-em-marte](5-virais/138-como-e-o-tempo-em-marte/) |
+| 139 | O avião que quer acabar com o estrondo | 0:42 | [139-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/139-o-aviao-que-quer-acabar-com-o-estrondo/) |
+| 140 | A lua com lagos de gás líquido | 0:42 | [140-a-lua-com-lagos-de-gas-liquido](5-virais/140-a-lua-com-lagos-de-gas-liquido/) |
+| 141 | O mergulho final da sonda Cassini | 0:42 | [141-o-mergulho-final-da-cassini](5-virais/141-o-mergulho-final-da-cassini/) |
+| 142 | Como mandar internet por laser até o espaço | 0:42 | [142-como-mandar-internet-por-laser-ate-o-espaco](5-virais/142-como-mandar-internet-por-laser-ate-o-espaco/) |
+| 143 | O primeiro passo na Lua foi ao vivo | 0:45 | [143-o-primeiro-passo-na-lua-ao-vivo](5-virais/143-o-primeiro-passo-na-lua-ao-vivo/) |
+| 144 | Como se monta um avião experimental em 1 minuto | 0:38 | [144-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/144-como-se-monta-um-aviao-experimental-em-1-minuto/) |
+| 145 | Como o Perseverance pousou em Marte? | 0:42 | [145-como-o-perseverance-pousou-em-marte](5-virais/145-como-o-perseverance-pousou-em-marte/) |
 
 ## Padrão para vídeos novos (seguir sempre)
 
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 116).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 146).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).

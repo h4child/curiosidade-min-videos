@@ -1,0 +1,17 @@
+A sonda que toca o Sol sem derreter
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Parker Solar Probe (NASA/APL), lançada em 12/08/2018. Usa 7 sobrevoos de Vênus (2018-2024) para reduzir o momento angular e se aproximar do Sol. Em 24/12/2024 chegou a ~6,1 milhões de km da superfície solar a ~692.000 km/h, o objeto feito por humanos mais rápido. O escudo térmico de carbono-carbono tem ~11,5 cm de espessura, suporta ~1.370 °C, e os instrumentos ficam a ~30 °C. Mídia: 'It's Surprisingly Hard to Go to the Sun' (NASA GSFC, 2018, domínio público; animação em estilo de papel).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): It's Surprisingly Hard to Go to the Sun (NASA, id GSFC_20180808_Parker_m13017_SolarProbe, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. A sonda Parker é o objeto feito por humanos que mais se aproximou do Sol.
+2. Parece fácil, mas é mais difícil chegar ao Sol do que sair do Sistema Solar.
+3. A Terra anda de lado a mais de cem mil quilômetros por hora, e a sonda leva essa velocidade junto.
+4. A solução foi usar Vênus: a gravidade do planeta freia a sonda e a aproxima do Sol a cada passagem.
+5. Depois de sete passagens por Vênus, ela chegou a uns seis milhões de quilômetros do Sol.
+6. Na frente, um escudo de carbono com onze centímetros aguenta mais de mil graus.
+7. Atrás dele, os instrumentos ficam a uns trinta graus, como num dia de verão.
+8. No ponto mais próximo, ela chega a setecentos mil quilômetros por hora, o objeto mais rápido que já fizemos.

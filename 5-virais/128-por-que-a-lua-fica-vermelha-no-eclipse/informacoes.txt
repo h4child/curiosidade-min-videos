@@ -1,0 +1,17 @@
+Por que a Lua fica vermelha no eclipse?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Num eclipse lunar total a Lua entra na umbra da Terra; luz solar refratada pela atmosfera terrestre alcança a Lua, com os comprimentos de onda azuis espalhados (espalhamento de Rayleigh) e os vermelhos transmitidos. A totalidade pode durar até ~1h47. A órbita da Lua é inclinada ~5° em relação à eclíptica, por isso não há eclipse todo mês. Mídia: 'Understanding Lunar Eclipses' (NASA GSFC/LRO, 2014, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Understanding Lunar Eclipses (NASA, id GSFC_20140408_LRO_M11516_Lunar, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Num eclipse lunar total, a Lua não some: ela fica vermelha.
+2. Isso acontece quando a Terra fica entre o Sol e a Lua, e a Lua entra na sombra da Terra.
+3. Mesmo dentro da sombra, a Lua não escurece por completo, porque ainda chega um pouco de luz.
+4. Essa luz atravessa a atmosfera da Terra e é entortada para dentro da sombra.
+5. O ar espalha as cores azuis, como no pôr do sol, e deixa passar o vermelho.
+6. Então a luz vermelha que ilumina a Lua é a de todos os nascentes e poentes do mundo ao mesmo tempo.
+7. A fase total pode durar até uma hora e quarenta minutos, e dá para ver sem nenhum equipamento.
+8. Não tem eclipse lunar todo mês porque a órbita da Lua é inclinada, e quase sempre ela passa por cima ou por baixo da sombra.

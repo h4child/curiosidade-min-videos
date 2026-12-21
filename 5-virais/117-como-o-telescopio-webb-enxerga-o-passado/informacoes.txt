@@ -1,0 +1,15 @@
+Como o Telescópio Webb enxerga o passado?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 6 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Primeiras imagens do James Webb divulgadas em 12/07/2022 (NASA/ESA/CSA/STScI). Campo profundo SMACS 0723 inclui galáxias com luz viajando ~13 bilhões de anos (lentes gravitacionais). O Webb observa principalmente no infravermelho e orbita o ponto L2, ~1,5 milhão de km da Terra. Nebulosa do Anel do Sul = nebulosa planetária. Mídia: 'First Images from the James Webb Space Telescope (Official NASA Highlights)' (NASA, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): First Images from the James Webb Space Telescope (Official NASA Highlights) (NASA, id First Images from the James Webb Space Telescope (Official NASA Highlights), domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Cada pontinho desta imagem é uma galáxia inteira, e parte dessa luz viajou treze bilhões de anos até chegar aqui.
+2. Como a luz leva tempo para viajar, olhar longe no espaço é olhar para trás no tempo.
+3. O Webb enxerga luz infravermelha, que atravessa a poeira e mostra estrelas nascendo escondidas.
+4. Esta é a Nebulosa do Anel do Sul: uma estrela no fim da vida soltando seus gases pelo espaço.
+5. Ele fica a um milhão e meio de quilômetros da Terra, num ponto onde o Sol e a Terra ficam sempre do mesmo lado.
+6. Essas foram as primeiras imagens, em julho de dois mil e vinte e dois, e o Webb continua olhando cada vez mais para trás.

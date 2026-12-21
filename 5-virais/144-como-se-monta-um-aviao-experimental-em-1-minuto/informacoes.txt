@@ -1,0 +1,16 @@
+Como se monta um avião experimental em 1 minuto
+Série: Virais (reels curtos com gancho)  |  Duração: 0:38  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: X-59 (NASA/Lockheed Martin Skunk Works, Palmdale, Califórnia): ~30 m de comprimento, motor General Electric F414 montado sobre a fuselagem para desviar o som do solo, desenhado para reduzir o estrondo sônico. Time-lapse da montagem (maio/2019 em diante) divulgado pela NASA. Mídia: 'Time-lapse of X-59 Quiet SuperSonic Technology aircraft' (NASA HQ, 2021, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Time-lapse of X-59 Quiet SuperSonic Technology aircraft (May 2019 - June 2021) (NASA, id NHQ20210803ARMD, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Este é um avião experimental da NASA sendo montado ao longo de uns dois anos, mostrado em um minuto.
+2. Primeiro vem o esqueleto: vigas e estruturas que seguram o formato da asa e do corpo.
+3. Depois as peças vão chegando: asas, cauda e trem de pouso, cada uma conferida várias vezes.
+4. Em volta, entram as peles de metal e de materiais compostos, que dão a forma aerodinâmica.
+5. O motor é o F414, o mesmo de alguns caças, e fica nas costas para o som não chegar ao chão.
+6. No fim, são quase trinta metros de comprimento, e boa parte é só o nariz comprido.
+7. O resultado é um avião feito para uma coisa só: voar rápido sem fazer barulho.

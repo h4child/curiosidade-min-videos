@@ -1,0 +1,16 @@
+A lua de Saturno com um oceano escondido
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Encélado: diâmetro ~504 km; oceano global de água líquida sob uma casca de gelo (confirmado por dados da Cassini); jatos de vapor e partículas de gelo saem das fraturas do polo sul ('listras de tigre') e sobem centenas de km. A Cassini detectou sais, moléculas orgânicas e hidrogênio molecular na pluma (indicando possível atividade hidrotermal). Vida não foi detectada. Mídia: 'Cassini's Infrared Saturn (Directors Cut)' (NASA GSFC, 2017, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cassini's Infrared Saturn (Directors Cut) (NASA, id GSFC_20170912_Cassini_m12709_CIRS_Long, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Em volta de Saturno existe uma lua que esguicha água para o espaço.
+2. Ela se chama Encélado, tem só quinhentos quilômetros de largura e é toda coberta de gelo.
+3. Por baixo da casca de gelo, existe um oceano de água líquida, escondido no escuro.
+4. Rachaduras no polo sul soltam jatos de vapor e gelo que sobem por centenas de quilômetros.
+5. A sonda Cassini voou através desses jatos e achou sal, moléculas orgânicas e hidrogênio.
+6. O hidrogênio sugere fontes quentes no fundo do mar, como as da Terra, onde vive vida sem luz do Sol.
+7. Ninguém achou vida lá, mas Encélado entrou na lista dos lugares mais promissores para procurar.

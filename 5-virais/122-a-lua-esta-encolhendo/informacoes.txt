@@ -1,0 +1,17 @@
+A Lua está encolhendo
+Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: A Lua encolheu ~50 m nas últimas centenas de milhões de anos conforme o interior esfria; a crosta quebradiça forma falhas de empurrão e escarpas lobadas (visíveis pelo LRO), como a Lee-Lincoln perto do pouso da Apollo 17 (dez/1972). Terremotos lunares rasos foram registrados pelos sismógrafos da Apollo e podem estar ligados a essas falhas; tremores profundos/rasos podem durar >10 min. Mídia: 'Lee Lincoln Scarp at the Apollo 17 Landing Site' (NASA GSFC/LRO, 2019, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Lee Lincoln Scarp at the Apollo 17 Landing Site (NASA, id GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. A Lua está encolhendo, e dá para ver as rugas que isso deixou na superfície.
+2. O interior da Lua ainda esfria, e tudo que esfria encolhe. Ela já diminuiu uns cinquenta metros.
+3. A crosta é quebradiça e não consegue se dobrar, então ela racha, e um pedaço sobe por cima do outro.
+4. Essas falhas viram degraus de dezenas de metros de altura, as escarpas.
+5. Esta fica perto de onde os astronautas da Apollo Dezessete pousaram, em mil novecentos e setenta e dois.
+6. Quando essas falhas se mexem, a Lua treme: são os terremotos lunares.
+7. Os sismógrafos deixados pela Apollo registraram tremores, e alguns duravam mais de dez minutos.
+8. Por isso a NASA estuda onde construir as futuras bases lunares: o chão da Lua não é tão parado quanto parece.

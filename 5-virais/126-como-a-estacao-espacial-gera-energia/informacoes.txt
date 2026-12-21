@@ -1,0 +1,17 @@
+Como a Estação Espacial gera energia?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:38  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: A ISS usa grandes painéis solares com juntas rotativas que acompanham o Sol; baterias suprem a energia durante o período na sombra da Terra (órbita de ~92 min). Os painéis originais têm 20+ anos; desde 2021 são complementados por iROSA (ISS Roll-Out Solar Arrays), painéis que chegam enrolados e se desdobram, elevando a potência em ~20 a 30%. A estação produz oxigênio por eletrólise da água. Mídia: 'NASA ScienceCasts: The Power of the Station's New Solar Arrays' (NASA HQ, 2021, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA ScienceCasts: The Power of the Station's New Solar Arrays (NASA, id 313_ISS_iROSA, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. A Estação Espacial é uma casa que funciona só com a luz do Sol.
+2. Os painéis solares giram sozinhos para sempre ficarem apontados para o Sol.
+3. Eles dão energia para tudo: laboratórios, luzes, computadores e até o sistema que faz o oxigênio do ar.
+4. Os painéis originais têm mais de vinte anos e perdem força, então a NASA mandou painéis novos.
+5. Eles viajam enrolados como um tapete e se abrem sozinhos no espaço.
+6. Quem instala são astronautas, durante uma caminhada espacial.
+7. Com os painéis novos, a potência da estação pode subir cerca de trinta por cento.
+8. Parte de cada volta passa na sombra da Terra, e nessa hora a estação funciona com baterias.

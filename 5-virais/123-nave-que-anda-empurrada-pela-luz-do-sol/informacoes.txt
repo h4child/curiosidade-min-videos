@@ -1,0 +1,16 @@
+A nave que anda empurrada pela luz do Sol
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Velas solares usam a pressão da radiação solar (fótons transferem momento ao refletir na vela). Membranas têm poucos micrômetros de espessura (mais finas que um fio de cabelo, ~70 µm). NanoSail-D2 abriu a vela em órbita baixa em janeiro de 2011 (NASA MSFC). NEA Scout (NASA, lançada em 2022 no Artemis I) usaria vela de ~86 m² para visitar um asteroide próximo; perdeu contato logo após a missão. Aceleração muito pequena, mas contínua. Mídia: 'Solar Cruiser Demo' (NASA MSFC, 2022, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Solar Cruiser Demo (NASA, id Solar Cruiser Demo, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Existe uma nave que anda empurrada pela luz do Sol, sem gastar uma gota de combustível.
+2. A luz parece não ter peso, mas ela empurra: cada raio que bate na vela dá um empurrãozinho.
+3. Para funcionar, a vela precisa ser enorme e finíssima, mais fina que um fio de cabelo.
+4. Em dois mil e onze, a NASA abriu uma pequena vela solar em órbita da Terra.
+5. Uma sonda chamada NEA Scout foi feita para visitar um asteroide perto da Terra usando só uma vela.
+6. A vantagem é que ela acelera sem parar, durante anos, e pode chegar mais longe que um foguete comum.
+7. A desvantagem é que o empurrão é muito fraco, então a nave leva meses para pegar velocidade.

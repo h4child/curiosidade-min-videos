@@ -1,0 +1,17 @@
+O que é um cometa de verdade?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:47  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Núcleos de cometas têm poucos km; ao se aproximar do Sol, o gelo sublima (passa de sólido a gás), formando a coma (pode superar o tamanho de um planeta) e caudas de poeira e de íons (podem ter milhões de km), sempre apontando para longe do Sol. O cometa ISON se desintegrou em 28/11/2013 perto do periélio. Sistema Solar: ~4,6 bilhões de anos. Mídia: 'How to Cook a Comet' (NASA GSFC, 2013, domínio público; animação científica).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): How to Cook a Comet (NASA, id GSFC_20131121_ISON_m11384_Comet, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Um cometa é uma bola de gelo e poeira, quase uma bola de neve suja, com poucos quilômetros de largura.
+2. Longe do Sol, ele é só um bloco congelado, escuro e silencioso.
+3. Quando chega perto do Sol, o gelo esquenta e vira gás direto, sem passar por líquido, e leva poeira junto.
+4. Esse gás e essa poeira formam uma nuvem em volta do núcleo, a coma, que pode ficar maior que um planeta.
+5. A luz e o vento do Sol empurram a nuvem e esticam uma cauda de milhões de quilômetros.
+6. A cauda sempre aponta para longe do Sol, então, na volta, o cometa anda com a cauda na frente.
+7. Nem todo cometa resiste: o ISON, em dois mil e treze, se desfez ao passar perto demais do Sol.
+8. Hoje os cometas são estudados porque guardam o material de quando o Sistema Solar nasceu, há quatro bilhões e meio de anos.

@@ -1,0 +1,16 @@
+A tempestade que deu a volta em Saturno
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: A 'Grande Mancha Branca' de Saturno surge aproximadamente a cada ano saturniano (~30 anos terrestres); a de dezembro de 2010 foi observada pela Cassini, cercou o planeta em ~6 meses (extensão >300.000 km) e aqueceu a estratosfera em dezenas de graus; detectou-se etileno em quantidade inesperada. Mídia: 'Saturn's Record-Setting Storm' (NASA GSFC, 2012, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Saturn's Record-Setting Storm (NASA, id GSFC_20121025_Saturn_m11038_Storm, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Em dois mil e dez, um ponto branco apareceu em Saturno e virou uma das maiores tempestades já vistas.
+2. Em poucos meses ela se esticou até dar a volta completa no planeta, mais de trezentos mil quilômetros.
+3. Perto dela, a Terra seria só uma bolinha.
+4. No infravermelho, dava para ver a tempestade esquentando a atmosfera lá no alto.
+5. Ela esquentou a alta atmosfera em dezenas de graus e até criou um gás que ninguém tinha visto lá, o etileno.
+6. Quem viu tudo de perto foi a sonda Cassini, que já estava em órbita de Saturno.
+7. Tempestades assim aparecem a cada trinta anos, mais ou menos, e essa durou uns seis meses.

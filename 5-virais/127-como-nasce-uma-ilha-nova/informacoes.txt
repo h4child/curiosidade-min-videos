@@ -1,0 +1,17 @@
+Como nasce uma ilha nova?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:39  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Hunga Tonga-Hunga Ha'apai: erupção iniciada em dez/2014 e continuada em jan/2015 uniu duas ilhas e formou uma nova ilha em Tonga. Previa-se que durasse poucos meses; a água do mar reagiu com as cinzas e formou rocha mais resistente (tufo). Estimativa da NASA (2016): a ilha deve durar de 25 a 30 anos. Serve de análogo para vulcões marcianos. Mídia: 'The Birth of a New Island' (NASA GSFC, 2017, domínio público; imagens DigitalGlobe/Planet).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): The Birth of a New Island: Press Materials (NASA, id GSFC_20171211_Tonga_m12800_NewIsland1, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Em dois mil e catorze, um vulcão submarino entrou em erupção e fez nascer uma ilha.
+2. Ela surgiu no Pacífico, ao lado de duas ilhas antigas, no reino de Tonga.
+3. Em poucas semanas, cinzas e rocha quente se empilharam acima da água até formar terra firme.
+4. Ficou com uma cratera, uma lagoa verde e praias de areia escura.
+5. Mas o mar come uma ilha de cinzas muito rápido, e muita gente achou que ela sumiria em poucos meses.
+6. Só que ela resistiu: a água do mar e o calor transformaram as cinzas em uma rocha mais dura.
+7. Mesmo assim ela encolhe, e deve durar entre vinte e cinco e trinta anos.
+8. Para a NASA ela importa porque ajuda a entender como vulcões e água formaram rochas em Marte.

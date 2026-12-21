@@ -1,0 +1,17 @@
+A NASA pegou um pedaço de um asteroide
+Série: Virais (reels curtos com gancho)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: OSIRIS-REx (NASA): chegou a Bennu em dez/2018; órbita de ~1 km (a mais próxima já feita em torno de um corpo planetário); coleta TAG em 20/10/2020; a cápsula de amostras pousou em Utah em 24/09/2023 com ~121,6 g; análises encontraram carbono, minerais com água e aminoácidos. Bennu: ~490 m de diâmetro, 'pilha de entulho' em forma de pião. Mídia: 'Surprises from Asteroid Bennu' (NASA GSFC, 2019, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Surprises from Asteroid Bennu (NASA, id GSFC_20191202_M13428_BennuSurprises, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Em dois mil e dezoito, a sonda OSIRIS-REx chegou a um asteroide chamado Bennu.
+2. Bennu é um monte de pedras soltas, com meio quilômetro de largura, parecido com um pião.
+3. De perto, a superfície era cheia de pedregulhos, bem mais acidentada do que se esperava.
+4. A sonda orbitou a cerca de um quilômetro dele, a órbita mais próxima já feita em torno de um corpo do Sistema Solar.
+5. Em outubro de dois mil e vinte, ela encostou no solo por poucos segundos e soprou gás para levantar poeira e pedrinhas.
+6. Pegou tanto material que as pedrinhas começaram a escapar pela tampa, e a equipe guardou tudo às pressas.
+7. A cápsula chegou à Terra em setembro de dois mil e vinte e três, com pouco mais de cento e vinte gramas.
+8. Nos grãos havia carbono, água presa em minerais e até aminoácidos, que são peças das proteínas.

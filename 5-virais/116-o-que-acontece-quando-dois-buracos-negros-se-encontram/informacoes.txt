@@ -1,0 +1,16 @@
+O que acontece quando dois buracos negros se encontram?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Simulação de dois buracos negros supermassivos em órbita um do outro (NASA Goddard, 2018): gás aquecido por forças gravitacionais e magnéticas emite luz ultravioleta e raios X; vista lateral mostra lentes gravitacionais. Fusões de buracos negros emitem ondas gravitacionais (previstas por Einstein; fusões de buracos negros de massa estelar detectadas pelo LIGO desde 2015). Uma fusão de supermassivos ainda não foi observada diretamente. Mídia: 'New Simulation Sheds Light on Spiraling Supermassive Black Holes' (NASA GSFC, id GSFC_20181002_SMBH_m13043_Simulation, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): New Simulation Sheds Light on Spiraling Supermassive Black Holes (NASA, id GSFC_20181002_SMBH_m13043_Simulation, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Esta é uma simulação da NASA de dois buracos negros gigantes girando um em volta do outro.
+2. Cada um tem milhões de vezes a massa do Sol, e ficam no centro de galáxias que se juntaram.
+3. Eles se aproximam em espiral, e o gás em volta é puxado e esticado como massa de pão.
+4. A gravidade e o magnetismo esquentam esse gás, que passa a brilhar em ultravioleta e raios X.
+5. Visto de lado, a gravidade é tão forte que entorta o caminho da luz, como uma lente.
+6. Quando enfim se fundem, eles soltam ondas gravitacionais, que são tremores no próprio espaço.
+7. Ninguém jamais viu uma fusão dessas, então simulações assim mostram aos cientistas o que procurar.

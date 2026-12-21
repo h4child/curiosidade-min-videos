@@ -1,0 +1,17 @@
+Como mandar internet por laser até o espaço
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: DSOC (Deep Space Optical Communications, NASA/JPL) voou na sonda Psyche (lançada em out/2023): em dez/2023 transmitiu um vídeo de teste a ~31 milhões de km (19 milhões de milhas) usando laser infravermelho; taxas de até ~267 Mbps a 31 milhões de km. Transmissor de uplink no Table Mountain (Califórnia) e receptor no telescópio Hale de Palomar (5,1 m). Comunicação óptica pode ser de 10 a 100 vezes mais rápida que rádio. Mídia: 'Testing Space Lasers for Deep Space Optical Communications' (NASA JPL, 2023, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Testing Space Lasers for Deep Space Optical Communications (Mission Overview) (NASA, id JPL-20230929-PSYCHEf-0001-DSOC, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Hoje, as naves falam com a Terra por ondas de rádio, que levam poucos dados.
+2. A NASA testou algo novo: trocar o rádio por um laser, que carrega muito mais informação.
+3. O teste viajou na sonda Psyche, rumo a um asteroide de metal, com um transmissor a laser a bordo.
+4. Da Terra, um laser numa montanha da Califórnia aponta para a nave a milhões de quilômetros.
+5. E o telescópio de Palomar, de cinco metros, capta a luz fraquinha que volta.
+6. Em dois mil e vinte e três, a nave mandou um vídeo de uns trinta milhões de quilômetros, e o laser chegou à Terra.
+7. O sinal chegou a ser dezenas de vezes mais rápido que o rádio usado hoje no espaço profundo.
+8. No futuro, isso pode ajudar a transmitir imagens em alta definição de Marte.

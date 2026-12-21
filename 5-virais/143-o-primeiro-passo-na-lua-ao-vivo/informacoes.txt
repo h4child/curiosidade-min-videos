@@ -1,0 +1,17 @@
+O primeiro passo na Lua foi ao vivo
+Série: Virais (reels curtos com gancho)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: Apollo 11: pouso em 20/07/1969; Armstrong desceu a escada e Aldrin o seguiu ~19 min depois; atividade extraveicular de ~2h31; ~21,5 kg de amostras lunares; retrorrefletor laser deixado no Mar da Tranquilidade ainda é usado; Collins ficou em órbita no módulo de comando Columbia; amerrissagem no Pacífico em 24/07/1969. Audiência estimada em ~600 milhões. Mídia: 'Apollo 11 moonwalk montage' (NASA, 1969, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Apollo_11_moonwalk_montage_720p (NASA, id Apollo_11_moonwalk_montage_720p, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Em vinte de julho de mil novecentos e sessenta e nove, Neil Armstrong desceu a escada do módulo lunar.
+2. Cerca de seiscentos milhões de pessoas assistiram ao vivo, numa imagem de TV em preto e branco.
+3. Ao pisar no solo, ele disse: este é um pequeno passo para um homem, um salto gigante para a humanidade.
+4. Minutos depois, Buzz Aldrin desceu também, e os dois ficaram cerca de duas horas e meia fora da nave.
+5. Eles plantaram uma bandeira, coletaram uns vinte e um quilos de rochas e deixaram instrumentos científicos.
+6. Um deles era um espelho que ainda hoje reflete lasers da Terra para medir a distância até a Lua.
+7. Enquanto isso, Michael Collins esperava em órbita, sozinho, pilotando o módulo de comando.
+8. Três dias depois, os três astronautas voltaram em segurança e pousaram no oceano Pacífico.

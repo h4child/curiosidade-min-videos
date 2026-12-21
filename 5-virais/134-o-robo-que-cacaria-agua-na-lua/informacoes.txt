@@ -1,0 +1,16 @@
+O robô que caçaria água na Lua
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+
+Fatos: VIPER (Volatiles Investigating Polar Exploration Rover, NASA): rover do tamanho de um carrinho de golfe projetado para procurar gelo de água em regiões permanentemente sombreadas do polo sul lunar, com broca TRIDENT de ~1 m, faróis e rodas independentes. Crateras permanentemente sombreadas podem passar de -200 °C. Água lunar pode fornecer água potável, oxigênio e propelente. Mídia: 'NASA is sending a rover to hunt for water on the Moon (Raw Animations)' (NASA ARC, 2019, domínio público).
+Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA is sending a rover to hunt for water on the Moon (Raw Animations) (NASA, id ARC-20191025-AAV3232-VIPER-Animation-NASAWeb1080p, domínio público)
+Música: sintetizada (sem direitos).
+Roteiro
+1. Existe água na Lua, escondida como gelo, e um robô chamado VIPER foi projetado para procurá-la.
+2. Ela fica no fundo de crateras perto do polo sul, onde o Sol nunca chega e faz mais de cem graus abaixo de zero.
+3. Ele tem o tamanho de um carrinho de golfe e carrega uma broca que fura até um metro de profundidade.
+4. Como lá é escuro, ele usa faróis potentes e precisa escolher bem por onde anda.
+5. Cada roda se mexe de forma independente, então ele consegue se virar em terrenos difíceis.
+6. Essa água pode virar água potável, ar para respirar e até combustível para foguetes.
+7. É por isso que o polo sul da Lua é o grande alvo do programa Artemis.

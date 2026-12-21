@@ -2,6 +2,9 @@
 
 Reels verticais 9:16 (1080x1920), pt-BR, 82 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
+> **Como os vídeos são feitos:** os vídeos novos são 3D (Remotion + three.js, câmera de cinema). Veja [COMO-CRIAR-3D.md](COMO-CRIAR-3D.md) para o pipeline, as regras de câmera, o layout seguro e a lista de vídeos 3D x 2D.
+
+
 ## Como encontrar
 
 `tema / NNN-título-do-vídeo / arquivos`

@@ -1,0 +1,4 @@
+import React from 'react';
+import * as C from './common';
+const {B, V, Box, Sph, Cyl, Cone, Tor, Cap, Plane, G, Swarm, Floor, Glow, Arrow, Water, Finger, dolly, orbit, truck, crane, tilt, dutch, dollyZoom, pan, whipPan, still, mixc, clamp, lerp, sstep, rng} = C;
+type SceneDef = C.SceneDef;

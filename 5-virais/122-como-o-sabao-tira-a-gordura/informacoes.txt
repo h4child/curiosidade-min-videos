@@ -1,0 +1,16 @@
+Como o sabão tira a gordura?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Sabões e detergentes são tensoativos (anfifílicos): cauda hidrofóbica liga à gordura, cabeça hidrofílica à água; formam micelas que são carregadas pela água.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Água sozinha não tira a gordura da louça, mas com sabão ela sai em segundos.
+2. É que a água e a gordura não se misturam, porque a água repele a gordura.
+3. A molécula de sabão tem duas pontas: uma que gosta de água e outra que gosta de gordura.
+4. A ponta da gordura gruda na sujeira, e a ponta da água fica virada para fora.
+5. Muitas moléculas cercam a gotinha de gordura e formam uma bolinha chamada micela.
+6. Com a água corrente, a bolinha inteira sai da louça, levando a gordura junto.
+7. A espuma não é o que limpa, ela só mostra que ainda tem sabão ativo.

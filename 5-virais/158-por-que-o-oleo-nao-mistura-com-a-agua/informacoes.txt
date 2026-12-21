@@ -1,0 +1,16 @@
+Por que o óleo não mistura com a água?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Água é polar (ligações de hidrogênio); óleo é apolar; menor densidade (~0,92 g/cm³); emulsificantes (lecitina da gema, sabão) estabilizam emulsões.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Por que o óleo e a água nunca se misturam, por mais que você mexa?
+2. A água tem moléculas com um lado positivo e outro negativo, e elas se agarram umas nas outras.
+3. O óleo tem moléculas sem carga, que não conseguem se agarrar à água.
+4. Então as moléculas de água preferem ficar juntas e empurram o óleo para o lado.
+5. O óleo é menos denso, por isso fica por cima, flutuando.
+6. Se você mexe forte, ele vira gotinhas, mas elas logo voltam a se juntar.
+7. Para misturar de verdade, precisa de sabão ou de gema de ovo, que têm moléculas com duas pontas.

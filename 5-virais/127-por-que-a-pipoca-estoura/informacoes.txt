@@ -1,0 +1,16 @@
+Por que a pipoca estoura?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:30  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Milho-pipoca: ~13-14% de água; casca (pericarpo) resiste até ~9 atm e ~180 °C; o amido gelatinizado expande e solidifica. Grãos que não estouram perdem vapor por rachaduras na casca.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Dentro de cada grão de milho de pipoca existe uma gotinha de água.
+2. A casca é dura e quase não deixa nada passar, como uma panela de pressão.
+3. Quando esquenta, a água vira vapor e a pressão sobe, até cerca de nove vezes a do ar.
+4. Perto de cento e oitenta graus, a casca não aguenta mais e estoura.
+5. O amido de dentro vira uma espuma, que vira do avesso e esfria no ar, formando a parte branca.
+6. O barulho de pop é o vapor escapando de uma vez.
+7. Os grãos que não estouram têm a casca com furinhos, e o vapor escapa antes da pressão chegar ao limite.

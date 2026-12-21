@@ -1,0 +1,16 @@
+Como funciona a descarga do vaso?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Vaso sanitário com caixa acoplada: válvula de descarga, boia, sifão; selo hídrico impede o retorno de gases.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Você aperta um botão e vários litros de água somem no vaso. Mas como?
+2. Na caixa tem um tubo de saída fechado por uma válvula, e uma boia controla o nível.
+3. Ao apertar, a válvula abre e a água cai de uma vez dentro do vaso.
+4. O vaso tem um tubo curvo atrás, em formato de sifão.
+5. A água entra com força, enche o sifão e começa a puxar o resto por sucção.
+6. Quando o ar entra, o gargarejo mostra que acabou, e a água que fica forma um selo contra o mau cheiro.
+7. A boia volta a abrir a entrada e a caixa se enche de novo.

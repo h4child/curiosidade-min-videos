@@ -15,6 +15,17 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 009 Como se cria uma usina hidrelétrica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/009-como-se-cria-uma-usina-hidreletrica/video.mp4
 - 010 Como se cria um túnel?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/010-como-se-cria-um-tunel/video.mp4
 - 011 Como se cria uma fibra óptica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/011-como-se-cria-uma-fibra-optica/video.mp4
+- 012 Por que a Terra treme?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/012-por-que-a-terra-treme/video.mp4
+- 013 Como nasce um vulcão?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/013-como-nasce-um-vulcao/video.mp4
+- 014 Como se formam os diamantes?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/014-como-se-formam-os-diamantes/video.mp4
+- 015 Por que o mar é salgado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/015-por-que-o-mar-e-salgado/video.mp4
+- 016 Como se formam as cavernas?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/016-como-se-formam-as-cavernas/video.mp4
+- 017 Por que achamos que todo mundo está olhando?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/video.mp4
+- 018 Por que é tão difícil mudar de opinião?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/018-por-que-e-tao-dificil-mudar-de-opiniao/video.mp4
+- 019 O truque do preço riscado: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/019-o-truque-do-preco-riscado/video.mp4
+- 020 Por que o bocejo é contagioso?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/020-por-que-o-bocejo-e-contagioso/video.mp4
+- 021 Por que o tempo passa mais rápido quando a gente cresce?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce/video.mp4
+- 022 Por que a cebola faz chorar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/video.mp4
 - 023 Como se cria um relógio mecânico?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/023-como-se-cria-um-relogio-mecanico/video.mp4
 - 024 Como se cria uma bicicleta?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/024-como-se-cria-uma-bicicleta/video.mp4
 - 025 Como se cria um submarino?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/025-como-se-cria-um-submarino/video.mp4
@@ -30,8 +41,6 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 035 Como se cria um metrô?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/035-como-se-cria-um-metro/video.mp4
 - 036 Como se cria um satélite?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/036-como-se-cria-um-satelite/video.mp4
 - 037 Como se cria um foguete?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/037-como-se-cria-um-foguete/video.mp4
-## Engenharia: Como funciona hoje
-
 - 038 Como funciona a máquina de lavar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/038-como-funciona-a-maquina-de-lavar/video.mp4
 - 039 Como funciona o aspirador de pó?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/039-como-funciona-o-aspirador-de-po/video.mp4
 - 040 Como funciona a máquina de café expresso?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/040-como-funciona-a-maquina-de-cafe-expresso/video.mp4
@@ -62,38 +71,18 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 065 Como funciona o esgoto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/065-como-funciona-o-esgoto/video.mp4
 - 066 Como funciona uma montanha-russa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/066-como-funciona-uma-montanha-russa/video.mp4
 - 067 Como funciona uma estrada de asfalto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/067-como-funciona-uma-estrada-de-asfalto/video.mp4
-- 075 Como funciona o pneu?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/075-como-funciona-o-pneu/video.mp4
-- 076 Como funciona o concreto armado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/076-como-funciona-o-concreto-armado/video.mp4
-## Geologia
-
-- 012 Por que a Terra treme?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/012-por-que-a-terra-treme/video.mp4
-- 013 Como nasce um vulcão?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/013-como-nasce-um-vulcao/video.mp4
-- 014 Como se formam os diamantes?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/014-como-se-formam-os-diamantes/video.mp4
-- 015 Por que o mar é salgado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/015-por-que-o-mar-e-salgado/video.mp4
-- 016 Como se formam as cavernas?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/016-como-se-formam-as-cavernas/video.mp4
-- 073 O gêiser que erupciona na hora certa (Old Faithful): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/073-geiser-old-faithful/video.mp4
-## Psicologia do dia a dia
-
-- 017 Por que achamos que todo mundo está olhando?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/video.mp4
-- 018 Por que é tão difícil mudar de opinião?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/018-por-que-e-tao-dificil-mudar-de-opiniao/video.mp4
-- 019 O truque do preço riscado: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/019-o-truque-do-preco-riscado/video.mp4
-- 020 Por que o bocejo é contagioso?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/020-por-que-o-bocejo-e-contagioso/video.mp4
-- 021 Por que o tempo passa mais rápido quando a gente cresce?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/3-psicologia/021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce/video.mp4
-## Curiosidades do dia a dia
-
-- 022 Por que a cebola faz chorar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/video.mp4
-- 079 Por que a chuva tem cheiro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/079-por-que-a-chuva-tem-cheiro/video.mp4
-
-## Virais
-
 - 068 A Torre Eiffel cresce no verão?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/068-a-torre-eiffel-cresce-no-verao/video.mp4
 - 069 Por que a janela do avião é redonda?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/069-por-que-a-janela-do-aviao-e-redonda/video.mp4
 - 070 Por que o estômago não se digere?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/070-por-que-o-estomago-nao-se-digere/video.mp4
 - 071 O lago que matou 1.700 pessoas em uma noite: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/video.mp4
 - 072 O cemitério de naves espaciais: ponto Nemo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/video.mp4
+- 073 O gêiser que erupciona na hora certa (Old Faithful): https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/2-geologia/073-geiser-old-faithful/video.mp4
 - 074 A tempestade que dura séculos: Grande Mancha Vermelha: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/074-a-tempestade-que-dura-seculos/video.mp4
+- 075 Como funciona o pneu?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/075-como-funciona-o-pneu/video.mp4
+- 076 Como funciona o concreto armado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/076-como-funciona-o-concreto-armado/video.mp4
 - 077 Por que o pôr do sol em Marte é azul?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/077-por-que-o-por-do-sol-de-marte-e-azul/video.mp4
 - 078 Por que os flamingos são cor-de-rosa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/078-por-que-os-flamingos-sao-cor-de-rosa/video.mp4
+- 079 Por que a chuva tem cheiro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/4-curiosidades-do-dia-a-dia/079-por-que-a-chuva-tem-cheiro/video.mp4
 - 080 Como funciona o caminhão de mineração?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/080-como-funciona-o-caminhao-de-mineracao/video.mp4
 - 081 Como funciona o motor de um navio de cruzeiro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/video.mp4
 - 082 A viagem de um prompt dentro da IA: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/082-a-viagem-de-um-prompt-dentro-da-ia/video.mp4
@@ -131,39 +120,59 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 114 Como um robô dirige sozinho em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/114-como-um-robo-dirige-sozinho-em-marte/video.mp4
 - 115 Os bonecos que foram à Lua antes dos astronautas: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/115-os-bonecos-que-foram-a-lua-antes-dos-astronautas/video.mp4
 - 116 O que acontece quando dois buracos negros se encontram?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/116-o-que-acontece-quando-dois-buracos-negros-se-encontram/video.mp4
-- 117 Como o Telescópio Webb enxerga o passado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/117-como-o-telescopio-webb-enxerga-o-passado/video.mp4
-- 118 Os anéis de Saturno vão sumir: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/118-os-aneis-de-saturno-vao-sumir/video.mp4
-- 119 A lua de Saturno com um oceano escondido: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/119-a-lua-de-saturno-com-um-oceano-escondido/video.mp4
-- 120 A tempestade que deu a volta em Saturno: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/120-a-tempestade-que-deu-a-volta-em-saturno/video.mp4
-- 121 O que é um cometa de verdade?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/121-o-que-e-um-cometa-de-verdade/video.mp4
-- 122 A Lua está encolhendo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/122-a-lua-esta-encolhendo/video.mp4
-- 123 A nave que anda empurrada pela luz do Sol: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/123-nave-que-anda-empurrada-pela-luz-do-sol/video.mp4
-- 124 A sonda que toca o Sol sem derreter: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/124-a-sonda-que-toca-o-sol-sem-derreter/video.mp4
-- 125 Como um helicóptero voa em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/125-como-um-helicoptero-voa-em-marte/video.mp4
-- 126 Como a Estação Espacial gera energia?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/126-como-a-estacao-espacial-gera-energia/video.mp4
-- 127 Como nasce uma ilha nova?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/127-como-nasce-uma-ilha-nova/video.mp4
-- 128 Por que a Lua fica vermelha no eclipse?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/128-por-que-a-lua-fica-vermelha-no-eclipse/video.mp4
-- 129 Como a NASA vê a chuva do espaço?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/129-como-a-nasa-ve-a-chuva-do-espaco/video.mp4
-- 130 A NASA pegou um pedaço de um asteroide: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/130-a-nasa-pegou-um-pedaco-de-um-asteroide/video.mp4
-- 131 A Terra à noite é um mapa de gente: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/131-a-terra-a-noite-e-um-mapa-de-gente/video.mp4
-- 132 O buraco na camada de ozônio está se curando?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/132-o-buraco-na-camada-de-ozonio-esta-se-curando/video.mp4
-- 133 A explosão no Sol que mexe com a Terra: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/133-a-explosao-no-sol-que-mexe-com-a-terra/video.mp4
-- 134 O robô que caçaria água na Lua: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/134-o-robo-que-cacaria-agua-na-lua/video.mp4
-- 135 A estrela que gira 700 vezes por segundo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/135-a-estrela-que-gira-700-vezes-por-segundo/video.mp4
-- 136 O planeta onde venta a mais de 2.000 km/h: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/136-o-planeta-onde-venta-a-mais-de-2000-kmh/video.mp4
-- 137 Marte já teve um rio enorme: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/137-marte-ja-teve-um-rio-enorme/video.mp4
-- 138 Como é o tempo em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/138-como-e-o-tempo-em-marte/video.mp4
-- 139 O avião que quer acabar com o estrondo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/139-o-aviao-que-quer-acabar-com-o-estrondo/video.mp4
-- 140 A lua com lagos de gás líquido: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/140-a-lua-com-lagos-de-gas-liquido/video.mp4
-- 141 O mergulho final da sonda Cassini: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/141-o-mergulho-final-da-cassini/video.mp4
-- 142 Como mandar internet por laser até o espaço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/142-como-mandar-internet-por-laser-ate-o-espaco/video.mp4
-- 143 O primeiro passo na Lua foi ao vivo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/143-o-primeiro-passo-na-lua-ao-vivo/video.mp4
-- 144 Como se monta um avião experimental em 1 minuto: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/144-como-se-monta-um-aviao-experimental-em-1-minuto/video.mp4
-- 145 Como o Perseverance pousou em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/145-como-o-perseverance-pousou-em-marte/video.mp4
+- 117 Por que o dedo enruga na água?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/117-por-que-o-dedo-enruga-na-agua/video.mp4
+- 118 Como o Telescópio Webb enxerga o passado?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/118-como-o-telescopio-webb-enxerga-o-passado/video.mp4
+- 119 Como funciona o zíper?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/119-como-funciona-o-ziper/video.mp4
+- 120 Os anéis de Saturno vão sumir: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/120-os-aneis-de-saturno-vao-sumir/video.mp4
+- 121 A lua de Saturno com um oceano escondido: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/121-a-lua-de-saturno-com-um-oceano-escondido/video.mp4
+- 122 Como o sabão tira a gordura?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/122-como-o-sabao-tira-a-gordura/video.mp4
+- 123 A tempestade que deu a volta em Saturno: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/123-a-tempestade-que-deu-a-volta-em-saturno/video.mp4
+- 124 Como funciona o chuveiro elétrico?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/124-como-funciona-o-chuveiro-eletrico/video.mp4
+- 125 O que é um cometa de verdade?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/125-o-que-e-um-cometa-de-verdade/video.mp4
+- 126 A Lua está encolhendo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/126-a-lua-esta-encolhendo/video.mp4
+- 127 Por que a pipoca estoura?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/127-por-que-a-pipoca-estoura/video.mp4
+- 128 A nave que anda empurrada pela luz do Sol: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/128-nave-que-anda-empurrada-pela-luz-do-sol/video.mp4
+- 129 Como funciona uma fechadura com chave?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/129-como-funciona-uma-fechadura-com-chave/video.mp4
+- 130 A sonda que toca o Sol sem derreter: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/video.mp4
+- 131 Como um helicóptero voa em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/131-como-um-helicoptero-voa-em-marte/video.mp4
+- 132 Por que a gente arrepia?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/132-por-que-a-gente-arrepia/video.mp4
+- 133 Como a Estação Espacial gera energia?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/133-como-a-estacao-espacial-gera-energia/video.mp4
+- 134 Como funciona o ventilador?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/134-como-funciona-o-ventilador/video.mp4
+- 135 Como nasce uma ilha nova?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/135-como-nasce-uma-ilha-nova/video.mp4
+- 136 Por que a Lua fica vermelha no eclipse?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/video.mp4
+- 137 Por que o pão cresce?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/137-por-que-o-pao-cresce/video.mp4
+- 138 Como a NASA vê a chuva do espaço?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/video.mp4
+- 139 Por que a clara do ovo fica branca?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/139-por-que-a-clara-do-ovo-fica-branca/video.mp4
+- 140 A NASA pegou um pedaço de um asteroide: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/140-a-nasa-pegou-um-pedaco-de-um-asteroide/video.mp4
+- 141 A Terra à noite é um mapa de gente: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/video.mp4
+- 142 Como funciona o controle remoto?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/142-como-funciona-o-controle-remoto/video.mp4
+- 143 O buraco na camada de ozônio está se curando?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/video.mp4
+- 144 Por que o celular esquenta ao carregar?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/144-por-que-o-celular-esquenta-ao-carregar/video.mp4
+- 145 A explosão no Sol que mexe com a Terra: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/video.mp4
 - 146 O telescópio Hubble que nasceu míope: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/146-o-telescopio-hubble-que-nasceu-miope/video.mp4
 - 147 Os astronautas bebem o próprio xixi reciclado: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/147-os-astronautas-bebem-xixi-reciclado/video.mp4
 - 148 Como é sair da Estação Espacial?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/148-como-e-sair-da-estacao-espacial/video.mp4
 - 149 Como correr sem peso no espaço?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/149-como-correr-sem-peso-no-espaco/video.mp4
 - 150 Um laser mede o gelo lá do espaço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/150-um-laser-mede-o-gelo-do-espaco/video.mp4
 - 151 Como o espaço enxerga um incêndio?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/151-como-o-espaco-ve-um-incendio/video.mp4
+- 152 O robô que caçaria água na Lua: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/152-o-robo-que-cacaria-agua-na-lua/video.mp4
+- 153 Como funciona o código de barras?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/153-como-funciona-o-codigo-de-barras/video.mp4
+- 154 A estrela que gira 700 vezes por segundo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/video.mp4
+- 155 O espelho troca esquerda e direita?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/video.mp4
+- 156 O planeta onde venta a mais de 2.000 km/h: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/video.mp4
+- 157 Marte já teve um rio enorme: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/157-marte-ja-teve-um-rio-enorme/video.mp4
+- 158 Por que o óleo não mistura com a água?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/video.mp4
+- 159 Como é o tempo em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/159-como-e-o-tempo-em-marte/video.mp4
+- 160 Como funciona a caneta esferográfica?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/160-como-funciona-a-caneta-esferografica/video.mp4
+- 161 O avião que quer acabar com o estrondo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/video.mp4
+- 162 A lua com lagos de gás líquido: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/162-a-lua-com-lagos-de-gas-liquido/video.mp4
+- 163 Por que a gente tem soluço?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/163-por-que-a-gente-tem-soluco/video.mp4
+- 164 O mergulho final da sonda Cassini: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/164-o-mergulho-final-da-cassini/video.mp4
+- 165 Como funciona o velcro?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/165-como-o-velcro-foi-inventado/video.mp4
+- 166 Como mandar internet por laser até o espaço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/video.mp4
+- 167 O primeiro passo na Lua foi ao vivo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/167-o-primeiro-passo-na-lua-ao-vivo/video.mp4
+- 168 Como funciona a descarga do vaso?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/168-como-funciona-a-descarga-do-vaso/video.mp4
+- 169 Como se monta um avião experimental em 1 minuto: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/video.mp4
+- 170 Como o ferro de passar alisa a roupa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/video.mp4
+- 171 Como o Perseverance pousou em Marte?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/171-como-o-perseverance-pousou-em-marte/video.mp4
 - 172 O polvo tem 3 corações e sangue azul: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/video.mp4

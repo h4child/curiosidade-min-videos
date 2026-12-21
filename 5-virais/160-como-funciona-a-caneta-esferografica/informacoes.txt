@@ -1,0 +1,16 @@
+Como funciona a caneta esferográfica?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:29  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Esferográfica: esfera de ~1 mm de carboneto de tungstênio/latão; tinta viscosa à base de óleo; respiro no corpo.
+Música: sintetizada (sem direitos).
+Roteiro
+1. A ponta de uma caneta esferográfica tem uma bolinha menor do que um grão de arroz.
+2. Essa bolinha de metal fica presa num soquete e gira livremente.
+3. Quando você escreve, o papel faz a bolinha rolar.
+4. Ao rolar, ela puxa a tinta do tubo e espalha uma linha fina no papel.
+5. A tinta é grossa e seca rápido, por isso não vaza quando a caneta fica parada.
+6. Uma caneta comum pode escrever cerca de dois quilômetros de linha, segundo os fabricantes.
+7. E o furinho no corpo da caneta deixa o ar entrar, para a tinta descer.

@@ -1,0 +1,16 @@
+Como funciona o ventilador?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:30  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Ventilador: pás inclinadas impulsionam o ar; resfriamento por convecção e evaporação do suor; o motor dissipa calor no ambiente.
+Música: sintetizada (sem direitos).
+Roteiro
+1. O ventilador não esfria o ar, e mesmo assim você sente alívio. Como?
+2. Um motor elétrico gira as pás, que são levemente inclinadas.
+3. Cada pá empurra o ar para frente, e o ar de trás vem ocupar o espaço.
+4. Esse vento passa pela sua pele e leva embora o calor do corpo.
+5. O suor evaporando tira calor, e o vento acelera essa evaporação.
+6. Numa sala vazia, o ventilador ligado até esquenta o ar um pouquinho, por causa do motor.
+7. Então vale desligar ao sair do quarto, porque ele só ajuda quem está lá.

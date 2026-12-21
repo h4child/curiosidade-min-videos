@@ -1,0 +1,16 @@
+Por que a gente tem soluço?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Soluço: contração involuntária do diafragma e músculos intercostais seguida de fechamento súbito da glote (nervos frênico e vago).
+Música: sintetizada (sem direitos).
+Roteiro
+1. O soluço aparece do nada, faz um som estranho e demora para passar.
+2. Embaixo dos pulmões tem um músculo chamado diafragma, que ajuda você a respirar.
+3. Quando ele se contrai de repente, sem você querer, você puxa o ar de um jeito brusco.
+4. No mesmo instante, a glote, uma portinha na garganta, fecha e corta o ar.
+5. Esse fecha-fecha rápido é o hic.
+6. Comer rápido, beber com gás ou rir muito pode irritar o nervo que comanda o diafragma.
+7. A maioria some sozinha em poucos minutos, e segurar a respiração um pouco costuma ajudar.

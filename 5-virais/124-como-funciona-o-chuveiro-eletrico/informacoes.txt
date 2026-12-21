@@ -1,0 +1,16 @@
+Como funciona o chuveiro elétrico?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Chuveiro elétrico: resistência (efeito Joule); diafragma de borracha acionado pela pressão liga o circuito; mais vazão = água mais fria; aterramento por segurança.
+Música: sintetizada (sem direitos).
+Roteiro
+1. No Brasil, quase todo mundo toma banho quente com um aquecedor dentro do próprio chuveiro.
+2. Lá dentro tem uma resistência, que é um fio fino que esquenta quando passa corrente elétrica.
+3. A água entra, passa por cima da resistência e leva o calor embora.
+4. Quando você abre o registro, a pressão da água empurra uma borracha, e isso liga o chuveiro.
+5. Na posição inverno passa mais corrente, o fio esquenta mais e a água sai mais quente.
+6. Se você diminui a vazão, a água fica mais tempo no fio e sai ainda mais quente.
+7. O fio fica isolado da água, e o fio terra leva qualquer fuga de corrente para o chão.

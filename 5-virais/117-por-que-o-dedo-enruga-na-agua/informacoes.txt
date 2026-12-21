@@ -1,0 +1,16 @@
+Por que o dedo enruga na água?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Enrugamento da pele dos dedos na água é controlado pelo sistema nervoso simpático (vasoconstrição); dedos com nervo lesionado não enrugam (Wilder-Smith, 2004). Estudos (Changizi 2011; Kareklas 2013) indicam melhor aderência a objetos molhados, mas a função evolutiva ainda é discutida.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Você já reparou que, depois de um tempo na água, só a pele dos dedos fica enrugada?
+2. Depois de uns minutos, as pontas dos dedos das mãos e dos pés ficam cheias de rugas.
+3. Dizem que é a pele inchando de tanta água, mas isso não é verdade.
+4. Na verdade, o cérebro manda os vasinhos de sangue encolherem, e a pele afunda e vira rugas.
+5. Essas rugas funcionam como os sulcos de um pneu: elas escoam a água para os lados.
+6. Por isso, dedos enrugados seguram melhor objetos molhados, e os lisos escorregam.
+7. Quem tem o nervo do dedo machucado não enruga. Prova de que o cérebro comanda tudo.

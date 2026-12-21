@@ -1,0 +1,16 @@
+Como funciona o controle remoto?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Controles IR: LED infravermelho ~940 nm modulado em ~38 kHz com protocolos (NEC, RC5 etc.); câmeras de celular detectam IR.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Você aperta um botão e a TV obedece, sem fio nenhum.
+2. Na ponta do controle tem um LED que emite luz infravermelha, que seus olhos não enxergam.
+3. Cada botão manda uma sequência de piscadas rapidíssimas, como um código.
+4. O sensor da TV recebe essas piscadas e um chip as traduz em um comando.
+5. Dá para ver o LED piscando se você olhar o controle pela câmera do celular.
+6. Cada marca usa um código diferente, por isso o controle de uma TV nem sempre serve em outra.
+7. E o controle precisa estar apontado, porque a luz infravermelha anda em linha reta.

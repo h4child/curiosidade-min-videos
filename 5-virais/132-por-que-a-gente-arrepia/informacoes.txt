@@ -1,0 +1,16 @@
+Por que a gente arrepia?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: Piloereção: contração do músculo eretor do pelo (sistema nervoso simpático); isolamento térmico e exibição de ameaça em outros mamíferos; também ocorre com emoções.
+Música: sintetizada (sem direitos).
+Roteiro
+1. Você sente frio ou medo e, de repente, os pelos do braço ficam em pé. Por quê?
+2. Na base de cada pelo tem um músculo minúsculo, o eretor do pelo.
+3. Quando o cérebro manda um sinal, esse músculo encolhe e puxa o pelo para cima.
+4. Nos nossos ancestrais peludos, isso prendia uma camada de ar que esquentava o corpo.
+5. Também fazia o animal parecer maior diante de um perigo.
+6. Hoje temos pouco pelo, então o arrepio quase não esquenta, mas o reflexo continua.
+7. Ele também aparece com uma música emocionante, porque a emoção ativa o mesmo sistema.

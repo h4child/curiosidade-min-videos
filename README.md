@@ -32,6 +32,17 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 009 | Como se cria uma usina hidrelétrica? | 1:56 | [009-como-se-cria-uma-usina-hidreletrica](1-engenharia/009-como-se-cria-uma-usina-hidreletrica/) |
 | 010 | Como se cria um túnel? | 1:53 | [010-como-se-cria-um-tunel](1-engenharia/010-como-se-cria-um-tunel/) |
 | 011 | Como se cria uma fibra óptica? | 2:00 | [011-como-se-cria-uma-fibra-optica](1-engenharia/011-como-se-cria-uma-fibra-optica/) |
+| 012 | Por que a Terra treme? | 1:45 | [012-por-que-a-terra-treme](2-geologia/012-por-que-a-terra-treme/) |
+| 013 | Como nasce um vulcão? | 1:42 | [013-como-nasce-um-vulcao](2-geologia/013-como-nasce-um-vulcao/) |
+| 014 | Como se formam os diamantes? | 1:45 | [014-como-se-formam-os-diamantes](2-geologia/014-como-se-formam-os-diamantes/) |
+| 015 | Por que o mar é salgado? | 1:42 | [015-por-que-o-mar-e-salgado](2-geologia/015-por-que-o-mar-e-salgado/) |
+| 016 | Como se formam as cavernas? | 1:37 | [016-como-se-formam-as-cavernas](2-geologia/016-como-se-formam-as-cavernas/) |
+| 017 | Por que achamos que todo mundo está olhando? | 1:49 | [017-por-que-achamos-que-todo-mundo-esta-olhando](3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/) |
+| 018 | Por que é tão difícil mudar de opinião? | 1:45 | [018-por-que-e-tao-dificil-mudar-de-opiniao](3-psicologia/018-por-que-e-tao-dificil-mudar-de-opiniao/) |
+| 019 | O truque do preço riscado | 1:43 | [019-o-truque-do-preco-riscado](3-psicologia/019-o-truque-do-preco-riscado/) |
+| 020 | Por que o bocejo é contagioso? | 1:42 | [020-por-que-o-bocejo-e-contagioso](3-psicologia/020-por-que-o-bocejo-e-contagioso/) |
+| 021 | Por que o tempo passa mais rápido quando a gente cresce? | 1:34 | [021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce](3-psicologia/021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce/) |
+| 022 | Por que a cebola faz chorar? | 0:47 | [022-por-que-a-cebola-faz-chorar](4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/) |
 | 023 | Como se cria um relógio mecânico? | 1:58 | [023-como-se-cria-um-relogio-mecanico](1-engenharia/023-como-se-cria-um-relogio-mecanico/) |
 | 024 | Como se cria uma bicicleta? | 1:58 | [024-como-se-cria-uma-bicicleta](1-engenharia/024-como-se-cria-uma-bicicleta/) |
 | 025 | Como se cria um submarino? | 2:04 | [025-como-se-cria-um-submarino](1-engenharia/025-como-se-cria-um-submarino/) |
@@ -47,13 +58,6 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 035 | Como se cria um metrô? | 1:53 | [035-como-se-cria-um-metro](1-engenharia/035-como-se-cria-um-metro/) |
 | 036 | Como se cria um satélite? | 2:04 | [036-como-se-cria-um-satelite](1-engenharia/036-como-se-cria-um-satelite/) |
 | 037 | Como se cria um foguete? | 2:00 | [037-como-se-cria-um-foguete](1-engenharia/037-como-se-cria-um-foguete/) |
-
-## Engenharia: Como funciona hoje
-
-Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, segurança, custo, manutenção).
-
-| # | Vídeo | Duração | Pasta |
-|---|---|---|---|
 | 038 | Como funciona a máquina de lavar? | 2:13 | [038-como-funciona-a-maquina-de-lavar](1-engenharia/038-como-funciona-a-maquina-de-lavar/) |
 | 039 | Como funciona o aspirador de pó? | 2:17 | [039-como-funciona-o-aspirador-de-po](1-engenharia/039-como-funciona-o-aspirador-de-po/) |
 | 040 | Como funciona a máquina de café expresso? | 2:11 | [040-como-funciona-a-maquina-de-cafe-expresso](1-engenharia/040-como-funciona-a-maquina-de-cafe-expresso/) |
@@ -84,53 +88,20 @@ Como o aparelho de hoje funciona e como foi evoluindo (problemas, soluções, se
 | 065 | Como funciona o esgoto? | 1:50 | [065-como-funciona-o-esgoto](1-engenharia/065-como-funciona-o-esgoto/) |
 | 066 | Como funciona uma montanha-russa? | 1:55 | [066-como-funciona-uma-montanha-russa](1-engenharia/066-como-funciona-uma-montanha-russa/) |
 | 067 | Como funciona uma estrada de asfalto? | 1:59 | [067-como-funciona-uma-estrada-de-asfalto](1-engenharia/067-como-funciona-uma-estrada-de-asfalto/) |
-| 080 | Como funciona o caminhão de mineração? (viral, detalhado) | 4:22 | [080-como-funciona-o-caminhao-de-mineracao](1-engenharia/080-como-funciona-o-caminhao-de-mineracao/) |
-| 081 | Como funciona o motor de um navio de cruzeiro? (viral, detalhado) | 2:30 | [081-como-funciona-o-motor-do-navio-de-cruzeiro](1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/) |
-| 075 | Como funciona o pneu? | 1:25 | [075-como-funciona-o-pneu](1-engenharia/075-como-funciona-o-pneu/) |
-| 076 | Como funciona o concreto armado? | 1:20 | [076-como-funciona-o-concreto-armado](1-engenharia/076-como-funciona-o-concreto-armado/) |
-
-## Geologia
-
-| # | Vídeo | Duração | Pasta |
-|---|---|---|---|
-| 012 | Por que a Terra treme? | 1:45 | [012-por-que-a-terra-treme](2-geologia/012-por-que-a-terra-treme/) |
-| 013 | Como nasce um vulcão? | 1:42 | [013-como-nasce-um-vulcao](2-geologia/013-como-nasce-um-vulcao/) |
-| 014 | Como se formam os diamantes? | 1:45 | [014-como-se-formam-os-diamantes](2-geologia/014-como-se-formam-os-diamantes/) |
-| 015 | Por que o mar é salgado? | 1:42 | [015-por-que-o-mar-e-salgado](2-geologia/015-por-que-o-mar-e-salgado/) |
-| 016 | Como se formam as cavernas? | 1:37 | [016-como-se-formam-as-cavernas](2-geologia/016-como-se-formam-as-cavernas/) |
-| 073 | O gêiser que erupciona na hora certa (Old Faithful) | 0:35 | [073-geiser-old-faithful](2-geologia/073-geiser-old-faithful/) |
-
-## Psicologia do dia a dia
-
-| # | Vídeo | Duração | Pasta |
-|---|---|---|---|
-| 017 | Por que achamos que todo mundo está olhando? | 1:49 | [017-por-que-achamos-que-todo-mundo-esta-olhando](3-psicologia/017-por-que-achamos-que-todo-mundo-esta-olhando/) |
-| 018 | Por que é tão difícil mudar de opinião? | 1:45 | [018-por-que-e-tao-dificil-mudar-de-opiniao](3-psicologia/018-por-que-e-tao-dificil-mudar-de-opiniao/) |
-| 019 | O truque do preço riscado | 1:43 | [019-o-truque-do-preco-riscado](3-psicologia/019-o-truque-do-preco-riscado/) |
-| 020 | Por que o bocejo é contagioso? | 1:42 | [020-por-que-o-bocejo-e-contagioso](3-psicologia/020-por-que-o-bocejo-e-contagioso/) |
-| 021 | Por que o tempo passa mais rápido quando a gente cresce? | 1:34 | [021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce](3-psicologia/021-por-que-o-tempo-passa-mais-rapido-quando-a-gente-cresce/) |
-
-## Curiosidades do dia a dia
-
-| # | Vídeo | Duração | Pasta |
-|---|---|---|---|
-| 022 | Por que a cebola faz chorar? | 0:47 | [022-por-que-a-cebola-faz-chorar](4-curiosidades-do-dia-a-dia/022-por-que-a-cebola-faz-chorar/) |
-| 079 | Por que a chuva tem cheiro? | 1:09 | [079-por-que-a-chuva-tem-cheiro](4-curiosidades-do-dia-a-dia/079-por-que-a-chuva-tem-cheiro/) |
-
-## Virais: reels curtos com gancho
-
-Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
-
-| # | Vídeo | Duração | Pasta |
-|---|---|---|---|
 | 068 | A Torre Eiffel cresce no verão? | 0:39 | [068-a-torre-eiffel-cresce-no-verao](5-virais/068-a-torre-eiffel-cresce-no-verao/) |
 | 069 | Por que a janela do avião é redonda? | 4:22 | [069-por-que-a-janela-do-aviao-e-redonda](5-virais/069-por-que-a-janela-do-aviao-e-redonda/) |
 | 070 | Por que o estômago não se digere? | 0:46 | [070-por-que-o-estomago-nao-se-digere](5-virais/070-por-que-o-estomago-nao-se-digere/) |
 | 071 | O lago que matou 1.700 pessoas em uma noite | 0:52 | [071-o-lago-que-matou-1700-pessoas-em-uma-noite](5-virais/071-o-lago-que-matou-1700-pessoas-em-uma-noite/) |
 | 072 | O cemitério de naves espaciais: ponto Nemo | 0:51 | [072-o-cemiterio-de-naves-espaciais-ponto-nemo](5-virais/072-o-cemiterio-de-naves-espaciais-ponto-nemo/) |
+| 073 | O gêiser que erupciona na hora certa (Old Faithful) | 0:35 | [073-geiser-old-faithful](2-geologia/073-geiser-old-faithful/) |
 | 074 | A tempestade que dura séculos: Grande Mancha Vermelha | 0:31 | [074-a-tempestade-que-dura-seculos](5-virais/074-a-tempestade-que-dura-seculos/) |
+| 075 | Como funciona o pneu? | 1:25 | [075-como-funciona-o-pneu](1-engenharia/075-como-funciona-o-pneu/) |
+| 076 | Como funciona o concreto armado? | 1:20 | [076-como-funciona-o-concreto-armado](1-engenharia/076-como-funciona-o-concreto-armado/) |
 | 077 | Por que o pôr do sol em Marte é azul? | 0:59 | [077-por-que-o-por-do-sol-de-marte-e-azul](5-virais/077-por-que-o-por-do-sol-de-marte-e-azul/) |
 | 078 | Por que os flamingos são cor-de-rosa? | 0:51 | [078-por-que-os-flamingos-sao-cor-de-rosa](5-virais/078-por-que-os-flamingos-sao-cor-de-rosa/) |
+| 079 | Por que a chuva tem cheiro? | 1:09 | [079-por-que-a-chuva-tem-cheiro](4-curiosidades-do-dia-a-dia/079-por-que-a-chuva-tem-cheiro/) |
+| 080 | Como funciona o caminhão de mineração? (viral, detalhado) | 4:22 | [080-como-funciona-o-caminhao-de-mineracao](1-engenharia/080-como-funciona-o-caminhao-de-mineracao/) |
+| 081 | Como funciona o motor de um navio de cruzeiro? (viral, detalhado) | 2:30 | [081-como-funciona-o-motor-do-navio-de-cruzeiro](1-engenharia/081-como-funciona-o-motor-do-navio-de-cruzeiro/) |
 | 082 | A viagem de um prompt dentro da IA (cidade da IA, versão completa) | 4:06 | [082-a-viagem-de-um-prompt-dentro-da-ia](5-virais/082-a-viagem-de-um-prompt-dentro-da-ia/) |
 | 083 | A viagem da mensagem (Ep. 1 da saga "A Cidade que Pensa") | 5:07 | [083-a-viagem-da-mensagem](5-virais/083-a-viagem-da-mensagem/) |
 | 084 | A Cidade das Atenções (Ep. 2 da saga "A Cidade que Pensa") | 5:18 | [084-a-cidade-das-atencoes](5-virais/084-a-cidade-das-atencoes/) |
@@ -166,41 +137,61 @@ Vídeos de 40 a 55 s, com gancho no primeiro quadro e final em loop.
 | 114 | Como um robô dirige sozinho em Marte? | 0:48 | [114-como-um-robo-dirige-sozinho-em-marte](5-virais/114-como-um-robo-dirige-sozinho-em-marte/) |
 | 115 | Os bonecos que foram à Lua antes dos astronautas | 0:45 | [115-os-bonecos-que-foram-a-lua-antes-dos-astronautas](5-virais/115-os-bonecos-que-foram-a-lua-antes-dos-astronautas/) |
 | 116 | O que acontece quando dois buracos negros se encontram? | 0:37 | [116-o-que-acontece-quando-dois-buracos-negros-se-encontram](5-virais/116-o-que-acontece-quando-dois-buracos-negros-se-encontram/) |
-| 117 | Como o Telescópio Webb enxerga o passado? | 0:35 | [117-como-o-telescopio-webb-enxerga-o-passado](5-virais/117-como-o-telescopio-webb-enxerga-o-passado/) |
-| 118 | Os anéis de Saturno vão sumir | 0:41 | [118-os-aneis-de-saturno-vao-sumir](5-virais/118-os-aneis-de-saturno-vao-sumir/) |
-| 119 | A lua de Saturno com um oceano escondido | 0:36 | [119-a-lua-de-saturno-com-um-oceano-escondido](5-virais/119-a-lua-de-saturno-com-um-oceano-escondido/) |
-| 120 | A tempestade que deu a volta em Saturno | 0:35 | [120-a-tempestade-que-deu-a-volta-em-saturno](5-virais/120-a-tempestade-que-deu-a-volta-em-saturno/) |
-| 121 | O que é um cometa de verdade? | 0:47 | [121-o-que-e-um-cometa-de-verdade](5-virais/121-o-que-e-um-cometa-de-verdade/) |
-| 122 | A Lua está encolhendo | 0:43 | [122-a-lua-esta-encolhendo](5-virais/122-a-lua-esta-encolhendo/) |
-| 123 | A nave que anda empurrada pela luz do Sol | 0:37 | [123-nave-que-anda-empurrada-pela-luz-do-sol](5-virais/123-nave-que-anda-empurrada-pela-luz-do-sol/) |
-| 124 | A sonda que toca o Sol sem derreter | 0:42 | [124-a-sonda-que-toca-o-sol-sem-derreter](5-virais/124-a-sonda-que-toca-o-sol-sem-derreter/) |
-| 125 | Como um helicóptero voa em Marte? | 0:44 | [125-como-um-helicoptero-voa-em-marte](5-virais/125-como-um-helicoptero-voa-em-marte/) |
-| 126 | Como a Estação Espacial gera energia? | 0:38 | [126-como-a-estacao-espacial-gera-energia](5-virais/126-como-a-estacao-espacial-gera-energia/) |
-| 127 | Como nasce uma ilha nova? | 0:39 | [127-como-nasce-uma-ilha-nova](5-virais/127-como-nasce-uma-ilha-nova/) |
-| 128 | Por que a Lua fica vermelha no eclipse? | 0:42 | [128-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/128-por-que-a-lua-fica-vermelha-no-eclipse/) |
-| 129 | Como a NASA vê a chuva do espaço? | 0:32 | [129-como-a-nasa-ve-a-chuva-do-espaco](5-virais/129-como-a-nasa-ve-a-chuva-do-espaco/) |
-| 130 | A NASA pegou um pedaço de um asteroide | 0:45 | [130-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/130-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
-| 131 | A Terra à noite é um mapa de gente | 0:35 | [131-a-terra-a-noite-e-um-mapa-de-gente](5-virais/131-a-terra-a-noite-e-um-mapa-de-gente/) |
-| 132 | O buraco na camada de ozônio está se curando? | 0:39 | [132-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/132-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
-| 133 | A explosão no Sol que mexe com a Terra | 0:34 | [133-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/133-a-explosao-no-sol-que-mexe-com-a-terra/) |
-| 134 | O robô que caçaria água na Lua | 0:36 | [134-o-robo-que-cacaria-agua-na-lua](5-virais/134-o-robo-que-cacaria-agua-na-lua/) |
-| 135 | A estrela que gira 700 vezes por segundo | 0:35 | [135-a-estrela-que-gira-700-vezes-por-segundo](5-virais/135-a-estrela-que-gira-700-vezes-por-segundo/) |
-| 136 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [136-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/136-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
-| 137 | Marte já teve um rio enorme | 0:36 | [137-marte-ja-teve-um-rio-enorme](5-virais/137-marte-ja-teve-um-rio-enorme/) |
-| 138 | Como é o tempo em Marte? | 0:37 | [138-como-e-o-tempo-em-marte](5-virais/138-como-e-o-tempo-em-marte/) |
-| 139 | O avião que quer acabar com o estrondo | 0:42 | [139-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/139-o-aviao-que-quer-acabar-com-o-estrondo/) |
-| 140 | A lua com lagos de gás líquido | 0:42 | [140-a-lua-com-lagos-de-gas-liquido](5-virais/140-a-lua-com-lagos-de-gas-liquido/) |
-| 141 | O mergulho final da sonda Cassini | 0:42 | [141-o-mergulho-final-da-cassini](5-virais/141-o-mergulho-final-da-cassini/) |
-| 142 | Como mandar internet por laser até o espaço | 0:42 | [142-como-mandar-internet-por-laser-ate-o-espaco](5-virais/142-como-mandar-internet-por-laser-ate-o-espaco/) |
-| 143 | O primeiro passo na Lua foi ao vivo | 0:45 | [143-o-primeiro-passo-na-lua-ao-vivo](5-virais/143-o-primeiro-passo-na-lua-ao-vivo/) |
-| 144 | Como se monta um avião experimental em 1 minuto | 0:38 | [144-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/144-como-se-monta-um-aviao-experimental-em-1-minuto/) |
-| 145 | Como o Perseverance pousou em Marte? | 0:42 | [145-como-o-perseverance-pousou-em-marte](5-virais/145-como-o-perseverance-pousou-em-marte/) |
+| 117 | Por que o dedo enruga na água? | 0:35 | [117-por-que-o-dedo-enruga-na-agua](5-virais/117-por-que-o-dedo-enruga-na-agua/) |
+| 118 | Como o Telescópio Webb enxerga o passado? | 0:35 | [118-como-o-telescopio-webb-enxerga-o-passado](5-virais/118-como-o-telescopio-webb-enxerga-o-passado/) |
+| 119 | Como funciona o zíper? | 0:34 | [119-como-funciona-o-ziper](5-virais/119-como-funciona-o-ziper/) |
+| 120 | Os anéis de Saturno vão sumir | 0:41 | [120-os-aneis-de-saturno-vao-sumir](5-virais/120-os-aneis-de-saturno-vao-sumir/) |
+| 121 | A lua de Saturno com um oceano escondido | 0:36 | [121-a-lua-de-saturno-com-um-oceano-escondido](5-virais/121-a-lua-de-saturno-com-um-oceano-escondido/) |
+| 122 | Como o sabão tira a gordura? | 0:32 | [122-como-o-sabao-tira-a-gordura](5-virais/122-como-o-sabao-tira-a-gordura/) |
+| 123 | A tempestade que deu a volta em Saturno | 0:35 | [123-a-tempestade-que-deu-a-volta-em-saturno](5-virais/123-a-tempestade-que-deu-a-volta-em-saturno/) |
+| 124 | Como funciona o chuveiro elétrico? | 0:34 | [124-como-funciona-o-chuveiro-eletrico](5-virais/124-como-funciona-o-chuveiro-eletrico/) |
+| 125 | O que é um cometa de verdade? | 0:47 | [125-o-que-e-um-cometa-de-verdade](5-virais/125-o-que-e-um-cometa-de-verdade/) |
+| 126 | A Lua está encolhendo | 0:43 | [126-a-lua-esta-encolhendo](5-virais/126-a-lua-esta-encolhendo/) |
+| 127 | Por que a pipoca estoura? | 0:30 | [127-por-que-a-pipoca-estoura](5-virais/127-por-que-a-pipoca-estoura/) |
+| 128 | A nave que anda empurrada pela luz do Sol | 0:37 | [128-nave-que-anda-empurrada-pela-luz-do-sol](5-virais/128-nave-que-anda-empurrada-pela-luz-do-sol/) |
+| 129 | Como funciona uma fechadura com chave? | 0:30 | [129-como-funciona-uma-fechadura-com-chave](5-virais/129-como-funciona-uma-fechadura-com-chave/) |
+| 130 | A sonda que toca o Sol sem derreter | 0:42 | [130-a-sonda-que-toca-o-sol-sem-derreter](5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/) |
+| 131 | Como um helicóptero voa em Marte? | 0:44 | [131-como-um-helicoptero-voa-em-marte](5-virais/131-como-um-helicoptero-voa-em-marte/) |
+| 132 | Por que a gente arrepia? | 0:32 | [132-por-que-a-gente-arrepia](5-virais/132-por-que-a-gente-arrepia/) |
+| 133 | Como a Estação Espacial gera energia? | 0:38 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |
+| 134 | Como funciona o ventilador? | 0:30 | [134-como-funciona-o-ventilador](5-virais/134-como-funciona-o-ventilador/) |
+| 135 | Como nasce uma ilha nova? | 0:39 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
+| 136 | Por que a Lua fica vermelha no eclipse? | 0:42 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |
+| 137 | Por que o pão cresce? | 0:30 | [137-por-que-o-pao-cresce](5-virais/137-por-que-o-pao-cresce/) |
+| 138 | Como a NASA vê a chuva do espaço? | 0:32 | [138-como-a-nasa-ve-a-chuva-do-espaco](5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/) |
+| 139 | Por que a clara do ovo fica branca? | 0:25 | [139-por-que-a-clara-do-ovo-fica-branca](5-virais/139-por-que-a-clara-do-ovo-fica-branca/) |
+| 140 | A NASA pegou um pedaço de um asteroide | 0:45 | [140-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/140-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
+| 141 | A Terra à noite é um mapa de gente | 0:35 | [141-a-terra-a-noite-e-um-mapa-de-gente](5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/) |
+| 142 | Como funciona o controle remoto? | 0:32 | [142-como-funciona-o-controle-remoto](5-virais/142-como-funciona-o-controle-remoto/) |
+| 143 | O buraco na camada de ozônio está se curando? | 0:39 | [143-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
+| 144 | Por que o celular esquenta ao carregar? | 0:31 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
+| 145 | A explosão no Sol que mexe com a Terra | 0:34 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
 | 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |
 | 147 | Os astronautas bebem o próprio xixi reciclado | 0:38 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |
 | 148 | Como é sair da Estação Espacial? | 0:40 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |
 | 149 | Como correr sem peso no espaço? | 0:36 | [149-como-correr-sem-peso-no-espaco](5-virais/149-como-correr-sem-peso-no-espaco/) |
 | 150 | Um laser mede o gelo lá do espaço | 0:36 | [150-um-laser-mede-o-gelo-do-espaco](5-virais/150-um-laser-mede-o-gelo-do-espaco/) |
 | 151 | Como o espaço enxerga um incêndio? | 0:35 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
+| 152 | O robô que caçaria água na Lua | 0:36 | [152-o-robo-que-cacaria-agua-na-lua](5-virais/152-o-robo-que-cacaria-agua-na-lua/) |
+| 153 | Como funciona o código de barras? | 0:32 | [153-como-funciona-o-codigo-de-barras](5-virais/153-como-funciona-o-codigo-de-barras/) |
+| 154 | A estrela que gira 700 vezes por segundo | 0:35 | [154-a-estrela-que-gira-700-vezes-por-segundo](5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/) |
+| 155 | O espelho troca esquerda e direita? | 0:34 | [155-por-que-o-espelho-nao-troca-esquerda-e-direita](5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/) |
+| 156 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [156-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
+| 157 | Marte já teve um rio enorme | 0:36 | [157-marte-ja-teve-um-rio-enorme](5-virais/157-marte-ja-teve-um-rio-enorme/) |
+| 158 | Por que o óleo não mistura com a água? | 0:32 | [158-por-que-o-oleo-nao-mistura-com-a-agua](5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/) |
+| 159 | Como é o tempo em Marte? | 0:37 | [159-como-e-o-tempo-em-marte](5-virais/159-como-e-o-tempo-em-marte/) |
+| 160 | Como funciona a caneta esferográfica? | 0:29 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
+| 161 | O avião que quer acabar com o estrondo | 0:42 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
+| 162 | A lua com lagos de gás líquido | 0:42 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |
+| 163 | Por que a gente tem soluço? | 0:31 | [163-por-que-a-gente-tem-soluco](5-virais/163-por-que-a-gente-tem-soluco/) |
+| 164 | O mergulho final da sonda Cassini | 0:42 | [164-o-mergulho-final-da-cassini](5-virais/164-o-mergulho-final-da-cassini/) |
+| 165 | Como funciona o velcro? | 0:32 | [165-como-o-velcro-foi-inventado](5-virais/165-como-o-velcro-foi-inventado/) |
+| 166 | Como mandar internet por laser até o espaço | 0:42 | [166-como-mandar-internet-por-laser-ate-o-espaco](5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/) |
+| 167 | O primeiro passo na Lua foi ao vivo | 0:45 | [167-o-primeiro-passo-na-lua-ao-vivo](5-virais/167-o-primeiro-passo-na-lua-ao-vivo/) |
+| 168 | Como funciona a descarga do vaso? | 0:31 | [168-como-funciona-a-descarga-do-vaso](5-virais/168-como-funciona-a-descarga-do-vaso/) |
+| 169 | Como se monta um avião experimental em 1 minuto | 0:38 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |
+| 170 | Como o ferro de passar alisa a roupa? | 0:32 | [170-como-o-ferro-de-passar-alisa-a-roupa](5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/) |
+| 171 | Como o Perseverance pousou em Marte? | 0:42 | [171-como-o-perseverance-pousou-em-marte](5-virais/171-como-o-perseverance-pousou-em-marte/) |
 | 172 | O polvo tem 3 corações e sangue azul | 0:35 | [172-o-polvo-tem-3-coracoes-e-sangue-azul](5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/) |
 
 ## Padrão para vídeos novos (seguir sempre)

@@ -1,0 +1,16 @@
+O espelho troca esquerda e direita?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (720x1280)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
+
+Fatos: O espelho plano inverte o eixo perpendicular ao plano do espelho (frente-trás). A percepção de esquerda-direita surge da comparação com uma rotação mental.
+Música: sintetizada (sem direitos).
+Roteiro
+1. O espelho troca a esquerda e a direita, mas não troca cima e baixo. Será mesmo?
+2. Na verdade, o espelho não troca a esquerda e a direita.
+3. Ele inverte a frente e o fundo: o que está na sua frente vai para trás da imagem.
+4. Sua mão direita continua do lado direito, mas o seu reflexo olha na sua direção.
+5. A impressão de troca vem do nosso jeito de imaginar: a gente se vira para ver como seria outra pessoa.
+6. Se você escrever numa folha e olhar pelo vidro, as letras aparecem ao contrário.
+7. Resumindo: o espelho inverte só a profundidade, e o cérebro faz o resto da confusão.

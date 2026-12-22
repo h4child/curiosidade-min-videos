@@ -150,7 +150,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 124 | Como funciona o chuveiro elétrico? | 0:34 | [124-como-funciona-o-chuveiro-eletrico](5-virais/124-como-funciona-o-chuveiro-eletrico/) |
 | 125 | O que é um cometa de verdade? | 0:47 | [125-o-que-e-um-cometa-de-verdade](5-virais/125-o-que-e-um-cometa-de-verdade/) |
 | 126 | A Lua está encolhendo | 0:43 | [126-a-lua-esta-encolhendo](5-virais/126-a-lua-esta-encolhendo/) |
-| 127 | Por que a pipoca estoura? | 0:30 | [127-por-que-a-pipoca-estoura](5-virais/127-por-que-a-pipoca-estoura/) |
+| 127 | Por que a pipoca estoura? | 0:31 | [127-por-que-a-pipoca-estoura](5-virais/127-por-que-a-pipoca-estoura/) |
 | 128 | A nave que anda empurrada pela luz do Sol | 0:37 | [128-nave-que-anda-empurrada-pela-luz-do-sol](5-virais/128-nave-que-anda-empurrada-pela-luz-do-sol/) |
 | 129 | Como funciona uma fechadura com chave? | 0:30 | [129-como-funciona-uma-fechadura-com-chave](5-virais/129-como-funciona-uma-fechadura-com-chave/) |
 | 130 | A sonda que toca o Sol sem derreter | 0:42 | [130-a-sonda-que-toca-o-sol-sem-derreter](5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/) |

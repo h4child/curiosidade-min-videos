@@ -1,10 +1,10 @@
 Por que a pipoca estoura?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:30  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Milho-pipoca: ~13-14% de água; casca (pericarpo) resiste até ~9 atm e ~180 °C; o amido gelatinizado expande e solidifica. Grãos que não estouram perdem vapor por rachaduras na casca.
+Fatos: Pipoca: água no grão vira vapor, pressão ~9 atm, casca (pericarpo) cede perto de 180 °C, amido gelatinizado vira espuma que esfria; grãos furados perdem vapor e não estouram. Mídia: vídeos Pexels (licença livre) 854959, 854958, 3752542, 1796141, 8094291.
 Música: sintetizada (sem direitos).
 Roteiro
 1. Dentro de cada grão de milho de pipoca existe uma gotinha de água.

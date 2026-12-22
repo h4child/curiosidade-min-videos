@@ -1,10 +1,10 @@
 Como o Perseverance pousou em Marte?
 Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Perseverance pousou em 18/02/2021 na cratera Jezero após ~7 minutos de entrada, descida e pouso (EDL): entrada a ~20.000 km/h, paraquedas supersônico, navegação relativa ao terreno (TRN), propulsão e o sky crane. Atraso do sinal Terra-Marte no dia: ~11 min. Mídia: 'NASA's Mars 2020 Perseverance Rover Landing Animations' (NASA JPL, 2020, domínio público; animação).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA's Mars 2020 Perseverance Rover Landing Animations (NASA, id JPL-20201221-M2020f-0002-EDL Full Version w SFX, domínio público)
+Fatos: Pouso do Perseverance em Marte (18/02/2021, cratera Jezero): entrada a ~20.000 km/h, paraquedas, navegação por terreno, foguetes e guindaste aéreo; imagens das câmeras de bordo. Mídia: 'Perseverance Rover’s Descent and Touchdown on Mars: Onboard Camera Views' (NASA/JPL-Caltech, domínio público).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Pousar em Marte é tão difícil que os engenheiros chamam os últimos sete minutos de minutos de terror.

@@ -1,10 +1,10 @@
 Como um helicóptero voa em Marte?
 Série: Virais (reels curtos com gancho)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Ingenuity (NASA/JPL): massa 1,8 kg, hélices contrarrotativas de ~2.400 rpm (cerca de 5x um helicóptero terrestre), atmosfera de Marte ~1% da densidade da Terra (equivalente a ~30 km de altitude), gravidade ~38% da terrestre. Primeiro voo em 19/04/2021 (39 s); demonstração planejada de 5 voos; total de 72 voos até janeiro de 2024. Mídia: 'NASA's Ingenuity Mars Helicopter: The First Aircraft on Mars' (NASA JPL, 2020, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA’s Ingenuity Mars Helicopter: The First Aircraft on Mars (NASA, id JPL-20200713-TECHf-0001-Mars Helicopter Mission Overview, domínio público)
+Fatos: Ingenuity: ar de Marte ~1% da densidade da Terra, rotores a ~2.400 rpm, ~1,8 kg; 72 voos entre 19/04/2021 e 18/01/2024. Mídia: vídeos da NASA/JPL-Caltech (domínio público): 'Ingenuity Mars Helicopter Captures Video of Record Flight', 'First Video of Ingenuity in Flight', 'Mars Report: The Most Extreme Flights of Ingenuity'.
 Música: sintetizada (sem direitos).
 Roteiro
 1. Marte tem um ar tão fino que um helicóptero comum simplesmente cairia.

@@ -1,10 +1,10 @@
 Como funciona o chuveiro elétrico?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
 Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Chuveiro elétrico: resistência (efeito Joule); diafragma de borracha acionado pela pressão liga o circuito; mais vazão = água mais fria; aterramento por segurança. Mídia: vídeos Pexels (licença livre) 854690, 15887131, 7301190, 9423838, 3192053.
+Fatos: Chuveiro elétrico: resistência (efeito Joule); diafragma de borracha acionado pela pressão liga o circuito; mais vazão = água mais fria; aterramento (fio terra) obrigatório por segurança; no chuveiro comum a resistência fica em contato com a água. Mídia: vídeos Pexels (licença livre) 854690, 15887131, 7301190, 9423838, 3192053.
 Música: sintetizada (sem direitos).
 Roteiro
 1. No Brasil, quase todo mundo toma banho quente com um aquecedor dentro do próprio chuveiro.
@@ -13,4 +13,4 @@ Roteiro
 4. Quando você abre o registro, a pressão da água empurra uma borracha, e isso liga o chuveiro.
 5. Na posição inverno passa mais corrente, o fio esquenta mais e a água sai mais quente.
 6. Se você diminui a vazão, a água fica mais tempo no fio e sai ainda mais quente.
-7. O fio fica isolado da água, e o fio terra leva qualquer fuga de corrente para o chão.
+7. Por segurança, o chuveiro precisa do fio terra, que leva qualquer fuga de corrente para o chão.

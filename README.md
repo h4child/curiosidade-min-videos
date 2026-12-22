@@ -147,7 +147,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 121 | A lua de Saturno com um oceano escondido | 0:36 | [121-a-lua-de-saturno-com-um-oceano-escondido](5-virais/121-a-lua-de-saturno-com-um-oceano-escondido/) |
 | 122 | Como o sabão tira a gordura? | 0:32 | [122-como-o-sabao-tira-a-gordura](5-virais/122-como-o-sabao-tira-a-gordura/) |
 | 123 | A tempestade que deu a volta em Saturno | 0:35 | [123-a-tempestade-que-deu-a-volta-em-saturno](5-virais/123-a-tempestade-que-deu-a-volta-em-saturno/) |
-| 124 | Como funciona o chuveiro elétrico? | 0:34 | [124-como-funciona-o-chuveiro-eletrico](5-virais/124-como-funciona-o-chuveiro-eletrico/) |
+| 124 | Como funciona o chuveiro elétrico? | 0:35 | [124-como-funciona-o-chuveiro-eletrico](5-virais/124-como-funciona-o-chuveiro-eletrico/) |
 | 125 | O que é um cometa de verdade? | 0:47 | [125-o-que-e-um-cometa-de-verdade](5-virais/125-o-que-e-um-cometa-de-verdade/) |
 | 126 | A Lua está encolhendo | 0:43 | [126-a-lua-esta-encolhendo](5-virais/126-a-lua-esta-encolhendo/) |
 | 127 | Por que a pipoca estoura? | 0:31 | [127-por-que-a-pipoca-estoura](5-virais/127-por-que-a-pipoca-estoura/) |
@@ -155,19 +155,19 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 129 | Como funciona uma fechadura com chave? | 0:30 | [129-como-funciona-uma-fechadura-com-chave](5-virais/129-como-funciona-uma-fechadura-com-chave/) |
 | 130 | A sonda que toca o Sol sem derreter | 0:42 | [130-a-sonda-que-toca-o-sol-sem-derreter](5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/) |
 | 131 | Como um helicóptero voa em Marte? | 0:44 | [131-como-um-helicoptero-voa-em-marte](5-virais/131-como-um-helicoptero-voa-em-marte/) |
-| 132 | Por que a gente arrepia? | 0:32 | [132-por-que-a-gente-arrepia](5-virais/132-por-que-a-gente-arrepia/) |
+| 132 | Por que a gente arrepia? | 0:33 | [132-por-que-a-gente-arrepia](5-virais/132-por-que-a-gente-arrepia/) |
 | 133 | Como a Estação Espacial gera energia? | 0:38 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |
 | 134 | Como funciona o ventilador? | 0:30 | [134-como-funciona-o-ventilador](5-virais/134-como-funciona-o-ventilador/) |
 | 135 | Como nasce uma ilha nova? | 0:39 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
 | 136 | Por que a Lua fica vermelha no eclipse? | 0:42 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |
 | 137 | Por que o pão cresce? | 0:30 | [137-por-que-o-pao-cresce](5-virais/137-por-que-o-pao-cresce/) |
 | 138 | Como a NASA vê a chuva do espaço? | 0:32 | [138-como-a-nasa-ve-a-chuva-do-espaco](5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/) |
-| 139 | Por que a clara do ovo fica branca? | 0:25 | [139-por-que-a-clara-do-ovo-fica-branca](5-virais/139-por-que-a-clara-do-ovo-fica-branca/) |
+| 139 | Por que a clara do ovo fica branca? | 0:26 | [139-por-que-a-clara-do-ovo-fica-branca](5-virais/139-por-que-a-clara-do-ovo-fica-branca/) |
 | 140 | A NASA pegou um pedaço de um asteroide | 0:45 | [140-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/140-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
 | 141 | A Terra à noite é um mapa de gente | 0:35 | [141-a-terra-a-noite-e-um-mapa-de-gente](5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/) |
 | 142 | Como funciona o controle remoto? | 0:32 | [142-como-funciona-o-controle-remoto](5-virais/142-como-funciona-o-controle-remoto/) |
 | 143 | O buraco na camada de ozônio está se curando? | 0:39 | [143-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
-| 144 | Por que o celular esquenta ao carregar? | 0:31 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
+| 144 | Por que o celular esquenta ao carregar? | 0:32 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
 | 145 | A explosão no Sol que mexe com a Terra | 0:34 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
 | 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |
 | 147 | Os astronautas bebem o próprio xixi reciclado | 0:38 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |

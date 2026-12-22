@@ -1,10 +1,10 @@
 O espelho troca esquerda e direita?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: O espelho plano inverte o eixo perpendicular ao plano do espelho (frente-trás). A percepção de esquerda-direita surge da comparação com uma rotação mental.
+Fatos: Espelho plano inverte o eixo frente-fundo (profundidade), não esquerda-direita; a aparente troca vem de como imaginamos girar para ocupar o lugar da imagem. Mídia: vídeos Pexels (licença livre) 8946754, 6764078, 8946471, 7576281, 8519334.
 Música: sintetizada (sem direitos).
 Roteiro
 1. O espelho troca a esquerda e a direita, mas não troca cima e baixo. Será mesmo?

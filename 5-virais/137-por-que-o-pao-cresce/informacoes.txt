@@ -1,10 +1,10 @@
 Por que o pão cresce?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:30  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:30  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Fermentação alcoólica por Saccharomyces cerevisiae libera CO₂ e etanol; a rede de glúten retém o gás; no forno a rede coagula.
+Fatos: Pão: leveduras (Saccharomyces cerevisiae) fermentam açúcares e liberam CO2; glúten forma rede elástica que retém o gás; no forno o gás expande e a estrutura endurece. Mídia: vídeos Pexels (licença livre) 34215380, 34215386, 8190079, 7405932, 9020647.
 Música: sintetizada (sem direitos).
 Roteiro
 1. A massa do pão começa pequena e, algumas horas depois, dobra de tamanho.

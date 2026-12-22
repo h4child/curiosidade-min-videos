@@ -1,10 +1,10 @@
 Por que a clara do ovo fica branca?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:25  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:26  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Desnaturação e coagulação da ovoalbumina (~60-80 °C); rede opaca por espalhamento de luz; processo irreversível.
+Fatos: Clara de ovo: ~90% água e proteínas (ovalbumina); calor desnatura as proteínas, que se agregam em rede e espalham luz; irreversível. Mídia: vídeos Pexels (licença livre) 8996567, 3752524, 6288326, 6289315.
 Música: sintetizada (sem direitos).
 Roteiro
 1. A clara do ovo é transparente e líquida, mas fica branca e dura quando cozinha.

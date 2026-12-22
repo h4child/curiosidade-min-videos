@@ -1,10 +1,10 @@
 Como funciona a descarga do vaso?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Vaso sanitário com caixa acoplada: válvula de descarga, boia, sifão; selo hídrico impede o retorno de gases.
+Fatos: Vaso sanitário com sifão: válvula da caixa libera volume de água; o sifão enche e arrasta o conteúdo por sucção; selo hídrico impede retorno de odores; boia reabastece a caixa. Mídia: vídeos Pexels (licença livre) 5942153, 7593981, 9021809.
 Música: sintetizada (sem direitos).
 Roteiro
 1. Você aperta um botão e vários litros de água somem no vaso. Mas como?

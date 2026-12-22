@@ -1,10 +1,10 @@
 Como funciona a caneta esferográfica?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:29  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:29  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Esferográfica: esfera de ~1 mm de carboneto de tungstênio/latão; tinta viscosa à base de óleo; respiro no corpo.
+Fatos: Caneta esferográfica: esfera (~0,5–1 mm) em soquete rola e transfere tinta viscosa; tinta a óleo seca rápido; orifício de ventilação equaliza pressão. Mídia: vídeos Pexels (licença livre) 32023790, 8519334, 6918039.
 Música: sintetizada (sem direitos).
 Roteiro
 1. A ponta de uma caneta esferográfica tem uma bolinha menor do que um grão de arroz.

@@ -1,10 +1,10 @@
 Como funciona o velcro?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Velcro: George de Mestral, anos 1940, observou carrapichos; patente de 1955; gancho e laço de náilon.
+Fatos: Velcro: George de Mestral (1941) observou sementes de bardana (ganchos) no pelo do cão; fecho de ganchos e laços de nylon patenteado em 1955. Mídia: vídeos Pexels (licença livre) 6865220, 34267929, 34268018, 34267953.
 Música: sintetizada (sem direitos).
 Roteiro
 1. O velcro foi inspirado em um cachorro e em um monte de sementes grudadas nele.

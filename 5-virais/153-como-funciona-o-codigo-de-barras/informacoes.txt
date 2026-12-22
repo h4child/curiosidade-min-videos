@@ -1,10 +1,10 @@
 Como funciona o código de barras?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (720x1280)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: cenas 3D em perspectiva (three.js + Remotion) com jogo de câmeras de cinema variado em todo plano (dolly, órbita, travelling, crane, pan, tilt, dutch, dolly zoom). Sem trechos reais de terceiros.
+Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: EAN-13/UPC: barras codificam 12-13 dígitos; último dígito é de verificação; preço fica em banco de dados.
+Fatos: Código de barras (EAN/UPC): larguras de barras codificam dígitos; o leitor mede reflexão de laser/LED; o preço fica no banco de dados; último dígito é verificador. Mídia: vídeos Pexels (licença livre) 7457422, 29832466, 36635591.
 Música: sintetizada (sem direitos).
 Roteiro
 1. No caixa do mercado, um raio vermelho lê as listras do produto em um instante.

@@ -1,10 +1,10 @@
 O mergulho final da sonda Cassini
-Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:46  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Cassini (NASA/ESA/ASI) orbitou Saturno de 2004 a 2017. O 'Grand Finale' foram 22 mergulhos entre os anéis e o planeta (vão de ~2.000 km) e terminou em 15/09/2017 com a entrada na atmosfera (~122.000 km/h), para evitar contaminar luas potencialmente habitáveis (Encélado e Titã). Mídia: 'Cassini's Infrared Saturn (Directors Cut)' (NASA GSFC, 2017, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cassini's Infrared Saturn (Directors Cut) (NASA, id GSFC_20170912_Cassini_m12709_CIRS_Long, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: Cassini's Infrared Saturn (Directors Cut)
 Música: sintetizada (sem direitos).
 Roteiro
 1. Depois de treze anos em órbita de Saturno, a sonda Cassini estava ficando sem combustível.
@@ -15,3 +15,4 @@ Roteiro
 6. No dia quinze de setembro de dois mil e dezessete, ela mergulhou na atmosfera de Saturno, mandando dados até o fim.
 7. Ela se desfez como uma estrela cadente, a mais de cem mil quilômetros por hora.
 8. O que a Cassini descobriu continua rendendo estudos até hoje.
+9. Qual missão da NASA te marcou? Comenta aqui!

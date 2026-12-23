@@ -1,7 +1,7 @@
 Como funciona o código de barras?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:38  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: filmagens reais de licença livre (Pexels) e foto real (Pixabay), com destaques desenhados sobre a imagem em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Visual: filmagens reais (Pexels) e foto real (Pixabay) com destaques desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
 Fatos: Código de barras EAN-13/UPC: larguras de barras e espaços codificam dígitos; leitor óptico mede reflexão; o preço fica no banco de dados do mercado; último dígito é verificador (soma ponderada módulo 10). Mídia: foto de código de barras (Pixabay, licença livre, id 3616) e vídeos Pexels (licença livre) 7457422, 29832466, 36635591.
@@ -14,3 +14,4 @@ Roteiro
 5. O leitor transforma isso em um número, e o computador procura o preço desse número.
 6. O código não guarda o preço, só identifica o produto, e o preço fica no sistema do mercado.
 7. O último dígito é um verificador: se o leitor errar, a conta não bate e ele lê de novo.
+8. Qual outro objeto do mercado você quer entender por dentro? Comenta aqui!

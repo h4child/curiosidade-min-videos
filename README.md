@@ -176,7 +176,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 150 | Um laser mede o gelo lá do espaço | 0:36 | [150-um-laser-mede-o-gelo-do-espaco](5-virais/150-um-laser-mede-o-gelo-do-espaco/) |
 | 151 | Como o espaço enxerga um incêndio? | 0:35 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
 | 152 | O robô que caçaria água na Lua | 0:36 | [152-o-robo-que-cacaria-agua-na-lua](5-virais/152-o-robo-que-cacaria-agua-na-lua/) |
-| 153 | Como funciona o código de barras? | 0:32 | [153-como-funciona-o-codigo-de-barras](5-virais/153-como-funciona-o-codigo-de-barras/) |
+| 153 | Como funciona o código de barras? | 0:38 | [153-como-funciona-o-codigo-de-barras](5-virais/153-como-funciona-o-codigo-de-barras/) |
 | 154 | A estrela que gira 700 vezes por segundo | 0:35 | [154-a-estrela-que-gira-700-vezes-por-segundo](5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/) |
 | 155 | O espelho troca esquerda e direita? | 0:34 | [155-por-que-o-espelho-nao-troca-esquerda-e-direita](5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/) |
 | 156 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [156-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/) |

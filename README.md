@@ -161,7 +161,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 133 | Como a Estação Espacial gera energia? | 0:41 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |
 | 134 | Como funciona o ventilador? | 0:30 | [134-como-funciona-o-ventilador](5-virais/134-como-funciona-o-ventilador/) |
 | 135 | Como nasce uma ilha nova? | 0:43 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
-| 136 | Por que a Lua fica vermelha no eclipse? | 0:42 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |
+| 136 | Por que a Lua fica vermelha no eclipse? | 0:45 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |
 | 137 | Por que o pão cresce? | 0:30 | [137-por-que-o-pao-cresce](5-virais/137-por-que-o-pao-cresce/) |
 | 138 | Como a NASA vê a chuva do espaço? | 0:32 | [138-como-a-nasa-ve-a-chuva-do-espaco](5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/) |
 | 139 | Por que a clara do ovo fica branca? | 0:26 | [139-por-que-a-clara-do-ovo-fica-branca](5-virais/139-por-que-a-clara-do-ovo-fica-branca/) |

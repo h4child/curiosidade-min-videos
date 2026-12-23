@@ -2,6 +2,9 @@
 
 Serve para qualquer sessão (ou pessoa) criar um Reel só com este repositório. O código está em `ferramentas/`; o exemplo pronto para copiar está em `ferramentas/exemplo-video/` (é o vídeo do concreto armado; os clipes dele ficam no `videos_ia`, então troque os caminhos de `assets/video/` pelos seus clipes). Os vídeos antigos (001-067) foram feitos com outro processo (narração Chatterbox, ilustração completa) e não seguem este guia.
 
+
+> **PADRÃO OBRIGATÓRIO (23/12/2026):** todo vídeo segue o [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md) (capa, abertura, narração, música **e efeitos sonoros**, legendas, conclusão, chamada de interação, 1080x1920 a 30 fps, checklist final). Imagem principal = **filmagem real livre com destaques desenhados sobre o objeto conforme a fala**, e 3D só onde não dá para filmar. Modelo completo: `ferramentas/remotion3d/modelo-filmagem-real/` (vídeo 180). Em caso de conflito, o ROTEIRO-MESTRE vence este guia.
+
 ## 1. Regras fixas
 
 - **Para Instagram:** Reels 9:16 (1080x1920, 30 fps, H.264 + AAC). Final com "curte, salva e segue @curiosidade.min", sem "inscreva-se" (isso é de YouTube).

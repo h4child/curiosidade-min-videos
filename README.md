@@ -1,8 +1,10 @@
 # Curiosidade MIN: vídeos prontos para postar
 
-Reels verticais 9:16 (1080x1920), pt-BR, 82 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
+Reels verticais 9:16 (1080x1920), pt-BR, 180 vídeos em 5 temas. Cada vídeo tem a própria pasta com o MP4, a capa, a legenda pronta, as hashtags e o documento completo (fontes, roteiro e dicas).
 
-> **Como os vídeos são feitos:** os vídeos novos são 3D (Remotion + three.js, câmera de cinema). Veja [COMO-CRIAR-3D.md](COMO-CRIAR-3D.md) para o pipeline, as regras de câmera, o layout seguro e a lista de vídeos 3D x 2D.
+> **Padrão obrigatório:** todo vídeo segue o [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md). Desde 23/12/2026 a imagem principal é filmagem real livre com destaques sobre o objeto (3D só onde não dá para filmar), com efeitos sonoros e 1080x1920 a 30 fps; modelo: vídeo 180.
+>
+> **Como os vídeos são feitos:** o motor é Remotion + three.js com câmera de cinema. Veja [COMO-CRIAR-3D.md](COMO-CRIAR-3D.md) para o pipeline, as regras de câmera, o layout seguro e a lista de vídeos 3D x 2D.
 
 
 ## Como encontrar

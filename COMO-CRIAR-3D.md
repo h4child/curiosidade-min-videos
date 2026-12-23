@@ -1,5 +1,7 @@
 # Como criar os vídeos 3D (e quais vídeos são 3D x 2D)
 
+> **Padrão atual (23/12/2026):** siga o [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md). A imagem principal é filmagem real livre com destaques rastreados sobre o objeto; o 3D deste guia fica para o que não dá para filmar. Modelo: vídeo 180 em `ferramentas/remotion3d/modelo-filmagem-real/LEIA-ME.md` (cenas com `real:` em `src/sets/v180.tsx`, overlays em `RealOver` no `Explainer.tsx`; o Explainer importa `public/180/tracks.json`, troque o id ao criar outro vídeo).
+
 Resumo: **os vídeos novos são 3D de verdade** (cenas 3D procedurais com câmera de cinema, feitas em Remotion + three.js). Os vídeos antigos foram feitos em 2D ou pseudo-3D com Python. Este guia explica o motor 3D atual. Para o fluxo com mídia real (Pexels/NASA), veja `GUIA_CRIAR_VIDEOS.md`.
 
 ## 1. Quais vídeos são 3D e quais são 2D

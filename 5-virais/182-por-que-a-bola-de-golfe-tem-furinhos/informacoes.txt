@@ -1,0 +1,15 @@
+Por que a bola de golfe tem mais de 300 furinhos?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado; legendas e rótulos na zona segura; efeitos sonoros (whoosh nas trocas, ping nos rótulos); fecho com chamada de comentário e último quadro de fundo igual ao primeiro (loop).
+Visual: padrão filmagem real + destaques desenhados sobre o objeto (círculos, setas, quadros; rastreio automático da bola de golfe no vídeo 182). Nenhuma cena 3D. Observação: no 184 a amonite é uma FOTO real (Pexels) animada com zoom, pois não há vídeo livre de fóssil em close; no 187 as marcações do pescoço são aproximadas.
+Fatos e fontes: Bolas de golfe têm tipicamente 300-500 alvéolos (dimples). Eles geram uma camada-limite turbulenta que adere por mais tempo, reduzindo a esteira e o arrasto; bola lisa voa bem menos (cerca de metade, segundo estimativas de aerodinâmica esportiva). O efeito Magnus do backspin gera sustentação. Fontes: NASA Glenn Research Center (Beginner's Guide to Aeronautics, golf ball aerodynamics); USGA. Mídia: vídeos Pexels 6573555, 6541467, 6256764.
+Créditos de mídia: Pexels 6573555, Pexels 6541467, Pexels 6256764 (Pexels, licença livre).
+Música: sintetizada (sem direitos).
+Roteiro
+1. Uma bola de golfe tem mais de 300 furinhos, e sem eles ela iria bem menos longe.
+2. Quando a bola voa, o ar precisa contorná-la, e atrás dela se forma um rastro de ar turbulento.
+3. Numa bola lisa, o ar se solta cedo, o rastro fica enorme e puxa a bola para trás.
+4. Os furinhos agitam a camada fina de ar colada na bola, e ela gruda por mais tempo.
+5. Com o ar colado por mais tempo, o rastro encolhe, e a resistência do ar cai.
+6. Além disso, a bola gira para trás depois da tacada, e os furinhos ajudam esse giro a sustentá-la no ar.
+7. Qual esporte tem a bola mais esperta? Comenta uma palavra!

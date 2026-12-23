@@ -1,0 +1,15 @@
+A tela do celular não sente força, sente você
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado; legendas e rótulos na zona segura; efeitos sonoros (whoosh nas trocas, ping nos rótulos); fecho com chamada de comentário e último quadro de fundo igual ao primeiro (loop).
+Visual: padrão filmagem real + destaques desenhados sobre o objeto (círculos, setas, quadros; rastreio automático da bola de golfe no vídeo 182). Nenhuma cena 3D. Observação: no 184 a amonite é uma FOTO real (Pexels) animada com zoom, pois não há vídeo livre de fóssil em close; no 187 as marcações do pescoço são aproximadas.
+Fatos e fontes: Telas capacitivas (smartphones) têm eletrodos transparentes (óxido de índio-estanho) sob o vidro; o dedo, condutor, altera a capacitância local e o controlador localiza o ponto. Luvas comuns isolam; há luvas com fio condutor. Telas resistivas (antigas) sim sentem pressão. Fontes: IEEE Spectrum / documentação técnica de controladores capacitivos; Apple e Texas Instruments (notas de aplicação). Mídia: vídeos Pexels 853987, 6278956, 852308.
+Créditos de mídia: Pexels 853987, Pexels 6278956, Pexels 852308 (Pexels, licença livre).
+Música: sintetizada (sem direitos).
+Roteiro
+1. A tela do seu celular não sente a pressão do dedo. Ela sente a eletricidade do seu corpo.
+2. Sob o vidro existe uma grade de eletrodos transparentes, com um campo elétrico fraco entre eles.
+3. O corpo conduz eletricidade. Quando o dedo chega perto, ele desvia um pouco desse campo.
+4. O celular mede em qual ponto da grade o campo mudou, e é ali que ele sabe que você tocou.
+5. Por isso um toque leve basta. Não precisa apertar o vidro.
+6. E é por isso que uma luva comum não funciona: ela isola o dedo, e existem luvas com fio condutor.
+7. Seu celular já falhou com o dedo molhado? Comenta sim ou não!

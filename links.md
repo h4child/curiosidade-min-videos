@@ -184,3 +184,10 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 178 O OK nasceu de uma piada em 1839: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/178-o-ok-nasceu-de-uma-piada/video.mp4
 - 179 A pedra que flutua na água: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/179-a-pedra-que-flutua-na-agua/video.mp4
 - 180 A bússola não aponta para o Polo Norte de verdade: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/180-a-bussola-nao-aponta-para-o-norte-de-verdade/video.mp4
+- 181 Por que a neve é branca se o gelo é transparente?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/181-por-que-a-neve-e-branca/video.mp4
+- 182 Por que a bola de golfe tem mais de 300 furinhos?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/182-por-que-a-bola-de-golfe-tem-furinhos/video.mp4
+- 183 A tela do celular não sente força, sente você: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/183-como-a-tela-do-celular-sente-o-dedo/video.mp4
+- 184 O fóssil quase nunca é o osso do animal: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/184-o-fossil-nao-e-o-osso-do-animal/video.mp4
+- 185 A planta que fecha as folhas em 1 segundo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/185-a-planta-que-fecha-as-folhas-ao-toque/video.mp4
+- 186 Você não usa só 10% do cérebro: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/186-voce-nao-usa-so-10-por-cento-do-cerebro/video.mp4
+- 187 A girafa tem só 7 ossos no pescoço, igual a você: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/187-a-girafa-tem-so-7-ossos-no-pescoco/video.mp4

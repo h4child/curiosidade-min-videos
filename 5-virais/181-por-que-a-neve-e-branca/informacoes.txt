@@ -1,0 +1,15 @@
+Por que a neve é branca se o gelo é transparente?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado; legendas e rótulos na zona segura; efeitos sonoros (whoosh nas trocas, ping nos rótulos); fecho com chamada de comentário e último quadro de fundo igual ao primeiro (loop).
+Visual: padrão filmagem real + destaques desenhados sobre o objeto (círculos, setas, quadros; rastreio automático da bola de golfe no vídeo 182). Nenhuma cena 3D. Observação: no 184 a amonite é uma FOTO real (Pexels) animada com zoom, pois não há vídeo livre de fóssil em close; no 187 as marcações do pescoço são aproximadas.
+Fatos e fontes: Neve fresca tem densidade ~50-100 kg/m³ (cerca de 90% ar). É branca por espalhamento múltiplo da luz nas faces dos cristais, sem absorção significativa das cores visíveis; gelo espesso e puro parece azulado por leve absorção do vermelho. Ao derreter, o ar sai e a água é transparente. Fontes: NSIDC (National Snow and Ice Data Center), Libbrecht (Caltech, snowcrystals.com). Mídia: vídeos Pexels 3958714, 8940580, 19642653, 6585587, 20493387.
+Créditos de mídia: Pexels 3958714, Pexels 8940580, Pexels 19642653, Pexels 6585587, Pexels 20493387 (Pexels, licença livre).
+Música: sintetizada (sem direitos).
+Roteiro
+1. A neve é 90% ar e gelo transparente. Então por que ela é branca?
+2. Um cubo de gelo deixa a luz passar quase toda, e por isso a gente enxerga através dele.
+3. A neve fofa é um monte de cristais minúsculos, com ar no meio.
+4. Em cada face de cristal a luz reflete e muda de direção, de novo e de novo.
+5. A luz do Sol é a mistura de todas as cores, e tudo isso volta junto para os seus olhos: branco.
+6. Quando a neve derrete, o ar some, a luz passa reto, e a água volta a ser transparente.
+7. Qual outra coisa branca você quer entender? Comenta uma palavra!

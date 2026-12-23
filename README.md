@@ -11,7 +11,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 180 vídeos em 5 temas. Cada vídeo tem
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 180), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 188), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -211,7 +211,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 180).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 188).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).
@@ -221,3 +221,10 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 - Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.
 - Instagram: a conta precisa ser Profissional para publicar por conector.
 | 180 | A bússola não aponta para o Polo Norte de verdade | 0:46 | [180-a-bussola-nao-aponta-para-o-norte-de-verdade](5-virais/180-a-bussola-nao-aponta-para-o-norte-de-verdade/) |
+| 181 | Por que a neve é branca se o gelo é transparente? | 0:35 | [181-por-que-a-neve-e-branca](5-virais/181-por-que-a-neve-e-branca/) |
+| 182 | Por que a bola de golfe tem mais de 300 furinhos? | 0:36 | [182-por-que-a-bola-de-golfe-tem-furinhos](5-virais/182-por-que-a-bola-de-golfe-tem-furinhos/) |
+| 183 | A tela do celular não sente força, sente você | 0:37 | [183-como-a-tela-do-celular-sente-o-dedo](5-virais/183-como-a-tela-do-celular-sente-o-dedo/) |
+| 184 | O fóssil quase nunca é o osso do animal | 0:41 | [184-o-fossil-nao-e-o-osso-do-animal](5-virais/184-o-fossil-nao-e-o-osso-do-animal/) |
+| 185 | A planta que fecha as folhas em 1 segundo | 0:36 | [185-a-planta-que-fecha-as-folhas-ao-toque](5-virais/185-a-planta-que-fecha-as-folhas-ao-toque/) |
+| 186 | Você não usa só 10% do cérebro | 0:36 | [186-voce-nao-usa-so-10-por-cento-do-cerebro](5-virais/186-voce-nao-usa-so-10-por-cento-do-cerebro/) |
+| 187 | A girafa tem só 7 ossos no pescoço, igual a você | 0:36 | [187-a-girafa-tem-so-7-ossos-no-pescoco](5-virais/187-a-girafa-tem-so-7-ossos-no-pescoco/) |

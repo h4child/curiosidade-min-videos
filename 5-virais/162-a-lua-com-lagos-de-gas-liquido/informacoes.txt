@@ -1,10 +1,10 @@
 A lua com lagos de gás líquido
-Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:46  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Titã (lua de Saturno): atmosfera densa de nitrogênio, névoa de compostos orgânicos; superfície ~-179 °C; lagos e mares de metano e etano líquidos mapeados por radar da Cassini; a sonda Huygens (ESA) pousou em 14/01/2005. A missão Dragonfly (NASA), um rotor do tamanho de um carro pequeno, está planejada para explorar Titã na década de 2030. Mídia: 'Cassini's Infrared Saturn (Directors Cut)' (NASA GSFC, 2017, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cassini's Infrared Saturn (Directors Cut) (NASA, id GSFC_20170912_Cassini_m12709_CIRS_Long, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: Cassini's Infrared Saturn (Directors Cut)
 Música: sintetizada (sem direitos).
 Roteiro
 1. Titã, a maior lua de Saturno, é a única lua do Sistema Solar com uma atmosfera grossa.
@@ -15,3 +15,4 @@ Roteiro
 6. A temperatura é de quase cento e oitenta graus abaixo de zero, tão frio que o gelo é duro como rocha.
 7. Em dois mil e cinco, a sonda Huygens pousou lá e mandou fotos do chão, o lugar mais distante onde já pousamos.
 8. Agora a NASA prepara a Dragonfly, um drone do tamanho de um carro pequeno para voar sobre Titã.
+9. Você pousaria em Titã? Comenta sim ou não!

@@ -155,7 +155,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 127 | Por que a pipoca estoura? | 0:31 | [127-por-que-a-pipoca-estoura](5-virais/127-por-que-a-pipoca-estoura/) |
 | 128 | A nave que anda empurrada pela luz do Sol | 0:37 | [128-nave-que-anda-empurrada-pela-luz-do-sol](5-virais/128-nave-que-anda-empurrada-pela-luz-do-sol/) |
 | 129 | Como funciona uma fechadura com chave? | 0:30 | [129-como-funciona-uma-fechadura-com-chave](5-virais/129-como-funciona-uma-fechadura-com-chave/) |
-| 130 | A sonda que toca o Sol sem derreter | 0:42 | [130-a-sonda-que-toca-o-sol-sem-derreter](5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/) |
+| 130 | A sonda que toca o Sol sem derreter | 0:46 | [130-a-sonda-que-toca-o-sol-sem-derreter](5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/) |
 | 131 | Como um helicóptero voa em Marte? | 0:44 | [131-como-um-helicoptero-voa-em-marte](5-virais/131-como-um-helicoptero-voa-em-marte/) |
 | 132 | Por que a gente arrepia? | 0:33 | [132-por-que-a-gente-arrepia](5-virais/132-por-que-a-gente-arrepia/) |
 | 133 | Como a Estação Espacial gera energia? | 0:38 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |

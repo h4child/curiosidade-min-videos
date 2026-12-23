@@ -1,10 +1,10 @@
 Como o espaço enxerga um incêndio?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:39  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Outubro de 2017, incêndios na Califórnia vistos por satélites da NASA (Terra/MODIS em infravermelho térmico, imagens visíveis e o instrumento EPIC no satélite DSCOVR, a cerca de 1,5 milhão de km da Terra). Mídia: 'NASA Satellites See Wildfires from Space' (NASA GSFC, 2017, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA Satellites See Wildfires from Space (NASA, id GSFC_20171011_Satellite_m12742_Wildfires, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: NASA Satellites See Wildfires from Space
 Música: sintetizada (sem direitos).
 Roteiro
 1. Do espaço, a fumaça de um incêndio aparece como uma enorme nuvem cinza.
@@ -15,3 +15,4 @@ Roteiro
 6. Quem vê isso é o EPIC, um instrumento que olha a Terra inteira de longe.
 7. Os satélites acompanham também tempestades e nuvens de poeira.
 8. Cada imagem ajuda a planejar a resposta e a proteger quem mora perto do fogo.
+9. Você sabia que o espaço vigia incêndios? Comenta!

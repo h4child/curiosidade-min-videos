@@ -1,10 +1,10 @@
 Como funciona o velcro?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Visual: filmagens reais de licença livre (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Velcro: George de Mestral (1941) observou sementes de bardana (ganchos) no pelo do cão; fecho de ganchos e laços de nylon patenteado em 1955. Mídia: vídeos Pexels (licença livre) 6865220, 34267929, 34268018, 34267953.
+Fatos: Velcro: inventado por George de Mestral (1941/1948) a partir de sementes de bardana; ganchos e laços de nylon; sujeira entope os laços. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre).
 Música: sintetizada (sem direitos).
 Roteiro
 1. O velcro foi inspirado em um cachorro e em um monte de sementes grudadas nele.
@@ -14,3 +14,4 @@ Roteiro
 5. Cada gancho é fraquinho, mas são milhares, e juntos seguram muito.
 6. Para abrir, você puxa de lado, e os ganchos vão soltando um por um, com aquele barulho.
 7. Com o tempo, sujeira e fios entopem os laços, e o velcro perde a força.
+8. Qual invenção inspirada na natureza você conhece? Comenta aqui!

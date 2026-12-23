@@ -1,10 +1,10 @@
 Como o ferro de passar alisa a roupa?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Visual: filmagens reais de licença livre (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Ferro de passar: calor torna as fibras flexíveis (acima da transição vítrea), peso e movimento as alinham e o resfriamento fixa as ligações; termostato liga/desliga a resistência; vapor reduz a temperatura necessária. Mídia: vídeos Pexels (licença livre) 5901661, 5901669, 9472843, 5901663.
+Fatos: Ferro: calor e peso soltam e esticam as fibras (ligações de hidrogênio nas fibras), que firmam ao esfriar; termostato; vapor. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre).
 Música: sintetizada (sem direitos).
 Roteiro
 1. O ferro deixa a roupa lisa em segundos. Parece mágica, mas é física.
@@ -14,3 +14,4 @@ Roteiro
 5. Quando o tecido esfria, as ligações voltam a firmar, e a fibra fica lisa.
 6. Um termostato desliga a resistência quando atinge a temperatura que você escolheu.
 7. O vapor ajuda, porque a água faz as fibras se soltarem com menos calor.
+8. Qual roupa é a mais difícil de passar? Comenta aqui!

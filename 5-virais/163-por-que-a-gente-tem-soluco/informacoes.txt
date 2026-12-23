@@ -1,10 +1,10 @@
 Por que a gente tem soluço?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Visual: filmagens reais de licença livre (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Soluço: contração involuntária do diafragma seguida de fechamento súbito da glote (som 'hic'); nervo frênico/vago irritado por comer rápido, bebida gasosa, riso; maioria cessa sozinha. Mídia: vídeos Pexels (licença livre) 9021809, 8676987, 6568123, 3756600.
+Fatos: Soluço: contração involuntária do diafragma seguida de fechamento súbito da glote (som 'hic'); nervo frênico/vago irritado por comer rápido, bebida gasosa, riso; maioria cessa sozinha. Diagramas desenhados sobre filmagens reais. Mídia: vídeos Pexels (licença livre).
 Música: sintetizada (sem direitos).
 Roteiro
 1. O soluço aparece do nada, faz um som estranho e demora para passar.
@@ -14,3 +14,4 @@ Roteiro
 5. Esse fecha-fecha rápido é o hic.
 6. Comer rápido, beber com gás ou rir muito pode irritar o nervo que comanda o diafragma.
 7. A maioria some sozinha em poucos minutos, e segurar a respiração um pouco costuma ajudar.
+8. Qual curiosidade do corpo você quer ver explicada? Comenta aqui!

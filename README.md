@@ -186,14 +186,14 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 160 | Como funciona a caneta esferográfica? | 0:34 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
 | 161 | O avião que quer acabar com o estrondo | 0:42 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
 | 162 | A lua com lagos de gás líquido | 0:42 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |
-| 163 | Por que a gente tem soluço? | 0:31 | [163-por-que-a-gente-tem-soluco](5-virais/163-por-que-a-gente-tem-soluco/) |
+| 163 | Por que a gente tem soluço? | 0:36 | [163-por-que-a-gente-tem-soluco](5-virais/163-por-que-a-gente-tem-soluco/) |
 | 164 | O mergulho final da sonda Cassini | 0:42 | [164-o-mergulho-final-da-cassini](5-virais/164-o-mergulho-final-da-cassini/) |
-| 165 | Como funciona o velcro? | 0:32 | [165-como-o-velcro-foi-inventado](5-virais/165-como-o-velcro-foi-inventado/) |
+| 165 | Como funciona o velcro? | 0:36 | [165-como-o-velcro-foi-inventado](5-virais/165-como-o-velcro-foi-inventado/) |
 | 166 | Como mandar internet por laser até o espaço | 0:42 | [166-como-mandar-internet-por-laser-ate-o-espaco](5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/) |
 | 167 | O primeiro passo na Lua foi ao vivo | 0:45 | [167-o-primeiro-passo-na-lua-ao-vivo](5-virais/167-o-primeiro-passo-na-lua-ao-vivo/) |
-| 168 | Como funciona a descarga do vaso? | 0:31 | [168-como-funciona-a-descarga-do-vaso](5-virais/168-como-funciona-a-descarga-do-vaso/) |
+| 168 | Como funciona a descarga do vaso? | 0:35 | [168-como-funciona-a-descarga-do-vaso](5-virais/168-como-funciona-a-descarga-do-vaso/) |
 | 169 | Como se monta um avião experimental em 1 minuto | 0:38 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |
-| 170 | Como o ferro de passar alisa a roupa? | 0:32 | [170-como-o-ferro-de-passar-alisa-a-roupa](5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/) |
+| 170 | Como o ferro de passar alisa a roupa? | 0:36 | [170-como-o-ferro-de-passar-alisa-a-roupa](5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/) |
 | 171 | Como o Perseverance pousou em Marte? | 0:42 | [171-como-o-perseverance-pousou-em-marte](5-virais/171-como-o-perseverance-pousou-em-marte/) |
 | 172 | O polvo tem 3 corações e sangue azul | 0:35 | [172-o-polvo-tem-3-coracoes-e-sangue-azul](5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/) |
 | 173 | O camaleão não muda de cor para se esconder | 0:37 | [173-o-camaleao-nao-muda-de-cor-para-se-esconder](5-virais/173-o-camaleao-nao-muda-de-cor-para-se-esconder/) |

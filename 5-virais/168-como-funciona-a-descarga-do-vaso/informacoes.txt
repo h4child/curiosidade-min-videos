@@ -1,10 +1,10 @@
 Como funciona a descarga do vaso?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Visual: filmagens reais de licença livre (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Vaso sanitário com sifão: válvula da caixa libera volume de água; o sifão enche e arrasta o conteúdo por sucção; selo hídrico impede retorno de odores; boia reabastece a caixa. Mídia: vídeos Pexels (licença livre) 5942153, 7593981, 9021809.
+Fatos: Descarga: válvula de saída na caixa, boia controla nível; vaso com sifão (tubo em U) que succiona a água; selo de água contra mau cheiro. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Você aperta um botão e vários litros de água somem no vaso. Mas como?
@@ -14,3 +14,4 @@ Roteiro
 5. A água entra com força, enche o sifão e começa a puxar o resto por sucção.
 6. Quando o ar entra, o gargarejo mostra que acabou, e a água que fica forma um selo contra o mau cheiro.
 7. A boia volta a abrir a entrada e a caixa se enche de novo.
+8. Que aparelho de casa você quer ver por dentro? Comenta aqui!

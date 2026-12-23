@@ -179,19 +179,19 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 151 | Como o espaço enxerga um incêndio? | 0:39 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
 | 152 | O robô que caçaria água na Lua | 0:45 | [152-o-robo-que-cacaria-agua-na-lua](5-virais/152-o-robo-que-cacaria-agua-na-lua/) |
 | 153 | Como funciona o código de barras? | 0:38 | [153-como-funciona-o-codigo-de-barras](5-virais/153-como-funciona-o-codigo-de-barras/) |
-| 154 | A estrela que gira 700 vezes por segundo | 0:35 | [154-a-estrela-que-gira-700-vezes-por-segundo](5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/) |
+| 154 | A estrela que gira 700 vezes por segundo | 0:39 | [154-a-estrela-que-gira-700-vezes-por-segundo](5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/) |
 | 155 | O espelho troca esquerda e direita? | 0:34 | [155-por-que-o-espelho-nao-troca-esquerda-e-direita](5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/) |
-| 156 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [156-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
+| 156 | O planeta onde venta a mais de 2.000 km/h | 0:46 | [156-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
 | 157 | Marte já teve um rio enorme | 0:40 | [157-marte-ja-teve-um-rio-enorme](5-virais/157-marte-ja-teve-um-rio-enorme/) |
 | 158 | Por que o óleo não mistura com a água? | 0:38 | [158-por-que-o-oleo-nao-mistura-com-a-agua](5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/) |
 | 159 | Como é o tempo em Marte? | 0:41 | [159-como-e-o-tempo-em-marte](5-virais/159-como-e-o-tempo-em-marte/) |
 | 160 | Como funciona a caneta esferográfica? | 0:34 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
 | 161 | O avião que quer acabar com o estrondo | 0:47 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
-| 162 | A lua com lagos de gás líquido | 0:42 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |
+| 162 | A lua com lagos de gás líquido | 0:46 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |
 | 163 | Por que a gente tem soluço? | 0:36 | [163-por-que-a-gente-tem-soluco](5-virais/163-por-que-a-gente-tem-soluco/) |
-| 164 | O mergulho final da sonda Cassini | 0:42 | [164-o-mergulho-final-da-cassini](5-virais/164-o-mergulho-final-da-cassini/) |
+| 164 | O mergulho final da sonda Cassini | 0:46 | [164-o-mergulho-final-da-cassini](5-virais/164-o-mergulho-final-da-cassini/) |
 | 165 | Como funciona o velcro? | 0:36 | [165-como-o-velcro-foi-inventado](5-virais/165-como-o-velcro-foi-inventado/) |
-| 166 | Como mandar internet por laser até o espaço | 0:42 | [166-como-mandar-internet-por-laser-ate-o-espaco](5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/) |
+| 166 | Como mandar internet por laser até o espaço | 0:45 | [166-como-mandar-internet-por-laser-ate-o-espaco](5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/) |
 | 167 | O primeiro passo na Lua foi ao vivo | 0:50 | [167-o-primeiro-passo-na-lua-ao-vivo](5-virais/167-o-primeiro-passo-na-lua-ao-vivo/) |
 | 168 | Como funciona a descarga do vaso? | 0:35 | [168-como-funciona-a-descarga-do-vaso](5-virais/168-como-funciona-a-descarga-do-vaso/) |
 | 169 | Como se monta um avião experimental em 1 minuto | 0:42 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |

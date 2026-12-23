@@ -1,10 +1,10 @@
 A estrela que gira 700 vezes por segundo
-Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:39  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Pulsares são estrelas de nêutrons em rotação (~20 km de diâmetro, 1,4 a 2 massas solares) cujos feixes de radiação varrem o espaço. Campos magnéticos de até ~10^12 G (trilhões de vezes o da Terra). O pulsar mais rápido conhecido, PSR J1748-2446ad, gira 716 vezes por segundo. NICER/SEXTANT (NASA, 2017) demonstrou navegação por pulsares. Mídia: 'Simulations Create New Insights Into Pulsars' (NASA GSFC/Fermi, 2018, domínio público; simulação baseada em Brambilla et al.).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Simulations Create New Insights Into Pulsars (NASA, id GSFC_20181010_FERMI_m13058_Pulsar4K, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: Simulations Create New Insights Into Pulsars
 Música: sintetizada (sem direitos).
 Roteiro
 1. Uma estrela de nêutrons é o que sobra quando uma estrela gigante explode, e ela gira numa velocidade absurda.
@@ -14,3 +14,4 @@ Roteiro
 5. Uma colher de chá do material dessa estrela pesaria bilhões de toneladas.
 6. O recorde é de um pulsar que dá setecentas e dezesseis voltas por segundo.
 7. Os pulsos são tão regulares que servem de relógio, e a NASA já testou usá-los como GPS no espaço.
+8. Que outro objeto do espaço você quer ver? Comenta!

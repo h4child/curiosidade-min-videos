@@ -1,10 +1,10 @@
 O robô que caçaria água na Lua
-Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: VIPER (Volatiles Investigating Polar Exploration Rover, NASA): rover do tamanho de um carrinho de golfe projetado para procurar gelo de água em regiões permanentemente sombreadas do polo sul lunar, com broca TRIDENT de ~1 m, faróis e rodas independentes. Crateras permanentemente sombreadas podem passar de -200 °C. Água lunar pode fornecer água potável, oxigênio e propelente. Mídia: 'NASA is sending a rover to hunt for water on the Moon (Raw Animations)' (NASA ARC, 2019, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA is sending a rover to hunt for water on the Moon (Raw Animations) (NASA, id ARC-20191025-AAV3232-VIPER-Animation-NASAWeb1080p, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: NASA is sending a rover to hunt for water on the Moon (Raw Animations)
 Música: sintetizada (sem direitos).
 Roteiro
 1. Existe água na Lua, escondida como gelo, e um robô chamado VIPER foi projetado para procurá-la.
@@ -13,4 +13,5 @@ Roteiro
 4. Como lá é escuro, ele usa faróis potentes e precisa escolher bem por onde anda.
 5. Cada roda se mexe de forma independente, então ele consegue se virar em terrenos difíceis.
 6. Essa água pode virar água potável, ar para respirar e até combustível para foguetes.
-7. É por isso que o polo sul da Lua é o grande alvo do programa Artemis.
+7. A NASA cancelou a missão em 2024, mas retomou o plano em 2025, e o pouso no polo sul está previsto para o fim de 2027.
+8. Você iria até a Lua? Comenta sim ou não!

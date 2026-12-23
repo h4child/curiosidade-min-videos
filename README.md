@@ -218,3 +218,4 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 
 - Narração: Chatterbox (licença MIT) com voz de referência gerada pelo Kokoro (Apache-2.0); trilha sintetizada no próprio código. Uso comercial liberado.
 - Instagram: a conta precisa ser Profissional para publicar por conector.
+| 180 | A bússola não aponta para o Polo Norte de verdade | 0:46 | [180-a-bussola-nao-aponta-para-o-norte-de-verdade](5-virais/180-a-bussola-nao-aponta-para-o-norte-de-verdade/) |

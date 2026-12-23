@@ -1,0 +1,16 @@
+180 - A bússola não aponta para o Polo Norte de verdade
+Duração: 0:46 | 1080x1920 30 fps | 3D Remotion+three.js, jogo de câmeras, voz Narrador (Antonio)
+
+Roteiro:
+A bússola não aponta para o Polo Norte de verdade, e quase ninguém percebe isso.
+Dentro da agulha existe um ímã minúsculo, que gira livre sobre um pino.
+No fundo da Terra, ferro líquido se mexe sem parar e cria um campo magnético gigante.
+As linhas desse campo saem de um polo, dão a volta no planeta e entram no outro.
+A agulha se alinha com essas linhas, e a ponta vermelha aponta para o norte magnético.
+Só que o norte magnético fica a centenas de quilômetros do geográfico, e se move todo ano.
+Esse ângulo se chama declinação, e os mapas trazem o valor para corrigir.
+Por isso um ímã ou um celular por perto pode enganar a agulha.
+Toda bússola conversa com o ferro líquido que gira dentro do planeta.
+Você já usou uma bússola de verdade? Comenta sim ou não, e segue para ver outras máquinas.
+
+Fatos/fontes: Campo magnético da Terra gerado por convecção do ferro e níquel líquidos do núcleo externo (geodínamo; USGS, NOAA/NCEI). Polo norte magnético ~86°N em 2019, a cerca de 400 km do polo geográfico, deslocando-se anualmente (NOAA World Magnetic Model). Declinação magnética = ângulo entre norte magnético e geográfico (NOAA). Ímãs e ferro perto desviam a agulha. Fonte para conferir: NOAA NCEI Geomagnetism.

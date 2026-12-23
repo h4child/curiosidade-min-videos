@@ -183,3 +183,4 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 177 A nota de dinheiro não é de papel: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/177-a-nota-de-dinheiro-nao-e-papel/video.mp4
 - 178 O OK nasceu de uma piada em 1839: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/178-o-ok-nasceu-de-uma-piada/video.mp4
 - 179 A pedra que flutua na água: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/179-a-pedra-que-flutua-na-agua/video.mp4
+- 180 A bússola não aponta para o Polo Norte de verdade: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/180-a-bussola-nao-aponta-para-o-norte-de-verdade/video.mp4

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **179 vídeos** (001 a 179).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **180 vídeos** (001 a 180).
 
-**Próximo número livre: 180.**
+**Próximo número livre: 181.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -191,3 +191,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 177 | A nota de dinheiro não é de papel | Virais | 0:31 | `5-virais/177-a-nota-de-dinheiro-nao-e-papel` | A nota de dinheiro não é de papel 💵 É feita de algodão! Papel ou tecido? Comenta o que você achava! Segue @curiosidade.min para mais curiosidades! | algodão; dobras; papel comum; na lavagem; segurança; plástico; trechos reais do Pexels; jogo de câmeras |
 | 178 | O OK nasceu de uma piada em 1839 | Virais | 0:36 | `5-virais/178-o-ok-nasceu-de-uma-piada` | O OK nasceu de uma piada em 1839 💬 Era a sigla de 'oll korrect', um erro de escrita de brincadeira. Deixa o like se você usa OK todo dia! Segue @curiosidade.min! | moda das siglas; oll korrect; só o ok sobreviveu; 1840; no mundo todo; palavra global; trechos reais do Pexels; jogo de câmeras |
 | 179 | A pedra que flutua na água | Virais | 0:34 | `5-virais/179-a-pedra-que-flutua-na-agua` | Existe pedra que flutua na água 🌋 É a pedra-pome: lava cheia de bolhas presas. Manda pra um amigo que não acreditaria nisso! Segue @curiosidade.min para mais! | lava cheia de gás; a pressão cai; bolhas presas; mais vazio; balsas de pedra; 2019; trechos reais do Pexels; jogo de câmeras |
+| 180 | A bússola não aponta para o Polo Norte de verdade | Virais | 0:46 | `5-virais/180-a-bussola-nao-aponta-para-o-norte-de-verdade` | A bússola NÃO aponta para o Polo Norte de verdade 🧭 Ela segue o campo magnético criado pelo ferro líquido no núcleo da Terra. Comenta sim ou não! Segue @curiosidade.min para ver como outras coisas funcionam. | ímã na agulha; ferro líquido do núcleo; linhas do campo; agulha alinha; dois nortes; declinação; interferência de ímãs; 3D com jogo de câmeras |

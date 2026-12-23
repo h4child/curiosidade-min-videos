@@ -1,10 +1,10 @@
 Como a Estação Espacial gera energia?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:38  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:41  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: A ISS usa grandes painéis solares com juntas rotativas que acompanham o Sol; baterias suprem a energia durante o período na sombra da Terra (órbita de ~92 min). Os painéis originais têm 20+ anos; desde 2021 são complementados por iROSA (ISS Roll-Out Solar Arrays), painéis que chegam enrolados e se desdobram, elevando a potência em ~20 a 30%. A estação produz oxigênio por eletrólise da água. Mídia: 'NASA ScienceCasts: The Power of the Station's New Solar Arrays' (NASA HQ, 2021, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA ScienceCasts: The Power of the Station's New Solar Arrays (NASA, id 313_ISS_iROSA, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: NASA ScienceCasts: The Power of the Station's New Solar Arrays
 Música: sintetizada (sem direitos).
 Roteiro
 1. A Estação Espacial é uma casa que funciona só com a luz do Sol.
@@ -15,3 +15,4 @@ Roteiro
 6. Quem instala são astronautas, durante uma caminhada espacial.
 7. Com os painéis novos, a potência da estação pode subir cerca de trinta por cento.
 8. Parte de cada volta passa na sombra da Terra, e nessa hora a estação funciona com baterias.
+9. Já imaginou morar lá? Comenta sim ou não!

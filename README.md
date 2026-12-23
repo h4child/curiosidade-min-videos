@@ -158,7 +158,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 130 | A sonda que toca o Sol sem derreter | 0:46 | [130-a-sonda-que-toca-o-sol-sem-derreter](5-virais/130-a-sonda-que-toca-o-sol-sem-derreter/) |
 | 131 | Como um helicóptero voa em Marte? | 0:44 | [131-como-um-helicoptero-voa-em-marte](5-virais/131-como-um-helicoptero-voa-em-marte/) |
 | 132 | Por que a gente arrepia? | 0:33 | [132-por-que-a-gente-arrepia](5-virais/132-por-que-a-gente-arrepia/) |
-| 133 | Como a Estação Espacial gera energia? | 0:38 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |
+| 133 | Como a Estação Espacial gera energia? | 0:41 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |
 | 134 | Como funciona o ventilador? | 0:30 | [134-como-funciona-o-ventilador](5-virais/134-como-funciona-o-ventilador/) |
 | 135 | Como nasce uma ilha nova? | 0:43 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
 | 136 | Por que a Lua fica vermelha no eclipse? | 0:42 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |

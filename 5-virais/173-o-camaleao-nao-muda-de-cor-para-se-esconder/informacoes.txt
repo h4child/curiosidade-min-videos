@@ -1,10 +1,10 @@
 O camaleão não muda de cor para se esconder
 Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado na tela; fecho com chamada de engajamento e último quadro igual ao primeiro (loop visual).
-Trechos reais: todas as 8 cenas usam vídeo real do Pexels como fundo (nenhuma cena desenhada). Jogo de câmeras variado por cena.
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: filmagens reais (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Camaleões mudam de cor ajustando o espaçamento de nanocristais de guanina nas células da pele (iridóforos); a mudança serve sobretudo à comunicação (humor, disputa, corte) e à regulação térmica, não à camuflagem. Mídia: vídeos Pexels 17408065, 3191354, 3191352, 4815477.
-Créditos de mídia: Pexels 17408065 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/17408065/); Pexels 3191354 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/3191354/); Pexels 3191352 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/3191352/); Pexels 4815477 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/4815477/)
+Fatos: Camaleões mudam de cor principalmente por sinais sociais e estado fisiológico (nanocristais de guanina nas iridóforos; Teyssier et al., 2015); termorregulação; coloração de base similar ao habitat. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre) 3191352, 35023025, 32383456.
 Música: sintetizada (sem direitos).
 Roteiro
 1. O camaleão não muda de cor para se esconder. Isso é um mito.

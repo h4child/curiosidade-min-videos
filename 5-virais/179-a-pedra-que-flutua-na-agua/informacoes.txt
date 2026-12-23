@@ -1,10 +1,10 @@
 A pedra que flutua na água
 Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado na tela; fecho com chamada de engajamento e último quadro igual ao primeiro (loop visual).
-Trechos reais: todas as 8 cenas usam vídeo real do Pexels como fundo (nenhuma cena desenhada). Jogo de câmeras variado por cena.
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: filmagens reais (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Pedra-pome é vidro vulcânico muito vesicular (alta porosidade, bolhas de gás presas) e menos densa que a água; balsas de pedra-pome surgem após erupções submarinas/costeiras (ex.: 2012 Havre; 2019 Tonga, ~150 km²). Mídia: vídeos Pexels 13302178, 13438865, 13456698, 13438864.
-Créditos de mídia: Pexels 13302178 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/13302178/); Pexels 13438865 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/13438865/); Pexels 13456698 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/13456698/); Pexels 13438864 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/13438864/)
+Fatos: Pedra-pomes: lava rica em gás que esfria rápido e fica cheia de vesículas; flutua; em 2019 uma balsa de pedra-pomes do vulcão submarino perto de Tonga cobriu mais de 100 km² no Pacífico. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre) 30401545, 9882072.
 Música: sintetizada (sem direitos).
 Roteiro
 1. Existe pedra que flutua na água, e ela nasce da lava.

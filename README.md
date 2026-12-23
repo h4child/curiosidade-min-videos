@@ -172,7 +172,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 144 | Por que o celular esquenta ao carregar? | 0:32 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
 | 145 | A explosão no Sol que mexe com a Terra | 0:34 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
 | 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |
-| 147 | Os astronautas bebem o próprio xixi reciclado | 0:38 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |
+| 147 | Os astronautas bebem o próprio xixi reciclado | 0:43 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |
 | 148 | Como é sair da Estação Espacial? | 0:40 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |
 | 149 | Como correr sem peso no espaço? | 0:36 | [149-como-correr-sem-peso-no-espaco](5-virais/149-como-correr-sem-peso-no-espaco/) |
 | 150 | Um laser mede o gelo lá do espaço | 0:36 | [150-um-laser-mede-o-gelo-do-espaco](5-virais/150-um-laser-mede-o-gelo-do-espaco/) |
@@ -186,7 +186,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 158 | Por que o óleo não mistura com a água? | 0:38 | [158-por-que-o-oleo-nao-mistura-com-a-agua](5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/) |
 | 159 | Como é o tempo em Marte? | 0:37 | [159-como-e-o-tempo-em-marte](5-virais/159-como-e-o-tempo-em-marte/) |
 | 160 | Como funciona a caneta esferográfica? | 0:34 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
-| 161 | O avião que quer acabar com o estrondo | 0:42 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
+| 161 | O avião que quer acabar com o estrondo | 0:47 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
 | 162 | A lua com lagos de gás líquido | 0:42 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |
 | 163 | Por que a gente tem soluço? | 0:36 | [163-por-que-a-gente-tem-soluco](5-virais/163-por-que-a-gente-tem-soluco/) |
 | 164 | O mergulho final da sonda Cassini | 0:42 | [164-o-mergulho-final-da-cassini](5-virais/164-o-mergulho-final-da-cassini/) |
@@ -194,7 +194,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 166 | Como mandar internet por laser até o espaço | 0:42 | [166-como-mandar-internet-por-laser-ate-o-espaco](5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/) |
 | 167 | O primeiro passo na Lua foi ao vivo | 0:45 | [167-o-primeiro-passo-na-lua-ao-vivo](5-virais/167-o-primeiro-passo-na-lua-ao-vivo/) |
 | 168 | Como funciona a descarga do vaso? | 0:35 | [168-como-funciona-a-descarga-do-vaso](5-virais/168-como-funciona-a-descarga-do-vaso/) |
-| 169 | Como se monta um avião experimental em 1 minuto | 0:38 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |
+| 169 | Como se monta um avião experimental em 1 minuto | 0:42 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |
 | 170 | Como o ferro de passar alisa a roupa? | 0:36 | [170-como-o-ferro-de-passar-alisa-a-roupa](5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/) |
 | 171 | Como o Perseverance pousou em Marte? | 0:42 | [171-como-o-perseverance-pousou-em-marte](5-virais/171-como-o-perseverance-pousou-em-marte/) |
 | 172 | O polvo tem 3 corações e sangue azul | 0:36 | [172-o-polvo-tem-3-coracoes-e-sangue-azul](5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/) |

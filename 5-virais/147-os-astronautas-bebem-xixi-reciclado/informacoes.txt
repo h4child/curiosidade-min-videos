@@ -1,10 +1,10 @@
 Os astronautas bebem o próprio xixi reciclado
-Série: Virais (reels curtos com gancho)  |  Duração: 0:38  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Sistema de Controle Ambiental e Suporte à Vida (ECLSS) da ISS: coleta urina, suor e umidade da respiração/condensado e produz água potável; em jun/2023 a NASA anunciou 98% de recuperação de água (com o processador de salmoura). Mídia: 'NASA ScienceCasts: Water Recovery on the Space Station' (NASA JSC, 2023, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA ScienceCasts: Water Recovery on the Space Station (NASA, id 318_ECLSSWaterRec, domínio público)
+Fatos: ECLSS da ISS: coleta urina, suor e umidade e produz água potável; 98% de recuperação anunciada pela NASA em jun/2023. Diagramas desenhados sobre imagens reais da NASA (domínio público). Mídia: NASA ScienceCasts: Water Recovery on the Space Station (318_ECLSSWaterRec).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Na Estação Espacial, o xixi, o suor e até a umidade da respiração viram água potável.
@@ -15,3 +15,4 @@ Roteiro
 6. Ou seja, de cada cem litros, só uns dois são perdidos.
 7. Engenheiros na Terra acompanham o sistema e ajudam a mantê-lo funcionando.
 8. Numa viagem a Marte não vai dar para pedir reposição, então reciclar assim será essencial.
+9. Qual curiosidade do espaço você quer ver explicada? Comenta aqui!

@@ -1,10 +1,10 @@
 Como se monta um avião experimental em 1 minuto
-Série: Virais (reels curtos com gancho)  |  Duração: 0:38  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: X-59 (NASA/Lockheed Martin Skunk Works, Palmdale, Califórnia): ~30 m de comprimento, motor General Electric F414 montado sobre a fuselagem para desviar o som do solo, desenhado para reduzir o estrondo sônico. Time-lapse da montagem (maio/2019 em diante) divulgado pela NASA. Mídia: 'Time-lapse of X-59 Quiet SuperSonic Technology aircraft' (NASA HQ, 2021, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Time-lapse of X-59 Quiet SuperSonic Technology aircraft (May 2019 - June 2021) (NASA, id NHQ20210803ARMD, domínio público)
+Fatos: X-59 (NASA/Lockheed Martin Skunk Works): ~30 m, motor F414 sobre a fuselagem; time-lapse da montagem divulgado pela NASA (NHQ20210803ARMD, domínio público). Diagramas desenhados sobre imagens reais.
 Música: sintetizada (sem direitos).
 Roteiro
 1. Este é um avião experimental da NASA sendo montado ao longo de uns dois anos, mostrado em um minuto.
@@ -14,3 +14,4 @@ Roteiro
 5. O motor é o F414, o mesmo de alguns caças, e fica nas costas para o som não chegar ao chão.
 6. No fim, são quase trinta metros de comprimento, e boa parte é só o nariz comprido.
 7. O resultado é um avião feito para uma coisa só: voar rápido sem fazer barulho.
+8. Qual avião ou máquina você quer ver sendo montado? Comenta aqui!

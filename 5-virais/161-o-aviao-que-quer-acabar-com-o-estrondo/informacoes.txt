@@ -1,10 +1,10 @@
 O avião que quer acabar com o estrondo
-Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:47  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: X-59 QueSST (NASA/Lockheed Martin Skunk Works): avião experimental de ~30 m, projetado para reduzir o estrondo sônico a um 'thump' de ~75 PLdB (similar a uma porta de carro). Proibição de voo supersônico sobre terra nos EUA desde 1973. Cabine sem para-brisa frontal (eXternal Vision System). Voo a Mach 1,4 (~1.500 km/h) em ~55.000 ft (~17 km). Primeiro voo: 28/10/2025. Mídia: 'NASA's X-59 Quiet Supersonic Aircraft Begins Taxi Tests B-roll' (NASA AFRC, 2025, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA’s X-59 Quiet Supersonic Aircraft Begins Taxi Tests Broll (NASA, id AFRC_2025_14531_X59_Taxi_Broll, domínio público)
+Fatos: X-59 QueSST (NASA/Lockheed Martin): redução do estrondo sônico a um 'thump'; Mach 1,4 a ~55.000 ft; primeiro voo 28/10/2025. Diagramas desenhados sobre imagens reais da NASA (AFRC_2025_14531_X59_Taxi_Broll, domínio público).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Desde mil novecentos e setenta e três, os Estados Unidos proíbem voos supersônicos sobre cidades e terra firme.
@@ -14,3 +14,4 @@ Roteiro
 5. Em vez de um estrondo, a meta é um som abafado, parecido com uma porta de carro batendo ao longe.
 6. Ele deve voar a quase mil e quinhentos quilômetros por hora, a uns dezessete quilômetros de altura.
 7. Ele voou pela primeira vez em outubro de dois mil e vinte e cinco, e a NASA planeja testar o som sobre comunidades reais.
+8. Você ouviria um avião supersônico sobre a sua cidade? Comenta sim ou não!

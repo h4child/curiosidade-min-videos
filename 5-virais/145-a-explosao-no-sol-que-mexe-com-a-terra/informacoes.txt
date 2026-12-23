@@ -1,10 +1,10 @@
 A explosão no Sol que mexe com a Terra
-Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Erupções solares liberam energia magnética (reconexão magnética) e emitem radiação que chega à Terra em ~8 min, podendo causar apagões de rádio em altas frequências; ejeções de massa coronal levam de ~1 a 3 dias e causam tempestades geomagnéticas e auroras. NASA (SDO) e NOAA (SWPC) monitoram o Sol. Mídia: 'Firework Flare' (NASA GSFC/SDO, 2014, domínio público; cores falsas).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Firework Flare (NASA, id GSFC_20140709_SDO_m11605_Firework_Flare, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: Firework Flare
 Música: sintetizada (sem direitos).
 Roteiro
 1. O Sol parece calmo, mas de vez em quando ele solta uma explosão chamada erupção solar.
@@ -14,3 +14,4 @@ Roteiro
 5. A luz da erupção chega em oito minutos e pode atrapalhar o rádio de aviões e navios.
 6. As partículas demoram horas ou dias, e podem causar auroras e danificar satélites.
 7. Por isso a NASA e a NOAA vigiam o Sol o tempo todo, para dar o alerta.
+8. Você já viu uma aurora? Comenta aqui!

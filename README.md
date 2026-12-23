@@ -170,7 +170,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 142 | Como funciona o controle remoto? | 0:32 | [142-como-funciona-o-controle-remoto](5-virais/142-como-funciona-o-controle-remoto/) |
 | 143 | O buraco na camada de ozônio está se curando? | 0:43 | [143-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
 | 144 | Por que o celular esquenta ao carregar? | 0:32 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
-| 145 | A explosão no Sol que mexe com a Terra | 0:34 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
+| 145 | A explosão no Sol que mexe com a Terra | 0:37 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
 | 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |
 | 147 | Os astronautas bebem o próprio xixi reciclado | 0:43 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |
 | 148 | Como é sair da Estação Espacial? | 0:44 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |

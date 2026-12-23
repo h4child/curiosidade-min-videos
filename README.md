@@ -168,7 +168,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 140 | A NASA pegou um pedaço de um asteroide | 0:45 | [140-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/140-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
 | 141 | A Terra à noite é um mapa de gente | 0:39 | [141-a-terra-a-noite-e-um-mapa-de-gente](5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/) |
 | 142 | Como funciona o controle remoto? | 0:32 | [142-como-funciona-o-controle-remoto](5-virais/142-como-funciona-o-controle-remoto/) |
-| 143 | O buraco na camada de ozônio está se curando? | 0:39 | [143-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
+| 143 | O buraco na camada de ozônio está se curando? | 0:43 | [143-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
 | 144 | Por que o celular esquenta ao carregar? | 0:32 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
 | 145 | A explosão no Sol que mexe com a Terra | 0:34 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
 | 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |

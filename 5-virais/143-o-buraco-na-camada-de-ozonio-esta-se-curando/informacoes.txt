@@ -1,10 +1,10 @@
 O buraco na camada de ozônio está se curando?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:39  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Buraco de ozônio antártico: perda sazonal de ozônio estratosférico na primavera austral causada por CFCs. Protocolo de Montreal (1987) eliminou progressivamente os CFCs. Avaliação científica da ONU/OMM (2022): recuperação ao nível de 1980 prevista por volta de 2066 sobre a Antártida (2040 no resto do mundo). Variação interanual ligada à temperatura estratosférica. Mídia: 'Why is the Ozone Hole Getting Smaller?' (NASA GSFC, 2014, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Why is the Ozone Hole Getting Smaller? (NASA, id GSFC_20141110_Ozone_m10182_Smaller, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: Why is the Ozone Hole Getting Smaller?
 Música: sintetizada (sem direitos).
 Roteiro
 1. Todo ano, na primavera da Antártida, o ozônio sobre o polo sul cai muito e forma o chamado buraco.
@@ -14,3 +14,4 @@ Roteiro
 5. Deu certo: o buraco parou de crescer e está diminuindo devagar.
 6. Ele ainda varia de ano para ano, e invernos mais quentes na estratosfera deixam o buraco menor.
 7. A previsão é que o ozônio sobre a Antártida volte ao nível de mil novecentos e oitenta por volta de dois mil e sessenta e seis.
+8. Qual problema ambiental você quer entender? Comenta!

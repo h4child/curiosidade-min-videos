@@ -1,10 +1,10 @@
 O planeta onde venta a mais de 2.000 km/h
-Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:46  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Netuno: ~4,5 bilhões de km do Sol (luz leva ~4 h); azul pelo metano; gigante de gelo (água, amônia, metano). Voyager 2 sobrevoou em 25/08/1989 e mediu ventos de até ~2.100 km/h; Grande Mancha Escura (tamanho da Terra) não foi vista pelo Hubble em 1994, e novas manchas surgiram. Período orbital: ~164,8 anos. Mídia: 'NASA ScienceCasts: Eye on Neptune' (NASA HQ, 2019, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): NASA ScienceCasts: Eye on Neptune (NASA, id 302_EyeOnNeptune, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: NASA ScienceCasts: Eye on Neptune
 Música: sintetizada (sem direitos).
 Roteiro
 1. Netuno é o planeta mais distante do Sol, tão longe que a luz leva mais de quatro horas para chegar lá.
@@ -15,3 +15,4 @@ Roteiro
 6. A Voyager viu uma tempestade escura do tamanho da Terra, a Grande Mancha Escura.
 7. Anos depois, o Hubble viu que ela sumiu, e outras tempestades apareceram, então Netuno muda o tempo todo.
 8. Netuno leva cento e sessenta e cinco anos terrestres para dar uma volta em torno do Sol.
+9. Qual planeta você quer conhecer? Comenta aqui!

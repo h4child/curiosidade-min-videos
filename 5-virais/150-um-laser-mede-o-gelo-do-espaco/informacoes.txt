@@ -1,10 +1,10 @@
 Um laser mede o gelo lá do espaço
-Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: ICESat-2 (NASA, lançado em 15/09/2018): altímetro laser ATLAS, 10.000 pulsos/s, mede o tempo de voo de fótons; acompanha mudanças de altura do gelo da ordem de frações de centímetro por ano; órbita ~500 km. Mídia: 'ICESat-2 Elevates Our View of Earth' (NASA GSFC, 2017, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): ICESat-2 Elevates Our View of Earth (NASA, id GSFC_20170816_ICESat2_m12663_Elevates, domínio público)
+Fatos: Fatos conferidos com a NASA. Imagens reais e animações da NASA (domínio público). Mídia: ICESat-2 Elevates Our View of Earth
 Música: sintetizada (sem direitos).
 Roteiro
 1. O satélite ICESat-2 mede a altura do gelo da Terra, lá do espaço.
@@ -15,3 +15,4 @@ Roteiro
 6. Assim dá para ver uma geleira crescer ou afundar, em frações de centímetro por ano.
 7. Ele mede também a altura do gelo que flutua no mar.
 8. Esses dados mostram quanto gelo está sumindo, e ajudam a prever a subida do nível do mar.
+9. O que você quer ver medido do espaço? Comenta!

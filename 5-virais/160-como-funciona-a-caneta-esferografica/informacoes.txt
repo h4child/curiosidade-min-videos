@@ -1,10 +1,10 @@
 Como funciona a caneta esferográfica?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:29  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Visual: filmagens reais de licença livre (Pexels) em todas as 7 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Visual: filmagens reais de licença livre (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
 Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Caneta esferográfica: esfera (~0,5–1 mm) em soquete rola e transfere tinta viscosa; tinta a óleo seca rápido; orifício de ventilação equaliza pressão. Mídia: vídeos Pexels (licença livre) 32023790, 8519334, 6918039.
+Fatos: Caneta esferográfica: esfera (~0,5–1 mm) em soquete rola e transfere tinta viscosa; tinta a óleo seca rápido; orifício de ventilação equaliza pressão. Diagramas desenhados sobre filmagens reais. Mídia: vídeos Pexels (licença livre) 32023790, 8519334, 6918039.
 Música: sintetizada (sem direitos).
 Roteiro
 1. A ponta de uma caneta esferográfica tem uma bolinha menor do que um grão de arroz.
@@ -14,3 +14,4 @@ Roteiro
 5. A tinta é grossa e seca rápido, por isso não vaza quando a caneta fica parada.
 6. Uma caneta comum pode escrever cerca de dois quilômetros de linha, segundo os fabricantes.
 7. E o furinho no corpo da caneta deixa o ar entrar, para a tinta descer.
+8. Qual objeto do dia a dia você quer ver por dentro? Comenta aqui!

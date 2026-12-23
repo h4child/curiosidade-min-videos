@@ -181,9 +181,9 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 155 | O espelho troca esquerda e direita? | 0:34 | [155-por-que-o-espelho-nao-troca-esquerda-e-direita](5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/) |
 | 156 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [156-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
 | 157 | Marte já teve um rio enorme | 0:36 | [157-marte-ja-teve-um-rio-enorme](5-virais/157-marte-ja-teve-um-rio-enorme/) |
-| 158 | Por que o óleo não mistura com a água? | 0:32 | [158-por-que-o-oleo-nao-mistura-com-a-agua](5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/) |
+| 158 | Por que o óleo não mistura com a água? | 0:38 | [158-por-que-o-oleo-nao-mistura-com-a-agua](5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/) |
 | 159 | Como é o tempo em Marte? | 0:37 | [159-como-e-o-tempo-em-marte](5-virais/159-como-e-o-tempo-em-marte/) |
-| 160 | Como funciona a caneta esferográfica? | 0:29 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
+| 160 | Como funciona a caneta esferográfica? | 0:34 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
 | 161 | O avião que quer acabar com o estrondo | 0:42 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
 | 162 | A lua com lagos de gás líquido | 0:42 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |
 | 163 | Por que a gente tem soluço? | 0:31 | [163-por-que-a-gente-tem-soluco](5-virais/163-por-que-a-gente-tem-soluco/) |

@@ -163,7 +163,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 135 | Como nasce uma ilha nova? | 0:43 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
 | 136 | Por que a Lua fica vermelha no eclipse? | 0:45 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |
 | 137 | Por que o pão cresce? | 0:30 | [137-por-que-o-pao-cresce](5-virais/137-por-que-o-pao-cresce/) |
-| 138 | Como a NASA vê a chuva do espaço? | 0:32 | [138-como-a-nasa-ve-a-chuva-do-espaco](5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/) |
+| 138 | Como a NASA vê a chuva do espaço? | 0:36 | [138-como-a-nasa-ve-a-chuva-do-espaco](5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/) |
 | 139 | Por que a clara do ovo fica branca? | 0:26 | [139-por-que-a-clara-do-ovo-fica-branca](5-virais/139-por-que-a-clara-do-ovo-fica-branca/) |
 | 140 | A NASA pegou um pedaço de um asteroide | 0:45 | [140-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/140-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
 | 141 | A Terra à noite é um mapa de gente | 0:39 | [141-a-terra-a-noite-e-um-mapa-de-gente](5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/) |

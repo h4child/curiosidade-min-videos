@@ -176,8 +176,8 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 148 | Como é sair da Estação Espacial? | 0:44 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |
 | 149 | Como correr sem peso no espaço? | 0:40 | [149-como-correr-sem-peso-no-espaco](5-virais/149-como-correr-sem-peso-no-espaco/) |
 | 150 | Um laser mede o gelo lá do espaço | 0:36 | [150-um-laser-mede-o-gelo-do-espaco](5-virais/150-um-laser-mede-o-gelo-do-espaco/) |
-| 151 | Como o espaço enxerga um incêndio? | 0:35 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
-| 152 | O robô que caçaria água na Lua | 0:36 | [152-o-robo-que-cacaria-agua-na-lua](5-virais/152-o-robo-que-cacaria-agua-na-lua/) |
+| 151 | Como o espaço enxerga um incêndio? | 0:39 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
+| 152 | O robô que caçaria água na Lua | 0:45 | [152-o-robo-que-cacaria-agua-na-lua](5-virais/152-o-robo-que-cacaria-agua-na-lua/) |
 | 153 | Como funciona o código de barras? | 0:38 | [153-como-funciona-o-codigo-de-barras](5-virais/153-como-funciona-o-codigo-de-barras/) |
 | 154 | A estrela que gira 700 vezes por segundo | 0:35 | [154-a-estrela-que-gira-700-vezes-por-segundo](5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/) |
 | 155 | O espelho troca esquerda e direita? | 0:34 | [155-por-que-o-espelho-nao-troca-esquerda-e-direita](5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/) |

@@ -1,5 +1,5 @@
 180 - A bússola não aponta para o Polo Norte de verdade
-Duração: 0:46 | 1080x1920 30 fps | 3D Remotion+three.js, jogo de câmeras, voz Narrador (Antonio)
+Duração: 0:46 | 1080x1920 30 fps | filmagem real (Pexels) com destaques rastreados + 3D onde não há como filmar (núcleo, dois nortes, interferência), jogo de câmeras, voz Narrador (Antonio)
 
 Roteiro:
 A bússola não aponta para o Polo Norte de verdade, e quase ninguém percebe isso.
@@ -15,3 +15,5 @@ Você já usou uma bússola de verdade? Comenta sim ou não, e segue para ver ou
 
 Fatos/fontes (conferidos em 23/12/2026): NOAA NCEI 'Wandering of the Geomagnetic Poles' (WMM2025: polo norte magnético a 85,76°N, cerca de 470 km do polo geográfico; desloca-se ~30-55 km por ano); NOAA NCEI 'Magnetic Declination' (declinação = ângulo entre norte magnético e verdadeiro); USGS 'How does the Earth's core generate a magnetic field?' (convecção do ferro líquido do núcleo externo gera o campo).
 Áudio: narração Antonio, música sintetizada e efeitos sonoros (whoosh nas trocas de cena, pings nos rótulos, estrondo do núcleo, clique da agulha, zumbido da interferência).
+
+Filmagens reais (licença Pexels, uso livre): 1793508 (bússola vista de cima, Miguel Á. Padriñán), 37438142 (limalha de ferro sob ímã, Nancy Zjaba), 8028798 (mãos com bússola de latão, Anastasia Shuraeva), 5417203 (mão com bússola junto ao mar, cottonbro studio). As linhas, círculos, N/S e o ângulo sobre a bússola são desenhados sobre a imagem, seguindo a ponta vermelha da agulha quadro a quadro. Não achei filmagem livre de ímã/celular desviando a agulha; essa cena e as do núcleo da Terra e dos dois nortes são animação 3D.

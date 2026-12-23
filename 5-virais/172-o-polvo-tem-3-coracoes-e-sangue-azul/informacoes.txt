@@ -1,10 +1,10 @@
 O polvo tem 3 corações e sangue azul
-Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado na tela; fecho com chamada para seguir e último quadro igual ao primeiro (loop).
-Trechos reais: todas as 8 cenas usam vídeo real da NOAA Ocean Exploration como fundo. Jogo de câmeras variado por cena.
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: filmagens reais (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: Polvos têm 3 corações (2 branquiais, 1 sistêmico) e sangue com hemocianina (cobre), azul. O coração sistêmico para durante a natação. Mídia: vídeos NOAA Ocean Exploration (Internet Archive, domínio público): ex1404-octopus1, ex1202-octopus, ex1705-octopus, ex1402-dumbo, ex2301-dive07-octopus3.
-Créditos de mídia: Octopod - NOAA Ocean Exploration (NOAA Ocean Exploration via Internet Archive, id noaa-oe-video-video-shorts-ex1705-octopus, domínio público); Octopus: September 19, 2019 - NOAA Ocean Exploration (NOAA Ocean Exploration via Internet Archive, id noaa-oe-video-video-shorts-ex1404-octopus1, domínio público); Dumbo Octopus - NOAA Ocean Exploration (NOAA Ocean Exploration via Internet Archive, id noaa-oe-video-okeanos-explorations-ex1903-logs-june28-media-ex1402-dumbo, domínio público); Perfectly Framed - NOAA Ocean Exploration (NOAA Ocean Exploration via Internet Archive, id noaa-oe-video-okeanos-explorations-express-ex2301-gallery-media-ex2301-dive07-octopus3, domínio público)
+Fatos: Polvos têm 3 corações (2 branquiais, 1 sistêmico); hemocianina com cobre; o coração sistêmico para durante a natação. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre) 34138211, 6430081, 34139293.
 Música: sintetizada (sem direitos).
 Roteiro
 1. O polvo tem três corações, e o sangue dele é azul.
@@ -14,4 +14,4 @@ Roteiro
 5. Esse sangue funciona bem no frio, por isso serve até no fundo do mar.
 6. Mas tem um detalhe: quando o polvo nada, o coração principal para de bater.
 7. Por isso ele se cansa rápido e prefere andar pelo fundo.
-8. Segue o perfil para mais curiosidades. E veja de novo: o polvo tem três corações!
+8. Segue o perfil para mais curiosidades. Qual animal você quer conhecer por dentro? Comenta aqui!

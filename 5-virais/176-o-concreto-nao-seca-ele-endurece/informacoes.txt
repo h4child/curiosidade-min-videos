@@ -1,10 +1,10 @@
 O concreto não seca, ele endurece
 Série: Virais (reels curtos com gancho)  |  Duração: 0:33  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado na tela; fecho com chamada de engajamento e último quadro igual ao primeiro (loop visual).
-Trechos reais: todas as 8 cenas usam vídeo real do Pexels como fundo (nenhuma cena desenhada). Jogo de câmeras variado por cena.
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: filmagens reais (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: O concreto endurece por hidratação do cimento (formação de silicatos de cálcio hidratados), não por secagem; endurece debaixo d'água; cura úmida evita fissuras; resistência de projeto aos 28 dias e ganho lento depois. Mídia: vídeos Pexels 4271760, 18775028, 10210999.
-Créditos de mídia: Pexels 4271760 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/4271760/); Pexels 18775028 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/18775028/); Pexels 10210999 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/10210999/)
+Fatos: Concreto: hidratação do cimento forma cristais (silicato de cálcio hidratado); cura com água evita fissuras; resistência de projeto aos 28 dias; ganho lento por anos. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre) 30836670, 39924262, 32268399, 30867886.
 Música: sintetizada (sem direitos).
 Roteiro
 1. O concreto não seca. Ele endurece por uma reação química.

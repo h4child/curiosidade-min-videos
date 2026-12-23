@@ -1,10 +1,10 @@
 O QR code funciona mesmo rasgado
 Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado na tela; fecho com chamada de engajamento e último quadro igual ao primeiro (loop visual).
-Trechos reais: todas as 8 cenas usam vídeo real do Pexels como fundo (nenhuma cena desenhada). Jogo de câmeras variado por cena.
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
+Visual: filmagens reais (Pexels) com diagramas animados desenhados sobre a imagem, em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Tema do dia a dia (série "coisas do dia a dia"), sem espaço/NASA.
 
-Fatos: QR codes usam correção de erros Reed-Solomon (1960) com níveis L (~7%), M (~15%), Q (~25%) e H (~30%) de recuperação; três padrões de localização nos cantos indicam posição e orientação. Mídia: vídeos Pexels 8830587, 7287317, 8384433, 5226464.
-Créditos de mídia: Pexels 8830587 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/8830587/); Pexels 7287317 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/7287317/); Pexels 8384433 (Pexels, licença Pexels: uso livre sem atribuição; https://www.pexels.com/video/8384433/)
+Fatos: QR code: correção de erros Reed-Solomon (nível H recupera cerca de 30%); 3 padrões de localização nos cantos; mesma família de códigos de CDs e sondas. Diagramas desenhados sobre filmagens reais. Mídia: Pexels (licença livre) 5226464.
 Música: sintetizada (sem direitos).
 Roteiro
 1. O QR code funciona mesmo rasgado. Em alguns casos, quase um terço dele pode sumir.

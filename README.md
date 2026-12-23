@@ -197,7 +197,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 169 | Como se monta um avião experimental em 1 minuto | 0:38 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |
 | 170 | Como o ferro de passar alisa a roupa? | 0:36 | [170-como-o-ferro-de-passar-alisa-a-roupa](5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/) |
 | 171 | Como o Perseverance pousou em Marte? | 0:42 | [171-como-o-perseverance-pousou-em-marte](5-virais/171-como-o-perseverance-pousou-em-marte/) |
-| 172 | O polvo tem 3 corações e sangue azul | 0:35 | [172-o-polvo-tem-3-coracoes-e-sangue-azul](5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/) |
+| 172 | O polvo tem 3 corações e sangue azul | 0:36 | [172-o-polvo-tem-3-coracoes-e-sangue-azul](5-virais/172-o-polvo-tem-3-coracoes-e-sangue-azul/) |
 | 173 | O camaleão não muda de cor para se esconder | 0:37 | [173-o-camaleao-nao-muda-de-cor-para-se-esconder](5-virais/173-o-camaleao-nao-muda-de-cor-para-se-esconder/) |
 | 174 | O arco-íris não é um arco, é um círculo | 0:34 | [174-o-arco-iris-e-um-circulo-completo](5-virais/174-o-arco-iris-e-um-circulo-completo/) |
 | 175 | O QR code funciona mesmo rasgado | 0:37 | [175-o-qr-code-funciona-mesmo-rasgado](5-virais/175-o-qr-code-funciona-mesmo-rasgado/) |

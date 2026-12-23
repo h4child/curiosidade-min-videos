@@ -1,10 +1,10 @@
 O primeiro passo na Lua foi ao vivo
-Série: Virais (reels curtos com gancho)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:50  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Apollo 11: pouso em 20/07/1969; Armstrong desceu a escada e Aldrin o seguiu ~19 min depois; atividade extraveicular de ~2h31; ~21,5 kg de amostras lunares; retrorrefletor laser deixado no Mar da Tranquilidade ainda é usado; Collins ficou em órbita no módulo de comando Columbia; amerrissagem no Pacífico em 24/07/1969. Audiência estimada em ~600 milhões. Mídia: 'Apollo 11 moonwalk montage' (NASA, 1969, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Apollo_11_moonwalk_montage_720p (NASA, id Apollo_11_moonwalk_montage_720p, domínio público)
+Fatos: Apollo 11 (20/07/1969): Armstrong e Aldrin na Lua cerca de 2h30; ~21 kg de rochas; refletor laser (retrorrefletor) ainda usado; Collins no módulo de comando; amerrissagem no Pacífico em 24/07/1969. Imagens reais da NASA (domínio público). Mídia: Apollo 11 moonwalk montage.
 Música: sintetizada (sem direitos).
 Roteiro
 1. Em vinte de julho de mil novecentos e sessenta e nove, Neil Armstrong desceu a escada do módulo lunar.
@@ -15,3 +15,4 @@ Roteiro
 6. Um deles era um espelho que ainda hoje reflete lasers da Terra para medir a distância até a Lua.
 7. Enquanto isso, Michael Collins esperava em órbita, sozinho, pilotando o módulo de comando.
 8. Três dias depois, os três astronautas voltaram em segurança e pousaram no oceano Pacífico.
+9. Você sabe onde estava a humanidade nesse dia? Comenta aqui!

@@ -173,8 +173,8 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 145 | A explosão no Sol que mexe com a Terra | 0:34 | [145-a-explosao-no-sol-que-mexe-com-a-terra](5-virais/145-a-explosao-no-sol-que-mexe-com-a-terra/) |
 | 146 | O telescópio Hubble que nasceu míope | 0:46 | [146-o-telescopio-hubble-que-nasceu-miope](5-virais/146-o-telescopio-hubble-que-nasceu-miope/) |
 | 147 | Os astronautas bebem o próprio xixi reciclado | 0:43 | [147-os-astronautas-bebem-xixi-reciclado](5-virais/147-os-astronautas-bebem-xixi-reciclado/) |
-| 148 | Como é sair da Estação Espacial? | 0:40 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |
-| 149 | Como correr sem peso no espaço? | 0:36 | [149-como-correr-sem-peso-no-espaco](5-virais/149-como-correr-sem-peso-no-espaco/) |
+| 148 | Como é sair da Estação Espacial? | 0:44 | [148-como-e-sair-da-estacao-espacial](5-virais/148-como-e-sair-da-estacao-espacial/) |
+| 149 | Como correr sem peso no espaço? | 0:40 | [149-como-correr-sem-peso-no-espaco](5-virais/149-como-correr-sem-peso-no-espaco/) |
 | 150 | Um laser mede o gelo lá do espaço | 0:36 | [150-um-laser-mede-o-gelo-do-espaco](5-virais/150-um-laser-mede-o-gelo-do-espaco/) |
 | 151 | Como o espaço enxerga um incêndio? | 0:35 | [151-como-o-espaco-ve-um-incendio](5-virais/151-como-o-espaco-ve-um-incendio/) |
 | 152 | O robô que caçaria água na Lua | 0:36 | [152-o-robo-que-cacaria-agua-na-lua](5-virais/152-o-robo-que-cacaria-agua-na-lua/) |
@@ -192,7 +192,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 164 | O mergulho final da sonda Cassini | 0:42 | [164-o-mergulho-final-da-cassini](5-virais/164-o-mergulho-final-da-cassini/) |
 | 165 | Como funciona o velcro? | 0:36 | [165-como-o-velcro-foi-inventado](5-virais/165-como-o-velcro-foi-inventado/) |
 | 166 | Como mandar internet por laser até o espaço | 0:42 | [166-como-mandar-internet-por-laser-ate-o-espaco](5-virais/166-como-mandar-internet-por-laser-ate-o-espaco/) |
-| 167 | O primeiro passo na Lua foi ao vivo | 0:45 | [167-o-primeiro-passo-na-lua-ao-vivo](5-virais/167-o-primeiro-passo-na-lua-ao-vivo/) |
+| 167 | O primeiro passo na Lua foi ao vivo | 0:50 | [167-o-primeiro-passo-na-lua-ao-vivo](5-virais/167-o-primeiro-passo-na-lua-ao-vivo/) |
 | 168 | Como funciona a descarga do vaso? | 0:35 | [168-como-funciona-a-descarga-do-vaso](5-virais/168-como-funciona-a-descarga-do-vaso/) |
 | 169 | Como se monta um avião experimental em 1 minuto | 0:42 | [169-como-se-monta-um-aviao-experimental-em-1-minuto](5-virais/169-como-se-monta-um-aviao-experimental-em-1-minuto/) |
 | 170 | Como o ferro de passar alisa a roupa? | 0:36 | [170-como-o-ferro-de-passar-alisa-a-roupa](5-virais/170-como-o-ferro-de-passar-alisa-a-roupa/) |

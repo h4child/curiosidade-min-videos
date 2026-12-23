@@ -1,10 +1,10 @@
 Como correr sem peso no espaço?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Astronautas na ISS se exercitam ~2 h/dia (esteira T2, bicicleta e dispositivo de resistência ARED, que usa cilindros a vácuo). Perda óssea em microgravidade da ordem de ~1% por mês nos ossos que sustentam peso. Mídia: 'How to Run in Microgravity' (NASA JSC, 2023, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Cómo correr en microgravedad (How to Run in Microgravity-Spanish) (NASA, id jsc2023m000211_Frank Rubio_Treadmill_Exercise_in_Space_Spanish_HighQuality_1080p_MP4, domínio público)
+Fatos: Microgravidade: perda de ~1% de massa óssea por mês; ~2 h de exercício por dia; esteira T2 com cinto e tiras; ARED (dispositivo de exercício resistivo avançado, com cilindros a vácuo). Imagens reais da NASA (domínio público). Mídia: How to Run in Microgravity (jsc2023m000211).
 Música: sintetizada (sem direitos).
 Roteiro
 1. No espaço, ninguém pesa nada, e isso faz mal para o corpo.
@@ -15,3 +15,4 @@ Roteiro
 6. Assim, cada passo faz força de verdade, e o corpo recebe o estímulo que a gravidade daria.
 7. Tem também máquina de musculação que usa vácuo no lugar de pesos.
 8. Mesmo assim, depois de meses, voltar a andar na Terra exige reabilitação.
+9. Qual esporte você quer ver no espaço? Comenta aqui!

@@ -1,10 +1,10 @@
 Como é sair da Estação Espacial?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Caminhada espacial (EVA) na ISS: altitude ~400 km, saídas de ~6-7 h, traje EMU, treino na Neutral Buoyancy Laboratory (piscina do Johnson Space Center), braço robótico Canadarm2. Primeiro módulo da ISS em 1998. Mídia: 'Spacewalk 101' (NASA JSC, 2026, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Spacewalk 101 (NASA, id jsc2026m000932_Spacewalk_101_AVAIL1080p, domínio público)
+Fatos: Caminhada espacial (EVA): ~400 km de altitude, 6 a 7 horas, cabos de segurança, treino no Neutral Buoyancy Laboratory da NASA, braço robótico Canadarm2; ISS montada desde 1998. Imagens reais da NASA (domínio público). Mídia: Spacewalk 101 (jsc2026m000932_Spacewalk_101_AVAIL1080p).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Sair da Estação Espacial é um dos trabalhos mais difíceis que existem.
@@ -15,3 +15,4 @@ Roteiro
 6. Lá embaixo tem uma réplica da estação, e mergulhadores acompanham cada movimento.
 7. No espaço, um braço robótico ajuda a carregar as peças mais pesadas.
 8. É assim que a estação é montada e consertada desde mil novecentos e noventa e oito.
+9. Você faria uma caminhada espacial? Comenta sim ou não!

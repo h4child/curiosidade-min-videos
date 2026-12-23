@@ -1,10 +1,10 @@
 A Terra à noite é um mapa de gente
-Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:39  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: 'Black Marble' (NASA/NOAA Suomi NPP, instrumento VIIRS): imagens compostas da Terra à noite, usadas para estudar urbanização, consumo de energia e recuperação após desastres (p.ex. Porto Rico após o furacão Maria, 2017). Mídia: 'Lights of Human Activity Shine in NASA's Image of Earth at Night' (NASA GSFC, 2017, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Lights of Human Activity Shine in NASA's Image of Earth at Night (NASA, id GSFC_20170412_Lights_m12573_EarthAtNight, domínio público)
+Fatos: Luzes noturnas da Terra (VIIRS, Suomi NPP): mapa global composto (2017), usado para estudar crescimento urbano e danos de desastres. Imagens reais da NASA (domínio público): Lights of Human Activity Shine in NASA's Image of Earth at Night (GSFC_20170412_Lights_m12573_EarthAtNight).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Quando o Sol se põe, as luzes da humanidade acendem, e dá para ver tudo do espaço.
@@ -14,3 +14,4 @@ Roteiro
 5. Onde há pouca luz, como em boa parte da África, quase sempre falta eletricidade, não gente.
 6. A NASA usa essas imagens para estudar o crescimento das cidades e até acompanhar desastres.
 7. Depois de um furacão, mapas de luz mostram quais bairros ficaram sem energia.
+8. Qual cidade você quer ver brilhando do espaço? Comenta aqui!

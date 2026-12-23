@@ -1,10 +1,10 @@
 Marte já teve um rio enorme
-Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 8 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Perseverance (NASA/JPL) pousou na cratera Jezero em 18/02/2021, um antigo lago (~3,5 a 3,9 bilhões de anos) com delta fluvial bem preservado; camadas e grandes blocos sugerem rios e enchentes (Science, 2022). O rover coleta amostras em tubos para possível retorno à Terra (Mars Sample Return, em planejamento). Mídia: 'Perseverance Explores the Jezero Crater Delta' (NASA JPL, 2022, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Perseverance Explores the Jezero Crater Delta (NASA, id JPL-20220906-Perseverance_Explores_Jezero_Crater_Delta_UHD, domínio público)
+Fatos: Cratera Jezero (Marte): delta fóssil de um rio que desaguava em lago há mais de 3 bilhões de anos; rochas coletadas pelo Perseverance. Imagens reais da NASA (domínio público): Perseverance Explores the Jezero Crater Delta (JPL-20220906-Perseverance_Explores_Jezero_Crater_Delta_UHD).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Hoje Marte é um deserto frio e seco, mas já teve rios e lagos.
@@ -14,3 +14,4 @@ Roteiro
 5. Blocos enormes foram arrastados por enchentes fortes, de um rio que corria a toda.
 6. O rover coleta amostras dessas rochas, que podem guardar sinais de vida antiga, se ela existiu.
 7. As amostras são guardadas em tubos para uma futura missão tentar trazê-las à Terra.
+8. Você acha que Marte já teve vida? Comenta sim ou não!

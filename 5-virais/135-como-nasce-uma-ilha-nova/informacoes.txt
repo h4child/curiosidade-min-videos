@@ -1,10 +1,10 @@
 Como nasce uma ilha nova?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:39  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Hunga Tonga-Hunga Ha'apai: erupção iniciada em dez/2014 e continuada em jan/2015 uniu duas ilhas e formou uma nova ilha em Tonga. Previa-se que durasse poucos meses; a água do mar reagiu com as cinzas e formou rocha mais resistente (tufo). Estimativa da NASA (2016): a ilha deve durar de 25 a 30 anos. Serve de análogo para vulcões marcianos. Mídia: 'The Birth of a New Island' (NASA GSFC, 2017, domínio público; imagens DigitalGlobe/Planet).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): The Birth of a New Island: Press Materials (NASA, id GSFC_20171211_Tonga_m12800_NewIsland1, domínio público)
+Fatos: Hunga Tonga-Hunga Ha'apai: ilha formada em 2014-2015 por erupção submarina; cinzas palagonitizadas endurecem; erosão acelerada; análogo para processos em Marte. Imagens reais da NASA (domínio público): The Birth of a New Island (GSFC_20171211_Tonga_m12800_NewIsland1).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Em dois mil e catorze, um vulcão submarino entrou em erupção e fez nascer uma ilha.
@@ -15,3 +15,4 @@ Roteiro
 6. Só que ela resistiu: a água do mar e o calor transformaram as cinzas em uma rocha mais dura.
 7. Mesmo assim ela encolhe, e deve durar entre vinte e cinco e trinta anos.
 8. Para a NASA ela importa porque ajuda a entender como vulcões e água formaram rochas em Marte.
+9. Qual outro fenômeno da natureza você quer ver? Comenta aqui!

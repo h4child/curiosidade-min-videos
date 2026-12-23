@@ -1,10 +1,10 @@
 Como é o tempo em Marte?
-Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920)
+Série: Virais (reels curtos com gancho)  |  Duração: 0:41  |  Formato: Reels vertical 9:16 (1080x1920)
 Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Visual: filmagens e imagens reais da NASA (domínio público) em todas as 9 cenas, com jogo de câmeras (push-in, pull-out, pans) variado por cena; legenda e rótulos na zona segura (parte de cima).
+Imagens reais das câmeras e missões da NASA, sem animações 3D.
 
-Fatos: Marte: temperatura média ~ -60 °C; pressão atmosférica ~0,6% da terrestre (≈1%), composição ~95% CO2; amplitude diária de dezenas de graus (Jezero, nov/2021: máx. ~-20 °C, mín. ~-78 °C). Perseverance usa o conjunto MEDA; InSight registrou vento e terremotos marcianos; tempestades de poeira globais ocorrem a cada alguns anos terrestres (ex.: 2018). Mídia: 'How's the Weather on Mars?' (NASA JPL, 2021, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): How’s the Weather on Mars? (NASA Mars Report) (November 15, 2021) (NASA, id JPL-20211115-MARSf-0001-Hows the Weather on Mars, domínio público)
+Fatos: Clima de Marte: temperatura média ~-60 °C, atmosfera de CO2 com ~1% da pressão da Terra; Perseverance (sensores MEDA); tempestades de poeira globais; InSight (vento e sismos). Imagens reais da NASA (domínio público): How's the Weather on Mars? NASA Mars Report (JPL-20211115-MARSf-0001).
 Música: sintetizada (sem direitos).
 Roteiro
 1. Em Marte também faz tempo, e os robôs de lá medem o clima todo dia.
@@ -15,3 +15,4 @@ Roteiro
 6. De vez em quando, uma tempestade de poeira cobre o planeta inteiro por meses.
 7. A sonda InSight, parada no chão, ouviu o vento e sentiu tremores de Marte.
 8. Entender o clima de Marte ajuda a planejar a chegada dos astronautas.
+9. Você iria morar em Marte? Comenta sim ou não!

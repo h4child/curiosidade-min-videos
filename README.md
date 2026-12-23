@@ -160,13 +160,13 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 132 | Por que a gente arrepia? | 0:33 | [132-por-que-a-gente-arrepia](5-virais/132-por-que-a-gente-arrepia/) |
 | 133 | Como a Estação Espacial gera energia? | 0:38 | [133-como-a-estacao-espacial-gera-energia](5-virais/133-como-a-estacao-espacial-gera-energia/) |
 | 134 | Como funciona o ventilador? | 0:30 | [134-como-funciona-o-ventilador](5-virais/134-como-funciona-o-ventilador/) |
-| 135 | Como nasce uma ilha nova? | 0:39 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
+| 135 | Como nasce uma ilha nova? | 0:43 | [135-como-nasce-uma-ilha-nova](5-virais/135-como-nasce-uma-ilha-nova/) |
 | 136 | Por que a Lua fica vermelha no eclipse? | 0:42 | [136-por-que-a-lua-fica-vermelha-no-eclipse](5-virais/136-por-que-a-lua-fica-vermelha-no-eclipse/) |
 | 137 | Por que o pão cresce? | 0:30 | [137-por-que-o-pao-cresce](5-virais/137-por-que-o-pao-cresce/) |
 | 138 | Como a NASA vê a chuva do espaço? | 0:32 | [138-como-a-nasa-ve-a-chuva-do-espaco](5-virais/138-como-a-nasa-ve-a-chuva-do-espaco/) |
 | 139 | Por que a clara do ovo fica branca? | 0:26 | [139-por-que-a-clara-do-ovo-fica-branca](5-virais/139-por-que-a-clara-do-ovo-fica-branca/) |
 | 140 | A NASA pegou um pedaço de um asteroide | 0:45 | [140-a-nasa-pegou-um-pedaco-de-um-asteroide](5-virais/140-a-nasa-pegou-um-pedaco-de-um-asteroide/) |
-| 141 | A Terra à noite é um mapa de gente | 0:35 | [141-a-terra-a-noite-e-um-mapa-de-gente](5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/) |
+| 141 | A Terra à noite é um mapa de gente | 0:39 | [141-a-terra-a-noite-e-um-mapa-de-gente](5-virais/141-a-terra-a-noite-e-um-mapa-de-gente/) |
 | 142 | Como funciona o controle remoto? | 0:32 | [142-como-funciona-o-controle-remoto](5-virais/142-como-funciona-o-controle-remoto/) |
 | 143 | O buraco na camada de ozônio está se curando? | 0:39 | [143-o-buraco-na-camada-de-ozonio-esta-se-curando](5-virais/143-o-buraco-na-camada-de-ozonio-esta-se-curando/) |
 | 144 | Por que o celular esquenta ao carregar? | 0:32 | [144-por-que-o-celular-esquenta-ao-carregar](5-virais/144-por-que-o-celular-esquenta-ao-carregar/) |
@@ -182,9 +182,9 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 154 | A estrela que gira 700 vezes por segundo | 0:35 | [154-a-estrela-que-gira-700-vezes-por-segundo](5-virais/154-a-estrela-que-gira-700-vezes-por-segundo/) |
 | 155 | O espelho troca esquerda e direita? | 0:34 | [155-por-que-o-espelho-nao-troca-esquerda-e-direita](5-virais/155-por-que-o-espelho-nao-troca-esquerda-e-direita/) |
 | 156 | O planeta onde venta a mais de 2.000 km/h | 0:42 | [156-o-planeta-onde-venta-a-mais-de-2000-kmh](5-virais/156-o-planeta-onde-venta-a-mais-de-2000-kmh/) |
-| 157 | Marte já teve um rio enorme | 0:36 | [157-marte-ja-teve-um-rio-enorme](5-virais/157-marte-ja-teve-um-rio-enorme/) |
+| 157 | Marte já teve um rio enorme | 0:40 | [157-marte-ja-teve-um-rio-enorme](5-virais/157-marte-ja-teve-um-rio-enorme/) |
 | 158 | Por que o óleo não mistura com a água? | 0:38 | [158-por-que-o-oleo-nao-mistura-com-a-agua](5-virais/158-por-que-o-oleo-nao-mistura-com-a-agua/) |
-| 159 | Como é o tempo em Marte? | 0:37 | [159-como-e-o-tempo-em-marte](5-virais/159-como-e-o-tempo-em-marte/) |
+| 159 | Como é o tempo em Marte? | 0:41 | [159-como-e-o-tempo-em-marte](5-virais/159-como-e-o-tempo-em-marte/) |
 | 160 | Como funciona a caneta esferográfica? | 0:34 | [160-como-funciona-a-caneta-esferografica](5-virais/160-como-funciona-a-caneta-esferografica/) |
 | 161 | O avião que quer acabar com o estrondo | 0:47 | [161-o-aviao-que-quer-acabar-com-o-estrondo](5-virais/161-o-aviao-que-quer-acabar-com-o-estrondo/) |
 | 162 | A lua com lagos de gás líquido | 0:42 | [162-a-lua-com-lagos-de-gas-liquido](5-virais/162-a-lua-com-lagos-de-gas-liquido/) |

@@ -1,0 +1,16 @@
+As abelhas dançam para dar o endereço
+Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado; legendas e rótulos na zona segura; efeitos sonoros (whoosh nas trocas, ping nos rótulos); fecho com chamada de comentário e último quadro igual ao primeiro (loop).
+Visual: padrão filmagem real + destaques desenhados sobre o objeto (círculos, setas, barras, rótulos). O oito, as setas de ângulo/Sol e as barras de duração são desenhados sobre a filmagem (ilustrativos; as abelhas do clipe não estão necessariamente dançando). Nenhuma cena 3D.
+Fatos e fontes (conferidos em 24/12/2026): Dança do balanço (waggle dance) das abelhas melíferas: o ângulo da corrida em relação à vertical indica a direção do alimento em relação ao Sol, e a duração do balanço indica a distância (regra aproximada de cerca de 1 s por km, variando entre raças e estudos). Karl von Frisch recebeu o Nobel de Fisiologia ou Medicina em 1973 por decifrar essa linguagem. Fontes: Wikipedia/University of Sussex (Dance language); NC State Extension (Honey Bee Dance Language); PeerJ 2021 (relação não linear distância-duração).
+Créditos de mídia: Pexels 6872488, Pexels 6792651, Pexels 33383887 (Pexels, licença livre).
+Música: sintetizada (sem direitos).
+Roteiro
+1. Uma abelha explica, dançando, onde fica uma flor a mais de um quilômetro.
+2. Quando acha comida, ela volta para a colmeia e dança sobre os favos, no escuro.
+3. Ela corre em linha reta balançando o corpo, e volta em círculo, formando um oito.
+4. O ângulo dessa linha, em relação à vertical, mostra a direção da flor em relação ao Sol.
+5. Já a duração do balanço indica a distância: quanto mais longo, mais longe.
+6. Como regra aproximada, um segundo de balanço vale cerca de um quilômetro.
+7. Quem decifrou isso foi o austríaco Karl von Frisch, que ganhou o Nobel em 1973.
+8. Você já viu abelhas dançando assim? Comenta sim ou não!

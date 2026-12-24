@@ -11,7 +11,7 @@ Reels verticais 9:16 (1080x1920), pt-BR, 180 vídeos em 5 temas. Cada vídeo tem
 
 `tema / NNN-título-do-vídeo / arquivos`
 
-A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 188), seja qual for o tema.
+A numeração é única e crescente (001, 002, ...) e não reinicia por tema. Todo vídeo novo pega o próximo número livre (hoje: 195), seja qual for o tema.
 
 Em cada pasta de vídeo:
 - `video.mp4`: o Reel pronto
@@ -211,7 +211,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 - **Instagram, não YouTube:** final com "curte, salva e segue @curiosidade.min" (sem "inscreva-se"); textos fora da área coberta pela interface dos Reels (~250 px de cima e ~340 px de baixo); legenda do vídeo acima disso.
 - **Mídia real antes de criar:** pesquisar na internet vídeos/fotos reais de licença livre (NASA/JPL, Pexels, Wikimedia) antes de montar; diagramas procedurais só onde não houver imagem que mostre o fato. Abrir sempre com vídeo real. Citar autores e IDs em `informacoes.txt`.
 - **Engenharia "como funciona":** mostrar também os problemas resolvidos ao longo do tempo (pílula "PROBLEMA n" / "A SOLUÇÃO" e linha do tempo na tela).
-- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 188).
+- **Pasta:** `tema/NNN-slug/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes, o que é aproximado, roteiro); atualizar a tabela deste README e o `links.md`. Número = próximo livre (hoje: 195).
 - **Entrega:** push direto na `main`, sem PR (pedido do Rodgger). Não publicar no Instagram sem ele pedir.
 - **Guia completo, passo a passo:** [GUIA_CRIAR_VIDEOS.md](GUIA_CRIAR_VIDEOS.md) (código em [ferramentas/](ferramentas/)).
 - O código-fonte dos vídeos fica no repositório privado `videos_ia` (`videos/_lib`, ver `CONTEXTO_CANAL.md` de lá).
@@ -228,3 +228,10 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 185 | A planta que fecha as folhas em 1 segundo | 0:36 | [185-a-planta-que-fecha-as-folhas-ao-toque](5-virais/185-a-planta-que-fecha-as-folhas-ao-toque/) |
 | 186 | Você não usa só 10% do cérebro | 0:36 | [186-voce-nao-usa-so-10-por-cento-do-cerebro](5-virais/186-voce-nao-usa-so-10-por-cento-do-cerebro/) |
 | 187 | A girafa tem só 7 ossos no pescoço, igual a você | 0:36 | [187-a-girafa-tem-so-7-ossos-no-pescoco](5-virais/187-a-girafa-tem-so-7-ossos-no-pescoco/) |
+| 188 | As pirâmides não foram feitas por escravos | 0:40 | [188-as-piramides-nao-foram-feitas-por-escravos](5-virais/188-as-piramides-nao-foram-feitas-por-escravos/) |
+| 189 | Há fósseis do mar no topo do Everest | 0:43 | [189-fosseis-do-fundo-do-mar-no-topo-do-everest](5-virais/189-fosseis-do-fundo-do-mar-no-topo-do-everest/) |
+| 190 | Por que a sua voz gravada parece de outra pessoa? | 0:36 | [190-por-que-sua-voz-gravada-parece-de-outra-pessoa](5-virais/190-por-que-sua-voz-gravada-parece-de-outra-pessoa/) |
+| 191 | As folhas não mudam de cor no outono | 0:37 | [191-as-folhas-nao-mudam-de-cor-no-outono](5-virais/191-as-folhas-nao-mudam-de-cor-no-outono/) |
+| 192 | Por que o fio do fone embola sozinho? | 0:37 | [192-por-que-o-fio-do-fone-embola-sozinho](5-virais/192-por-que-o-fio-do-fone-embola-sozinho/) |
+| 193 | O vombate faz cocô em cubos | 0:40 | [193-o-vombate-faz-coco-em-cubos](5-virais/193-o-vombate-faz-coco-em-cubos/) |
+| 194 | As abelhas dançam para dar o endereço | 0:37 | [194-as-abelhas-dancam-para-dar-o-endereco](5-virais/194-as-abelhas-dancam-para-dar-o-endereco/) |

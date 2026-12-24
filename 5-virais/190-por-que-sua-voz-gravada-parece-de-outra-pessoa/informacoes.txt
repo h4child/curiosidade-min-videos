@@ -1,0 +1,16 @@
+Por que a sua voz gravada parece de outra pessoa?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Gancho centralizado; legendas e rótulos na zona segura; efeitos sonoros (whoosh nas trocas, ping nos rótulos); fecho com chamada de comentário e último quadro igual ao primeiro (loop).
+Visual: padrão filmagem real + destaques desenhados sobre o objeto (círculos, setas, barras, rótulos). As setas (ar e ossos), círculos e barras de graves são desenhados sobre as filmagens; os valores das barras são ilustrativos (sem medida). Nenhuma cena 3D.
+Fatos e fontes (conferidos em 24/12/2026): Ao falar, o som chega ao ouvido pelo ar e também pelos ossos do crânio (condução óssea); a via óssea reforça as frequências graves, que o microfone não capta. Fontes: WHYY (Why do our recorded voices sound strange to us?, com pesquisador da Michigan State University); Popular Science (FYI: Why Does My Voice Sound Different When I Hear It On A Recording?); MedicalXpress (2021, estudo sobre transmissão óssea da fala).
+Créditos de mídia: Pexels 4553978, Pexels 8135170, Pexels 4553972 (Pexels, licença livre).
+Música: sintetizada (sem direitos).
+Roteiro
+1. Você ouve a sua voz por dois caminhos, e o microfone só pega um deles.
+2. O primeiro caminho é o ar: o som sai da boca e chega ao ouvido, como para qualquer pessoa.
+3. O segundo vai por dentro da cabeça: a vibração passa pelos ossos até o ouvido interno.
+4. Os ossos reforçam os sons graves, e por isso a sua voz parece mais grave e mais cheia.
+5. O microfone capta só o som que sai pelo ar, sem esse reforço.
+6. Por isso, a gravação soa mais fina e mais aguda do que você espera.
+7. E é assim que os outros sempre ouviram você: do jeito que está na gravação.
+8. Você odeia a sua voz gravada? Comenta sim ou não!

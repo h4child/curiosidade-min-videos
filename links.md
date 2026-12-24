@@ -191,3 +191,10 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 185 A planta que fecha as folhas em 1 segundo: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/185-a-planta-que-fecha-as-folhas-ao-toque/video.mp4
 - 186 Você não usa só 10% do cérebro: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/186-voce-nao-usa-so-10-por-cento-do-cerebro/video.mp4
 - 187 A girafa tem só 7 ossos no pescoço, igual a você: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/187-a-girafa-tem-so-7-ossos-no-pescoco/video.mp4
+- 188 As pirâmides não foram feitas por escravos: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/188-as-piramides-nao-foram-feitas-por-escravos/video.mp4
+- 189 Há fósseis do mar no topo do Everest: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/189-fosseis-do-fundo-do-mar-no-topo-do-everest/video.mp4
+- 190 Por que a sua voz gravada parece de outra pessoa?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/190-por-que-sua-voz-gravada-parece-de-outra-pessoa/video.mp4
+- 191 As folhas não mudam de cor no outono: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/191-as-folhas-nao-mudam-de-cor-no-outono/video.mp4
+- 192 Por que o fio do fone embola sozinho?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/192-por-que-o-fio-do-fone-embola-sozinho/video.mp4
+- 193 O vombate faz cocô em cubos: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/193-o-vombate-faz-coco-em-cubos/video.mp4
+- 194 As abelhas dançam para dar o endereço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/194-as-abelhas-dancam-para-dar-o-endereco/video.mp4

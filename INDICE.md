@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **187 vídeos** (001 a 187).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **194 vídeos** (001 a 194).
 
-**Próximo número livre: 188.**
+**Próximo número livre: 195.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -199,3 +199,10 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 185 | A planta que fecha as folhas em 1 segundo | Virais | 0:36 | `5-virais/185-a-planta-que-fecha-as-folhas-ao-toque` | A planta que fecha as folhas em 1 segundo 🌿 A dormideira muda a pressão de água em articulações da folha, sem músculo nem nervo. Qual planta você quer ver a seguir? Comenta uma palavra! | sinal elétrico; o pulvino; perde água, perde pressão; a folha dobra; para quê?; sua vez; filmagens reais (Pexels) com destaques; jogo de câmeras |
 | 186 | Você não usa só 10% do cérebro | Virais | 0:36 | `5-virais/186-voce-nao-usa-so-10-por-cento-do-cerebro` | Você usa só 10% do cérebro? Isso é mito 🧠 Exames de imagem mostram atividade em praticamente todas as regiões. Você já acreditou nesse mito? Comenta sim ou não! | ressonância; não tem área sobrando; 2% do peso, 20% da energia; órgão caro; lesão; sua vez; filmagens reais (Pexels) com destaques; jogo de câmeras |
 | 187 | A girafa tem só 7 ossos no pescoço, igual a você | Virais | 0:36 | `5-virais/187-a-girafa-tem-so-7-ossos-no-pescoco` | A girafa tem só 7 ossos no pescoço, igual a você 🦒 A diferença é que cada osso passa de 25 cm. Qual animal te surpreende mais? Comenta uma palavra! | 7 vértebras; cada uma é enorme; pescoço de 2 metros; articulações; o filhote; sua vez; filmagens reais (Pexels) com destaques; jogo de câmeras |
+| 188 | As pirâmides não foram feitas por escravos | Virais | 0:40 | `5-virais/188-as-piramides-nao-foram-feitas-por-escravos` | As pirâmides do Egito não foram feitas por escravos 🏛️ Ao lado delas havia uma cidade de operários, com padaria e cervejaria. Você achava que foram escravos? Comenta sim ou não! |
+| 189 | Há fósseis do mar no topo do Everest | Virais | 0:43 | `5-virais/189-fosseis-do-fundo-do-mar-no-topo-do-everest` | Há fósseis de bichos do fundo do mar no topo do Everest 🏔️ O ponto mais alto do mundo já foi um oceano. Qual outro fato parece impossível? Comenta uma palavra! |
+| 190 | Por que a sua voz gravada parece de outra pessoa? | Virais | 0:36 | `5-virais/190-por-que-sua-voz-gravada-parece-de-outra-pessoa` | Por que a sua voz gravada parece de outra pessoa? 🎙️ Você ouve a sua voz por dois caminhos, e o microfone só pega um. Você odeia a sua voz gravada? Comenta sim ou não! |
+| 191 | As folhas não mudam de cor no outono | Virais | 0:37 | `5-virais/191-as-folhas-nao-mudam-de-cor-no-outono` | As folhas não mudam de cor no outono 🍂 O amarelo e o laranja já estavam lá, escondidos atrás do verde. Qual é a sua cor de folha favorita? Comenta uma palavra! |
+| 192 | Por que o fio do fone embola sozinho? | Virais | 0:37 | `5-virais/192-por-que-o-fio-do-fone-embola-sozinho` | Por que o fio do fone embola sozinho? 🎧 Num teste de 2007, um fio de 3 metros deu nó em metade das vezes. Você desembola o fone todo dia? Comenta sim ou não! |
+| 193 | O vombate faz cocô em cubos | Virais | 0:40 | `5-virais/193-o-vombate-faz-coco-em-cubos` | O vombate faz até 100 cubos de cocô por dia 🟫 O formato vem do intestino, e serve para marcar território. Qual bicho esquisito você quer ver? Comenta uma palavra! |
+| 194 | As abelhas dançam para dar o endereço | Virais | 0:37 | `5-virais/194-as-abelhas-dancam-para-dar-o-endereco` | As abelhas dançam para dar o endereço 🐝 O ângulo e a duração do balanço mostram a direção e a distância da flor. Você já viu abelhas dançando assim? Comenta sim ou não! |

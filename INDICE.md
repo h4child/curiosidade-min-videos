@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **244 vídeos** (001 a 244).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **245 vídeos** (001 a 245).
 
-**Próximo número livre: 245.**
+**Próximo número livre: 246.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -256,3 +256,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 242 | Chiclete engolido não fica sete anos no estômago | Virais | 0:34 | `5-virais/242-chiclete-engolido-nao-fica-sete-anos-no-estomago` | Chiclete engolido não fica 7 anos no estômago 🫧 A base do chiclete não é digerida, mas os músculos do sistema digestivo a empurram e ela sai em poucos dias. O risco é raro e vem de engolir muito de uma vez. Você já engoliu um chiclete? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 243 | O peixe-dourado não tem memória de 3 segundos | Virais | 0:37 | `5-virais/243-o-peixe-dourado-nao-tem-memoria-de-3-segundos` | O peixe-dourado não tem memória de 3 segundos 🐟 Em 2003, na Universidade de Plymouth, peixes-dourados aprenderam a apertar uma alavanca para ganhar comida numa certa hora do dia. Outros estudos mostram memória de semanas ou meses. Você já teve um peixinho? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 244 | A Lua no horizonte não é maior | Virais | 0:41 | `5-virais/244-a-lua-no-horizonte-nao-e-maior` | A Lua perto do horizonte não é maior, é ilusão 🌕 O tamanho dela no céu é o mesmo, e até um pouco menor no horizonte, porque está um pouco mais longe. Com o braço esticado, ela cobre só metade da largura do dedo mínimo, em qualquer altura. Você já viu uma Lua gigante? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 245 | Você não precisa beber oito copos de água por regra | Virais | 0:42 | `5-virais/245-voce-nao-precisa-beber-oito-copos-de-agua-por-regra` | Você não precisa beber 8 copos de água por dia por regra 💧 A regra não tem base científica sólida: a necessidade muda com peso, clima e exercício, e cerca de 20% da água vem da comida. Para a maioria dos adultos saudáveis, a sede é um bom guia. Quantos copos você bebe por dia? Comenta um número, curte e segue o @curiosidade.min! |

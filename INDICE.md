@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **210 vídeos** (001 a 210).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **213 vídeos** (001 a 213).
 
-**Próximo número livre: 211.**
+**Próximo número livre: 214.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -222,3 +222,6 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 208 | O ralo não gira ao contrário no hemisfério sul | Virais | 0:38 | `5-virais/208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul` | O ralo gira ao contrário no hemisfério sul? Mito 🌀 O efeito Coriolis existe, mas numa pia é pequeno demais: o sentido depende da forma da pia e de como a água foi parada. Só num tanque preparado, como o de Shapiro em 1962, o efeito apareceu. Para que lado gira a sua pia? Comenta horário ou anti-horário, curte e segue o @curiosidade.min! | (ver roteiro) |
 | 209 | O contêiner baixou o custo de carregar um navio | Virais | 0:40 | `5-virais/209-o-conteiner-baixou-o-custo-de-carregar-um-navio` | Carregar um navio custava quase 6 dólares por tonelada. Com contêineres, 16 centavos 🚢 Em 26 de abril de 1956 o navio Ideal X saiu de Newark para Houston com 58 contêineres. Malcom McLean não inventou a caixa: mudou o sistema inteiro de carga. De que país veio a última coisa que você comprou? Comenta, curte e segue o @curiosidade.min! | (ver roteiro) |
 | 210 | A palavra bug não nasceu com uma mariposa | Virais | 0:36 | `5-virais/210-a-palavra-bug-nao-nasceu-com-uma-mariposa` | A palavra "bug" não nasceu com uma mariposa num computador 🦋 Em 9/9/1947 acharam uma mariposa num relé do Harvard Mark II e colaram no diário. A piada só funcionou porque Edison já usava "bug" em 1878. Você já travou por causa de um bug? Comenta sim, curte e segue o @curiosidade.min! | (ver roteiro) |
+| 211 | O vidro antigo não escorre | Virais | 0:40 | `5-virais/211-o-vidro-antigo-nao-escorre` | O vidro antigo não escorre 🪟 Janelas medievais são mais grossas embaixo por causa de como o vidro era feito: soprado, girado e cortado em discos. O fluxo calculado é de 1 nanômetro em 1 bilhão de anos. Você acreditava nessa? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 212 | Os dentes de George Washington não eram de madeira | Virais | 0:37 | `5-virais/212-os-dentes-de-washington-nao-eram-de-madeira` | Os dentes de George Washington não eram de madeira 🦷 As dentaduras dele eram de marfim, dentes humanos, de vaca e de cavalo, e metais como chumbo e latão. O marfim manchava e rachava e ficava com cara de madeira. Você já tinha ouvido falar dos dentes de madeira? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 213 | Napoleão não era baixinho | Virais | 0:35 | `5-virais/213-napoleao-nao-era-baixinho` | Napoleão não era baixinho 👑 A altura dele era 5 pés e 2 polegadas em medidas francesas, cerca de 1,69 m, acima da média da época. O mito vem das charges de James Gillray (1803). Você achava que ele era baixinho? Comenta sim ou não, curte e segue o @curiosidade.min! |

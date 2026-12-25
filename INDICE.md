@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **232 vídeos** (001 a 238).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **233 vídeos** (001 a 239).
 
-**Próximo número livre: 239.**
+**Próximo número livre: 240.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -244,3 +244,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 236 | O Everest não é o ponto mais distante do centro da Terra | Virais | 0:39 | `5-virais/236-o-everest-nao-e-o-ponto-mais-distante-do-centro-da-terra` | O Everest não é o ponto mais distante do centro da Terra 🌍 Esse título é do Chimborazo, no Equador, que fica sobre a barriga do equador e está uns 2 km mais longe do centro. O Everest segue o mais alto acima do nível do mar: 8.849 m contra 6.263 m. Qual é o seu recorde favorito do planeta? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 237 | Colombo não provou que a Terra era redonda | Virais | 0:41 | `5-virais/237-colombo-nao-provou-que-a-terra-era-redonda` | Colombo não provou que a Terra era redonda 🌎 Os gregos já sabiam disso havia quase 2.000 anos: por volta de 240 a.C., Eratóstenes calculou o tamanho da Terra pela sombra de uma vara. A discussão no tempo de Colombo era sobre o tamanho, e ele errou para menos. Qual mito de escola te enganou? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 238 | Açúcar não deixa criança agitada | Virais | 0:35 | `5-virais/238-acucar-nao-deixa-crianca-agitada` | Açúcar não deixa criança agitada 🍬 Estudos controlados não acharam efeito no comportamento. Num experimento de 1994, mães acharam os filhos mais agitados só por ouvirem que eles tinham tomado açúcar, mas era adoçante. Em excesso, o açúcar faz mal para os dentes e para a saúde. Você achava que o açúcar agitava? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 239 | O verão não vem de a Terra estar mais perto do Sol | Virais | 0:37 | `5-virais/239-o-verao-nao-vem-de-a-terra-estar-mais-perto-do-sol` | O verão não existe porque a Terra está mais perto do Sol ☀️ Em janeiro, verão no Brasil, a Terra está no ponto mais próximo do Sol; em julho está uns 5 milhões de km mais longe. A causa das estações é a inclinação do eixo, de 23,5 graus. Qual é a sua estação favorita? Comenta uma palavra, curte e segue o @curiosidade.min! |

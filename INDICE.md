@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **245 vídeos** (001 a 245).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **246 vídeos** (001 a 246).
 
-**Próximo número livre: 246.**
+**Próximo número livre: 247.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -257,3 +257,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 243 | O peixe-dourado não tem memória de 3 segundos | Virais | 0:37 | `5-virais/243-o-peixe-dourado-nao-tem-memoria-de-3-segundos` | O peixe-dourado não tem memória de 3 segundos 🐟 Em 2003, na Universidade de Plymouth, peixes-dourados aprenderam a apertar uma alavanca para ganhar comida numa certa hora do dia. Outros estudos mostram memória de semanas ou meses. Você já teve um peixinho? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 244 | A Lua no horizonte não é maior | Virais | 0:41 | `5-virais/244-a-lua-no-horizonte-nao-e-maior` | A Lua perto do horizonte não é maior, é ilusão 🌕 O tamanho dela no céu é o mesmo, e até um pouco menor no horizonte, porque está um pouco mais longe. Com o braço esticado, ela cobre só metade da largura do dedo mínimo, em qualquer altura. Você já viu uma Lua gigante? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 245 | Você não precisa beber oito copos de água por regra | Virais | 0:42 | `5-virais/245-voce-nao-precisa-beber-oito-copos-de-agua-por-regra` | Você não precisa beber 8 copos de água por dia por regra 💧 A regra não tem base científica sólida: a necessidade muda com peso, clima e exercício, e cerca de 20% da água vem da comida. Para a maioria dos adultos saudáveis, a sede é um bom guia. Quantos copos você bebe por dia? Comenta um número, curte e segue o @curiosidade.min! |
+| 246 | O Mauna Kea é mais alto que o Everest, do pé ao topo | Virais | 0:36 | `5-virais/246-o-mauna-kea-e-mais-alto-que-o-everest-do-pe-ao-topo` | O Everest não é a montanha mais alta do mundo, do pé ao topo 🌋 O Mauna Kea, no Havaí, tem mais de 10.000 m da base no fundo do mar até o cume, mas só uns 4.200 m ficam acima da água. O Everest é o mais alto acima do nível do mar, com 8.849 m. Qual montanha você quer ver? Comenta uma palavra, curte e segue o @curiosidade.min! |

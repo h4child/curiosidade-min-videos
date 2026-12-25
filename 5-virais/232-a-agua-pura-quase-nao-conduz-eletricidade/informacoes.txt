@@ -1,0 +1,14 @@
+A água pura quase não conduz eletricidade
+Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): A água pura (destilada ou deionizada) tem condutividade muito baixa, de cerca de 0,05 microsiemens por centímetro; a condutividade da água comum vem de íons dissolvidos (USGS Water Science School; Britannica). O DR (dispositivo diferencial residual) é exigido em áreas molhadas pela norma brasileira NBR 5410.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. A água pura quase não conduz eletricidade.
+2. Quem conduz são os sais e minerais dissolvidos nela, que viram partículas com carga, os íons.
+3. A água destilada tem tão poucos íons que é um péssimo condutor.
+4. Mas a água da torneira, da chuva, do mar e do seu corpo tem sais, e conduz bem.
+5. Por isso, nunca mexa em aparelho ligado perto da água, nem use o secador de cabelo no banho.
+6. O DR, um dispositivo que existe no quadro de luz, desliga o circuito quando detecta uma fuga de corrente.
+7. Você tem DR na sua casa? Comenta sim ou não, curte e segue o curiosidade.min.

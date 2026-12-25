@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **223 vídeos** (001 a 231).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **224 vídeos** (001 a 232).
 
-**Próximo número livre: 232.**
+**Próximo número livre: 233.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -235,3 +235,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 218 | O avestruz não enterra a cabeça na areia | Virais | 0:33 | `5-virais/218-o-avestruz-nao-enterra-a-cabeca-na-areia` | O avestruz não enterra a cabeça na areia 🐦 Eles cavam buracos rasos para os ovos e enfiam o bico lá dentro para virá-los. Com perigo, correm a mais de 60 km/h ou deitam o pescoço no chão. Você acreditava nisso? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 230 | O sangue nas veias não é azul | Virais | 0:35 | `5-virais/230-o-sangue-nas-veias-nao-e-azul` | O sangue nas suas veias não é azul 🩸 Ele é sempre vermelho; sem oxigênio, só fica mais escuro. As veias parecem azuis por causa de como a luz atravessa a pele: o vermelho é absorvido e o azul volta mais para os olhos. Você achava que o sangue era azul? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 231 | A corcova do camelo não guarda água | Virais | 0:37 | `5-virais/231-a-corcova-do-camelo-nao-guarda-agua` | A corcova do camelo não guarda água 🐪 Ela guarda gordura, que vira energia quando falta comida. O camelo aguenta o deserto porque perde pouca água e, quando encontra, bebe uns 100 litros em poucos minutos. Você achava que era um tanque de água? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 232 | A água pura quase não conduz eletricidade | Virais | 0:34 | `5-virais/232-a-agua-pura-quase-nao-conduz-eletricidade` | A água pura quase não conduz eletricidade ⚡💧 Quem conduz são os sais e minerais dissolvidos, os íons. A água da torneira, da chuva e do mar conduz bem, por isso nunca mexa em aparelho ligado perto dela. O DR desliga o circuito quando há fuga de corrente. Você tem DR na sua casa? Comenta sim ou não, curte e segue o @curiosidade.min! |

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **252 vídeos** (001 a 252).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **252 vídeos** (001 a 254).
 
-**Próximo número livre: 253.**
+**Próximo número livre: 255.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -262,5 +262,5 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 248 | Por que há pedras entre os trilhos do trem | Virais | 0:37 | `5-virais/248-por-que-ha-pedras-entre-os-trilhos-do-trem` | Um vagão de carga chega a 130 toneladas e anda sobre pedras soltas 🚆 As pedras britadas, o lastro, espalham o peso dos dormentes no solo, travam a linha, deixam a chuva escorrer e seguram o mato. Qual transporte você mais usa? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 249 | Os inuítes não têm 100 palavras para neve | Virais | 0:42 | `5-virais/249-os-inuites-nao-tem-100-palavras-para-neve` | Cem palavras para neve? Esse número é um mito ❄️ Em 1911 Franz Boas citou quatro raízes. O número foi crescendo até 200, e em 1991 Geoffrey Pullum chamou isso de farsa. As línguas inuítes têm cerca de uma dúzia de palavras básicas para neve e criam outras com sufixos. Qual palavra de outra língua você mais gosta? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 250 | O cérebro não sente dor | Virais | 0:42 | `5-virais/250-o-cerebro-nao-sente-dor` | O cérebro tem 86 bilhões de neurônios, mas o tecido dele não sente dor 🧠 Por isso cirurgiões operam com o paciente acordado. A dor de cabeça vem das meninges, dos vasos, dos músculos e dos nervos ao redor. Dor forte e repentina pede médico. Você já teve dor de cabeça hoje? Comenta sim ou não, curte e segue o @curiosidade.min! |
-| 251 | O terremoto que destruiu Lisboa em 1755 | Virais | 0:49 | `5-virais/251-o-terremoto-que-destruiu-lisboa` | Uma manhã de feriado terminou na maior tragédia de Lisboa 🌊 Em 1º de novembro de 1755, um terremoto, um tsunami e incêndios destruíram boa parte de Lisboa; as estimativas de mortos vão de 10 mil a 100 mil. Qual desastre da história mais te impressiona? Comenta uma palavra, curte e segue o @curiosidade.min! |
-| 252 | A frase que derrubou o Muro de Berlim | Virais | 0:44 | `5-virais/252-a-frase-que-derrubou-o-muro-de-berlim` | Uma resposta atrapalhada numa entrevista derrubou o Muro de Berlim 🧱 Em 9 de novembro de 1989, um porta-voz da Alemanha Oriental disse que novas regras de viagem valiam imediatamente, sem a decisão estar pronta; a multidão foi à fronteira e os guardas abriram os portões. Qual momento da história você queria ter visto? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 253 | Apollo 13: o salvamento improvisado | Virais | 0:47 | `5-virais/253-apollo-13-o-salvamento-improvisado` | Eles iam à Lua, mas voltaram graças a um adaptador de fita e capa de manual 🚀 Na Apollo 13, em abril de 1970, um tanque de oxigênio explodiu a caminho da Lua; engenheiros improvisaram um adaptador para os filtros de CO₂ e os três astronautas voltaram vivos. Qual solução improvisada mais te impressiona? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 254 | Titanic: botes para menos da metade | Virais | 0:42 | `5-virais/254-titanic-botes-para-menos-da-metade` | O Titanic tinha botes para menos da metade das pessoas ⚓ O navio bateu num iceberg em 14 de abril de 1912 e afundou em menos de três horas; mais de 1.500 pessoas morreram e cerca de 700 foram salvas pelo Carpathia. Qual história do mar você mais quer conhecer? Comenta uma palavra, curte e segue o @curiosidade.min! |

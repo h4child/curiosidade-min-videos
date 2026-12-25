@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **242 vídeos** (001 a 242).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **243 vídeos** (001 a 243).
 
-**Próximo número livre: 243.**
+**Próximo número livre: 244.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -254,3 +254,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 227 | A Lua está se afastando da Terra | Virais | 0:42 | `5-virais/227-a-lua-esta-se-afastando-da-terra` | A Lua está se afastando da Terra 🌙 Cerca de 3,8 cm por ano, quase a velocidade com que as unhas crescem. Cientistas medem com lasers, usando espelhos deixados pelas missões Apollo, e a causa são as marés. Você sabia que a Lua está indo embora? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 234 | Por que o pneu é preto | Virais | 0:32 | `5-virais/234-por-que-o-pneu-e-preto` | O pneu é preto por um motivo, e não é a cor da borracha 🛞 A borracha natural é clara. O negro de fumo, um pó de carbono, deixa o pneu muito mais resistente ao desgaste, protege do sol e ajuda a espalhar o calor. Você sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 242 | Chiclete engolido não fica sete anos no estômago | Virais | 0:34 | `5-virais/242-chiclete-engolido-nao-fica-sete-anos-no-estomago` | Chiclete engolido não fica 7 anos no estômago 🫧 A base do chiclete não é digerida, mas os músculos do sistema digestivo a empurram e ela sai em poucos dias. O risco é raro e vem de engolir muito de uma vez. Você já engoliu um chiclete? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 243 | O peixe-dourado não tem memória de 3 segundos | Virais | 0:37 | `5-virais/243-o-peixe-dourado-nao-tem-memoria-de-3-segundos` | O peixe-dourado não tem memória de 3 segundos 🐟 Em 2003, na Universidade de Plymouth, peixes-dourados aprenderam a apertar uma alavanca para ganhar comida numa certa hora do dia. Outros estudos mostram memória de semanas ou meses. Você já teve um peixinho? Comenta sim ou não, curte e segue o @curiosidade.min! |

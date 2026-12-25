@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **237 vídeos** (001 a 225).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **238 vídeos** (001 a 240).
 
-**Próximo número livre: 240.**
+**Próximo número livre: 241.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -249,3 +249,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 223 | A banana é uma baga, o morango não | Virais | 0:34 | `5-virais/223-a-banana-e-uma-baga-o-morango-nao` | A banana é uma baga, mas o morango não é 🍌🍓 Baga vem de um só ovário e tem sementes na polpa. O morango é um fruto acessório: a parte vermelha vem do receptáculo da flor, e os frutos de verdade são os aquênios. Você sabia dessa? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 224 | Você tem um ponto cego e nunca percebeu | Virais | 0:34 | `5-virais/224-voce-tem-um-ponto-cego-e-nunca-percebeu` | Você tem um ponto cego em cada olho 👁️ Onde o nervo óptico sai da retina não há células sensíveis à luz. O cérebro preenche a falha e o outro olho a cobre. Teste: tampe um olho, olhe o X e afaste a tela. Você conseguiu ver o ponto sumir? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 225 | O raio é mais quente que o Sol | Virais | 0:31 | `5-virais/225-o-raio-e-mais-quente-que-o-sol` | Um raio é mais quente que a superfície do Sol ⚡ O canal do raio chega a cerca de 30.000 °C, contra uns 5.500 °C da superfície solar. O ar aquecido se expande de repente: a onda de choque é o trovão. Você sabia dessa? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 240 | Estrela cadente não é estrela | Virais | 0:31 | `5-virais/240-estrela-cadente-nao-e-estrela` | Estrela cadente não é estrela 🌠 É um pedacinho de rocha ou poeira, do tamanho de um grão de areia a uma pedrinha, que entra na atmosfera a mais de 10 km/s. O ar à frente esquenta e a rocha vira um rastro de luz a uns 100 km de altura. Você já fez um pedido? Comenta sim ou não, curte e segue o @curiosidade.min! |

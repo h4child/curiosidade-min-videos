@@ -1,0 +1,15 @@
+Martelo e pena caem juntos na Lua
+Série: Virais (reels curtos com gancho)  |  Duração: 0:33  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): Em 2 de agosto de 1971, no fim da terceira caminhada lunar da Apollo 15, o comandante David Scott soltou um martelo geológico de alumínio (1,32 kg) e uma pena de falcão, de cerca de 1,6 m de altura; os dois atingiram o solo ao mesmo tempo (NASA, Apollo 15 Preliminary Science Report, SP-289; NASA NSSDCA; NASA, "50 Years Ago: Apollo 15 on the Moon"). Na Terra, o ar segura a pena. Ilustração: o cenário 3D é de deserto e não mostra a superfície lunar real. Fontes: NASA; NSSDCA; New York Times, 3/8/1971.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. Se você soltar um martelo e uma pena ao mesmo tempo, qual chega primeiro?
+2. Aqui na Terra é o martelo, porque o ar segura a pena.
+3. Mas em mil novecentos e setenta e um, na Lua, o astronauta David Scott fez o teste.
+4. Ele soltou um martelo e uma pena de falcão ao mesmo tempo.
+5. Sem ar, os dois caíram juntos e bateram no chão no mesmo instante.
+6. A gravidade acelera todo objeto do mesmo jeito, seja leve ou pesado.
+7. O físico Galileu já dizia isso há quase quatrocentos anos.
+8. Você já sabia disso? Comenta sim ou não, curte e segue o curiosidade.min.

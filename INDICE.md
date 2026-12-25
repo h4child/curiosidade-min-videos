@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **241 vídeos** (001 a 234).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **242 vídeos** (001 a 242).
 
-**Próximo número livre: 242.**
+**Próximo número livre: 243.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -253,3 +253,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 241 | No topo do Everest a água ferve a 70 graus | Virais | 0:40 | `5-virais/241-no-topo-do-everest-a-agua-ferve-a-70-graus` | No topo do Everest, a água ferve a uns 70 °C, e não a 100 🏔️ A água ferve quando a pressão do vapor iguala a do ar, e lá em cima o ar tem cerca de um terço da pressão do nível do mar. Por isso alpinistas usam panela de pressão. Você já cozinhou em um lugar bem alto? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 227 | A Lua está se afastando da Terra | Virais | 0:42 | `5-virais/227-a-lua-esta-se-afastando-da-terra` | A Lua está se afastando da Terra 🌙 Cerca de 3,8 cm por ano, quase a velocidade com que as unhas crescem. Cientistas medem com lasers, usando espelhos deixados pelas missões Apollo, e a causa são as marés. Você sabia que a Lua está indo embora? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 234 | Por que o pneu é preto | Virais | 0:32 | `5-virais/234-por-que-o-pneu-e-preto` | O pneu é preto por um motivo, e não é a cor da borracha 🛞 A borracha natural é clara. O negro de fumo, um pó de carbono, deixa o pneu muito mais resistente ao desgaste, protege do sol e ajuda a espalhar o calor. Você sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 242 | Chiclete engolido não fica sete anos no estômago | Virais | 0:34 | `5-virais/242-chiclete-engolido-nao-fica-sete-anos-no-estomago` | Chiclete engolido não fica 7 anos no estômago 🫧 A base do chiclete não é digerida, mas os músculos do sistema digestivo a empurram e ela sai em poucos dias. O risco é raro e vem de engolir muito de uma vez. Você já engoliu um chiclete? Comenta sim ou não, curte e segue o @curiosidade.min! |

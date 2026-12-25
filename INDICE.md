@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **246 vídeos** (001 a 246).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **250 vídeos** (001 a 250).
 
-**Próximo número livre: 247.**
+**Próximo número livre: 251.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -258,3 +258,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 244 | A Lua no horizonte não é maior | Virais | 0:41 | `5-virais/244-a-lua-no-horizonte-nao-e-maior` | A Lua perto do horizonte não é maior, é ilusão 🌕 O tamanho dela no céu é o mesmo, e até um pouco menor no horizonte, porque está um pouco mais longe. Com o braço esticado, ela cobre só metade da largura do dedo mínimo, em qualquer altura. Você já viu uma Lua gigante? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 245 | Você não precisa beber oito copos de água por regra | Virais | 0:42 | `5-virais/245-voce-nao-precisa-beber-oito-copos-de-agua-por-regra` | Você não precisa beber 8 copos de água por dia por regra 💧 A regra não tem base científica sólida: a necessidade muda com peso, clima e exercício, e cerca de 20% da água vem da comida. Para a maioria dos adultos saudáveis, a sede é um bom guia. Quantos copos você bebe por dia? Comenta um número, curte e segue o @curiosidade.min! |
 | 246 | O Mauna Kea é mais alto que o Everest, do pé ao topo | Virais | 0:36 | `5-virais/246-o-mauna-kea-e-mais-alto-que-o-everest-do-pe-ao-topo` | O Everest não é a montanha mais alta do mundo, do pé ao topo 🌋 O Mauna Kea, no Havaí, tem mais de 10.000 m da base no fundo do mar até o cume, mas só uns 4.200 m ficam acima da água. O Everest é o mais alto acima do nível do mar, com 8.849 m. Qual montanha você quer ver? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 247 | A Cidade do México afunda até 50 cm por ano | Virais | 0:40 | `5-virais/247-a-cidade-do-mexico-afunda-50-cm-por-ano` | A Cidade do México afunda até 50 centímetros por ano 🏙️ A capital foi construída sobre o antigo lago Texcoco. A argila do fundo se compacta quando a água subterrânea é bombeada, e o chão desce. Em alguns pontos, a NASA viu mais de 2 cm por mês. Você moraria numa cidade que afunda? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 248 | Por que há pedras entre os trilhos do trem | Virais | 0:37 | `5-virais/248-por-que-ha-pedras-entre-os-trilhos-do-trem` | Um vagão de carga chega a 130 toneladas e anda sobre pedras soltas 🚆 As pedras britadas, o lastro, espalham o peso dos dormentes no solo, travam a linha, deixam a chuva escorrer e seguram o mato. Qual transporte você mais usa? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 249 | Os inuítes não têm 100 palavras para neve | Virais | 0:42 | `5-virais/249-os-inuites-nao-tem-100-palavras-para-neve` | Cem palavras para neve? Esse número é um mito ❄️ Em 1911 Franz Boas citou quatro raízes. O número foi crescendo até 200, e em 1991 Geoffrey Pullum chamou isso de farsa. As línguas inuítes têm cerca de uma dúzia de palavras básicas para neve e criam outras com sufixos. Qual palavra de outra língua você mais gosta? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 250 | O cérebro não sente dor | Virais | 0:42 | `5-virais/250-o-cerebro-nao-sente-dor` | O cérebro tem 86 bilhões de neurônios, mas o tecido dele não sente dor 🧠 Por isso cirurgiões operam com o paciente acordado. A dor de cabeça vem das meninges, dos vasos, dos músculos e dos nervos ao redor. Dor forte e repentina pede médico. Você já teve dor de cabeça hoje? Comenta sim ou não, curte e segue o @curiosidade.min! |

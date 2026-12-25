@@ -1,0 +1,15 @@
+O cérebro não sente dor
+Série: Virais (reels curtos com gancho)  |  Área: cérebro  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): O parênquima cerebral não tem nociceptores; a dor de cabeça vem de meninges, vasos, músculos e nervos (StatPearls, Acute Headache, NCBI, 2023; BrainFacts/SfN, 2021). Craniotomia com paciente acordado é possível por isso (StatPearls, Anesthesia for Awake Craniotomy, 2025). Em 2018 o estudo de Brain (Oxford) viu que dura-máter e alguns vasos pequenos e pia-máter são sensíveis à dor, o que reforça a origem da cefaleia fora do tecido neural. Meninges e nervo trigêmeo na enxaqueca (Annual Review of Neuroscience, 2023). 86,1 ± 8,1 bilhões de neurônios (Azevedo et al., Journal of Comparative Neurology, 2009; estimativa discutida em Brain, 2025).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. O cérebro tem 86 bilhões de neurônios, mas o tecido dele não sente dor.
+2. Por isso cirurgiões operam com o paciente acordado, conversando e até tocando violino.
+3. Eles anestesiam o couro cabeludo e o crânio, mas o tecido cerebral não tem receptores de dor.
+4. Então por que a cabeça dói? A dor vem de estruturas ao redor: meninges, vasos, músculos e nervos do rosto e do pescoço.
+5. Na enxaqueca, o foco está nas meninges, as membranas que envolvem o cérebro.
+6. Mas o cérebro não é insensível: é ele que interpreta os sinais e cria a sensação de dor.
+7. E uma dor de cabeça forte e repentina merece atenção médica.
+8. Você já teve dor de cabeça hoje? Comenta sim ou não, curte e segue o curiosidade.min.

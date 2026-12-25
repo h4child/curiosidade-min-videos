@@ -251,3 +251,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 208 | O ralo não gira ao contrário no hemisfério sul | 0:38 | [208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul](5-virais/208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul/) |
 | 209 | O contêiner baixou o custo de carregar um navio | 0:40 | [209-o-conteiner-baixou-o-custo-de-carregar-um-navio](5-virais/209-o-conteiner-baixou-o-custo-de-carregar-um-navio/) |
 | 210 | A palavra bug não nasceu com uma mariposa | 0:36 | [210-a-palavra-bug-nao-nasceu-com-uma-mariposa](5-virais/210-a-palavra-bug-nao-nasceu-com-uma-mariposa/) |
+| 247 | A Cidade do México afunda até 50 cm por ano | 0:40 | [247-a-cidade-do-mexico-afunda-50-cm-por-ano](5-virais/247-a-cidade-do-mexico-afunda-50-cm-por-ano/) |
+| 248 | Por que há pedras entre os trilhos do trem | 0:37 | [248-por-que-ha-pedras-entre-os-trilhos-do-trem](5-virais/248-por-que-ha-pedras-entre-os-trilhos-do-trem/) |
+| 249 | Os inuítes não têm 100 palavras para neve | 0:42 | [249-os-inuites-nao-tem-100-palavras-para-neve](5-virais/249-os-inuites-nao-tem-100-palavras-para-neve/) |
+| 250 | O cérebro não sente dor | 0:42 | [250-o-cerebro-nao-sente-dor](5-virais/250-o-cerebro-nao-sente-dor/) |

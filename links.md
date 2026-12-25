@@ -214,3 +214,7 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 208 O ralo não gira ao contrário no hemisfério sul: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul/video.mp4
 - 209 O contêiner baixou o custo de carregar um navio: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/209-o-conteiner-baixou-o-custo-de-carregar-um-navio/video.mp4
 - 210 A palavra bug não nasceu com uma mariposa: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/210-a-palavra-bug-nao-nasceu-com-uma-mariposa/video.mp4
+- 247 A Cidade do México afunda até 50 cm por ano: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/247-a-cidade-do-mexico-afunda-50-cm-por-ano/video.mp4
+- 248 Por que há pedras entre os trilhos do trem: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/248-por-que-ha-pedras-entre-os-trilhos-do-trem/video.mp4
+- 249 Os inuítes não têm 100 palavras para neve: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/249-os-inuites-nao-tem-100-palavras-para-neve/video.mp4
+- 250 O cérebro não sente dor: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/250-o-cerebro-nao-sente-dor/video.mp4

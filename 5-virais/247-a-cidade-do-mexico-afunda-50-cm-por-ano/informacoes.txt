@@ -1,0 +1,15 @@
+A Cidade do México afunda até 50 cm por ano
+Série: Virais (reels curtos com gancho)  |  Área: cidades  |  Duração: 0:40  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): Chaussard et al. 2021 (Journal of Geophysical Research: Solid Earth) integram 115 anos de nivelamento, InSAR e GPS: subsidência máxima observada de 50 cm/ano, quase totalmente irreversível, por compactação do antigo leito do lago Texcoco após a extração de água subterrânea (Eos, 2021). NASA JPL (29/04/2026, missão NISAR): áreas afundando mais de 2 cm por mês, por bombeamento de água e peso da cidade; nos anos 1990 e 2000 partes afundavam cerca de 35 cm/ano e danificavam o metrô. Khorrami et al. 2023 (Geophysical Research Letters): bombeamento é o principal fator.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. A Cidade do México afunda até 50 centímetros por ano.
+2. Ela foi construída sobre o antigo lago Texcoco, onde ficava a capital asteca, Tenochtitlán.
+3. O lago secou, e a cidade cresceu sobre uma argila mole, cheia de água.
+4. Hoje milhões de pessoas bebem de poços que bombeiam a água de baixo dela.
+5. Quando a água sai, a argila se compacta, como uma esponja espremida, e o chão desce.
+6. Estudos com satélites mostram que isso quase não volta, e a NASA já viu pontos afundando mais de 2 centímetros por mês.
+7. O resultado são ruas rachadas, prédios inclinados e danos até no metrô.
+8. Você moraria numa cidade que afunda? Comenta sim ou não, curte e segue o curiosidade.min.

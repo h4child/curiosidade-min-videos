@@ -1,0 +1,14 @@
+Por que o apito do trem muda de som?
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiros explicativos no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): Efeito Doppler descrito por Christian Doppler em 1842; Buys Ballot o testou em 3 de junho de 1845 entre Utrecht e Maarssen, com músicos tocando trompa numa plataforma de trem e observadores ao longo da linha (KNMI; Utrechtse muurformules). A 100 km/h (27,8 m/s) e som a 343 m/s, a razão entre as frequências ouvidas na aproximação e no afastamento é (343+27,8)/(343-27,8) ≈ 1,18, quase 3 semitons (cálculo). As ondas e a locomotiva da animação são ilustrativas, com velocidades fora de escala.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. Por que o apito do trem muda de som quando ele passa por você?
+2. O apito continua o mesmo: quem muda é o som que chega aos seus ouvidos.
+3. Quando o trem se aproxima, as ondas chegam apertadas, e o som fica mais agudo.
+4. Depois que ele passa, as ondas se esticam, e o som fica mais grave.
+5. A cem quilômetros por hora, a diferença é de quase três teclas do piano.
+6. O físico Christian Doppler explicou isso em mil oitocentos e quarenta e dois, e em mil oitocentos e quarenta e cinco um holandês provou, com músicos num trem aberto.
+7. Você já reparou nisso? Conta nos comentários, curte e segue o curiosidade.min.

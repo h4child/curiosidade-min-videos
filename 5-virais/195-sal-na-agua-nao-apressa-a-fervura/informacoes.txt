@@ -1,0 +1,14 @@
+Sal na água não apressa a fervura
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiros explicativos no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): Elevação ebulioscópica: ΔT = i · Kb · m, com Kb da água = 0,512 °C·kg/mol e i = 2 para o NaCl (58,44 g/mol). Uma colher de sopa (~18 g) em 2 kg de água dá cerca de 0,16 °C (~0,07 °C em 4 L); para 1 °C seriam ~58 g por litro, mais de 3 colheres de sopa. Água do mar a 35 g/kg ferve ~0,5 a 0,6 °C acima (100,5 °C a 1 atm). O sal também não acelera a fervura (Live Science, 2016; ABC Science). Fontes: Purdue University (Boiling Point Elevation); LibreTexts Chemistry (Colligative Properties); KasperCalc/Sharqawy et al. 2010 (seawater BPE); NOAA JetStream (salinidade ~35 g/L); Live Science; ABC Science.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. Colocar sal na água não faz ela ferver mais rápido.
+2. Até a água do mar, com trinta e cinco gramas de sal por litro, ferve só meio grau acima da água pura.
+3. Em dois litros, uma colher de sopa de sal sobe a fervura uns quinze centésimos de grau.
+4. É química de verdade: o sal atrapalha a água de virar vapor, e por isso o ponto de ebulição sobe um pouquinho.
+5. Mas, para subir um grau inteiro, seriam mais de três colheres por litro.
+6. Então o sal na panela serve para temperar a comida, e não para apressar a fervura.
+7. Você achava que apressava? Comenta sim ou não, curte e segue o curiosidade.min.

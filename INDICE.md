@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **198 vídeos** (001 a 198).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **202 vídeos** (001 a 202).
 
-**Próximo número livre: 199.**
+**Próximo número livre: 203.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -210,3 +210,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 196 | O carvão não vem de dinossauros | Virais | 0:41 | `5-virais/196-o-carvao-nao-vem-de-dinossauros` | O carvão que alimenta uma locomotiva não vem de dinossauros 🚂 Ele vem de florestas pantanosas do Carbonífero, de uns 300 milhões de anos atrás. Os primeiros dinossauros só surgiram mais de 60 milhões de anos depois do fim dessa era. Já sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 197 | Por que o apito do trem muda de som? | Virais | 0:35 | `5-virais/197-por-que-o-apito-do-trem-muda-de-som` | Por que o apito do trem muda de som quando ele passa por você? 🚆 O apito é o mesmo: as ondas chegam apertadas quando o trem se aproxima (agudo) e esticadas quando se afasta (grave). A 100 km/h, são quase 3 teclas do piano de diferença. Você já reparou nisso? Conta nos comentários, curte e segue o @curiosidade.min! |
 | 198 | SOS não significa Save Our Souls | Virais | 0:39 | `5-virais/198-sos-nao-significa-save-our-souls` | SOS não significa Save Our Souls 🆘 As letras não são sigla de nada: o sinal ···−−−··· foi adotado na Conferência de Berlim (1906, em vigor em 1908) porque é simples e inconfundível. A frase veio depois, só para decorar. Você sabia? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 199 | O morcego não é cego | Virais | 0:36 | `5-virais/199-o-morcego-nao-e-cego` | Cego como um morcego? Isso é mito 🦇 Todos os morcegos enxergam. Os grandes se guiam pela visão e pelo cheiro, e os pequenos ainda usam o eco dos próprios gritos. Você achava que eles eram cegos? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 200 | O T-rex viveu mais perto de nós do que do Estegossauro | Virais | 0:31 | `5-virais/200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro` | O T-rex viveu mais perto de você do que do Estegossauro 🦖 O Estegossauro viveu há uns 150 milhões de anos, o T-rex há uns 68 a 66 milhões. Entre eles passaram-se mais de 70 milhões de anos, e do último T-rex até hoje, só 66 milhões. Qual é o seu dinossauro favorito? Comenta o nome, curte e segue o @curiosidade.min! |
+| 201 | Martelo e pena caem juntos na Lua | Virais | 0:33 | `5-virais/201-martelo-e-pena-caem-juntos-na-lua` | Martelo ou pena: qual cai primeiro? Na Lua, a resposta surpreendeu 🔨🪶 Em 1971, o astronauta David Scott soltou um martelo e uma pena na Lua, e os dois bateram no chão juntos. Sem ar, a gravidade acelera tudo igual. Você já sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 202 | Estalar os dedos não causa artrite | Virais | 0:32 | `5-virais/202-estalar-os-dedos-nao-causa-artrite` | Estalar os dedos não causa artrite 🖐️ O médico Donald Unger estalou só a mão esquerda por mais de 60 anos e não achou artrite em nenhuma das duas mãos. Ganhou o Ig Nobel de Medicina em 2009. Você estala os dedos? Comenta sim ou não, curte e segue o @curiosidade.min! |

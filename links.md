@@ -202,3 +202,7 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 196 O carvão não vem de dinossauros: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/196-o-carvao-nao-vem-de-dinossauros/video.mp4
 - 197 Por que o apito do trem muda de som?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/197-por-que-o-apito-do-trem-muda-de-som/video.mp4
 - 198 SOS não significa Save Our Souls: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/198-sos-nao-significa-save-our-souls/video.mp4
+- 199 O morcego não é cego: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/199-o-morcego-nao-e-cego/video.mp4
+- 200 O T-rex viveu mais perto de nós do que do Estegossauro: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro/video.mp4
+- 201 Martelo e pena caem juntos na Lua: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/201-martelo-e-pena-caem-juntos-na-lua/video.mp4
+- 202 Estalar os dedos não causa artrite: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/202-estalar-os-dedos-nao-causa-artrite/video.mp4

@@ -239,3 +239,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 196 | O carvão não vem de dinossauros | 0:41 | [196-o-carvao-nao-vem-de-dinossauros](5-virais/196-o-carvao-nao-vem-de-dinossauros/) |
 | 197 | Por que o apito do trem muda de som? | 0:35 | [197-por-que-o-apito-do-trem-muda-de-som](5-virais/197-por-que-o-apito-do-trem-muda-de-som/) |
 | 198 | SOS não significa Save Our Souls | 0:39 | [198-sos-nao-significa-save-our-souls](5-virais/198-sos-nao-significa-save-our-souls/) |
+| 199 | O morcego não é cego | 0:36 | [199-o-morcego-nao-e-cego](5-virais/199-o-morcego-nao-e-cego/) |
+| 200 | O T-rex viveu mais perto de nós do que do Estegossauro | 0:31 | [200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro](5-virais/200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro/) |
+| 201 | Martelo e pena caem juntos na Lua | 0:33 | [201-martelo-e-pena-caem-juntos-na-lua](5-virais/201-martelo-e-pena-caem-juntos-na-lua/) |
+| 202 | Estalar os dedos não causa artrite | 0:32 | [202-estalar-os-dedos-nao-causa-artrite](5-virais/202-estalar-os-dedos-nao-causa-artrite/) |

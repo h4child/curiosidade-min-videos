@@ -1,6 +1,6 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **218 vídeos** (001 a 229).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **221 vídeos** (001 a 218).
 
 **Próximo número livre: 230.**
 
@@ -230,3 +230,6 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 226 | Cenoura não melhora a visão no escuro | Virais | 0:37 | `5-virais/226-cenoura-nao-melhora-a-visao-no-escuro` | Comer cenoura não melhora sua visão no escuro 🥕 A cenoura tem betacaroteno, que vira vitamina A, importante para a visão, mas comer mais não dá visão de super-herói. O mito ganhou força na Segunda Guerra, para esconder o novo radar britânico. Você acreditava nisso? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 228 | Einstein não era ruim em matemática | Virais | 0:44 | `5-virais/228-einstein-nao-era-ruim-em-matematica` | Einstein não era ruim em matemática 🧠 O boato vem de um recorte de 1935 da coluna Ripley's Believe It or Not. Einstein respondeu que nunca foi mal na matéria e que antes dos 15 anos já dominava o cálculo. O que ele não passou, aos 16, foi na parte de letras da prova de admissão de Zurique. Você achava que o gênio era ruim em matemática? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 229 | Cleópatra viveu mais perto de nós do que das pirâmides | Virais | 0:36 | `5-virais/229-cleopatra-mais-perto-de-nos-que-das-piramides` | Cleópatra viveu mais perto de você do que da construção da Grande Pirâmide 🏺 A pirâmide de Gizé foi erguida por volta de 2600 a.C.; Cleópatra morreu em 30 a.C., mais de 2.500 anos depois. Dela até a chegada à Lua, em 1969, são cerca de 2.000 anos. Qual fato de história mais te surpreendeu? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 216 | A gota de chuva não tem forma de gota | Virais | 0:33 | `5-virais/216-a-gota-de-chuva-nao-tem-forma-de-gota` | A gota de chuva não tem forma de gota 🌧️ Gotas pequenas são esferas; as maiores ficam achatadas, como um pão de hambúrguer, e caem a uns 35 km/h. Você imaginava a gota assim? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 217 | Uma moeda jogada do Empire State mata? | Virais | 0:33 | `5-virais/217-uma-moeda-jogada-do-empire-state-mata` | Uma moeda jogada do Empire State Building não mata ninguém 🪙 O ar limita a queda a uns 40 km/h, e a moeda para de acelerar depois de uns 15 m. De qualquer altura acima disso, chega com a mesma velocidade. Você achava que matava? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 218 | O avestruz não enterra a cabeça na areia | Virais | 0:33 | `5-virais/218-o-avestruz-nao-enterra-a-cabeca-na-areia` | O avestruz não enterra a cabeça na areia 🐦 Eles cavam buracos rasos para os ovos e enfiam o bico lá dentro para virá-los. Com perigo, correm a mais de 60 km/h ou deitam o pescoço no chão. Você acreditava nisso? Comenta sim ou não, curte e segue o @curiosidade.min! |

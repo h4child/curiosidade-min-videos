@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **231 vídeos** (001 a 237).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **232 vídeos** (001 a 238).
 
-**Próximo número livre: 238.**
+**Próximo número livre: 239.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -243,3 +243,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 235 | Você tem mais de cinco sentidos | Virais | 0:36 | `5-virais/235-voce-tem-mais-de-cinco-sentidos` | Você tem mais de cinco sentidos 👃👂 A lista de cinco vem de Aristóteles, mas o corpo também sente equilíbrio, posição do corpo, temperatura, dor e sinais internos. Dependendo de como se conta, passam de vinte. Qual sentido você acha mais importante? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 236 | O Everest não é o ponto mais distante do centro da Terra | Virais | 0:39 | `5-virais/236-o-everest-nao-e-o-ponto-mais-distante-do-centro-da-terra` | O Everest não é o ponto mais distante do centro da Terra 🌍 Esse título é do Chimborazo, no Equador, que fica sobre a barriga do equador e está uns 2 km mais longe do centro. O Everest segue o mais alto acima do nível do mar: 8.849 m contra 6.263 m. Qual é o seu recorde favorito do planeta? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 237 | Colombo não provou que a Terra era redonda | Virais | 0:41 | `5-virais/237-colombo-nao-provou-que-a-terra-era-redonda` | Colombo não provou que a Terra era redonda 🌎 Os gregos já sabiam disso havia quase 2.000 anos: por volta de 240 a.C., Eratóstenes calculou o tamanho da Terra pela sombra de uma vara. A discussão no tempo de Colombo era sobre o tamanho, e ele errou para menos. Qual mito de escola te enganou? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 238 | Açúcar não deixa criança agitada | Virais | 0:35 | `5-virais/238-acucar-nao-deixa-crianca-agitada` | Açúcar não deixa criança agitada 🍬 Estudos controlados não acharam efeito no comportamento. Num experimento de 1994, mães acharam os filhos mais agitados só por ouvirem que eles tinham tomado açúcar, mas era adoçante. Em excesso, o açúcar faz mal para os dentes e para a saúde. Você achava que o açúcar agitava? Comenta sim ou não, curte e segue o @curiosidade.min! |

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **229 vídeos** (001 a 235).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **230 vídeos** (001 a 236).
 
-**Próximo número livre: 236.**
+**Próximo número livre: 237.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -241,3 +241,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 220 | O Sol não é amarelo | Virais | 0:32 | `5-virais/220-o-sol-nao-e-amarelo` | O Sol não é amarelo: ele é branco ☀️ Visto do espaço, o Sol é branco. A atmosfera espalha mais o azul, e o que chega a nós parece amarelado. No nascer e no pôr do sol, fica alaranjado. Você sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 221 | Só a fêmea do mosquito pica | Virais | 0:34 | `5-virais/221-so-a-femea-do-mosquito-pica` | Só a fêmea do mosquito pica 🦟 Os machos se alimentam de néctar. As fêmeas precisam das proteínas do sangue para desenvolver os ovos, que põem em água parada. Você já sabia? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 235 | Você tem mais de cinco sentidos | Virais | 0:36 | `5-virais/235-voce-tem-mais-de-cinco-sentidos` | Você tem mais de cinco sentidos 👃👂 A lista de cinco vem de Aristóteles, mas o corpo também sente equilíbrio, posição do corpo, temperatura, dor e sinais internos. Dependendo de como se conta, passam de vinte. Qual sentido você acha mais importante? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 236 | O Everest não é o ponto mais distante do centro da Terra | Virais | 0:39 | `5-virais/236-o-everest-nao-e-o-ponto-mais-distante-do-centro-da-terra` | O Everest não é o ponto mais distante do centro da Terra 🌍 Esse título é do Chimborazo, no Equador, que fica sobre a barriga do equador e está uns 2 km mais longe do centro. O Everest segue o mais alto acima do nível do mar: 8.849 m contra 6.263 m. Qual é o seu recorde favorito do planeta? Comenta uma palavra, curte e segue o @curiosidade.min! |

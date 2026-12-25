@@ -1,6 +1,6 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **239 vídeos** (001 a 241).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **240 vídeos** (001 a 227).
 
 **Próximo número livre: 242.**
 
@@ -251,3 +251,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 225 | O raio é mais quente que o Sol | Virais | 0:31 | `5-virais/225-o-raio-e-mais-quente-que-o-sol` | Um raio é mais quente que a superfície do Sol ⚡ O canal do raio chega a cerca de 30.000 °C, contra uns 5.500 °C da superfície solar. O ar aquecido se expande de repente: a onda de choque é o trovão. Você sabia dessa? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 240 | Estrela cadente não é estrela | Virais | 0:31 | `5-virais/240-estrela-cadente-nao-e-estrela` | Estrela cadente não é estrela 🌠 É um pedacinho de rocha ou poeira, do tamanho de um grão de areia a uma pedrinha, que entra na atmosfera a mais de 10 km/s. O ar à frente esquenta e a rocha vira um rastro de luz a uns 100 km de altura. Você já fez um pedido? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 241 | No topo do Everest a água ferve a 70 graus | Virais | 0:40 | `5-virais/241-no-topo-do-everest-a-agua-ferve-a-70-graus` | No topo do Everest, a água ferve a uns 70 °C, e não a 100 🏔️ A água ferve quando a pressão do vapor iguala a do ar, e lá em cima o ar tem cerca de um terço da pressão do nível do mar. Por isso alpinistas usam panela de pressão. Você já cozinhou em um lugar bem alto? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 227 | A Lua está se afastando da Terra | Virais | 0:42 | `5-virais/227-a-lua-esta-se-afastando-da-terra` | A Lua está se afastando da Terra 🌙 Cerca de 3,8 cm por ano, quase a velocidade com que as unhas crescem. Cientistas medem com lasers, usando espelhos deixados pelas missões Apollo, e a causa são as marés. Você sabia que a Lua está indo embora? Comenta sim ou não, curte e segue o @curiosidade.min! |

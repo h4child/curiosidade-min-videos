@@ -1,0 +1,15 @@
+A Lua está se afastando da Terra
+Série: Virais (reels curtos com gancho)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): A Lua se afasta da Terra cerca de 3,8 cm por ano, medida por laser com os refletores deixados pelas missões Apollo (NASA; Britannica; Smithsonian). A transferência de momento angular pelas marés também desacelera a rotação da Terra, aumentando o dia cerca de 1,7 ms por século (NASA; Britannica).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. A Lua está se afastando da Terra.
+2. Ela se afasta uns 3,8 centímetros por ano, quase a velocidade com que as unhas crescem.
+3. A gente sabe porque astronautas das missões Apollo deixaram espelhos lá, e cientistas medem quanto tempo um laser leva para ir e voltar.
+4. Assim, a distância é medida com precisão de poucos milímetros.
+5. A causa são as marés: a Lua puxa os oceanos, e a Terra arrasta esse inchaço um pouco à frente, que puxa a Lua para a frente e a empurra para longe.
+6. Em troca, a Terra gira mais devagar: o dia ganha uns dois milésimos de segundo a cada cem anos.
+7. No passado, a Lua estava mais perto e parecia maior no céu.
+8. Você sabia que a Lua está indo embora? Comenta sim ou não, curte e segue o curiosidade.min.

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **216 vídeos** (001 a 226).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **217 vídeos** (001 a 228).
 
-**Próximo número livre: 227.**
+**Próximo número livre: 229.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -228,3 +228,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 214 | Os vikings não usavam capacete com chifres | Virais | 0:39 | `5-virais/214-os-vikings-nao-usavam-capacete-com-chifres` | Os vikings não usavam capacete com chifres 🪓 O capacete de Gjermundbu (Noruega, achado em 1943) é redondo e sem chifres. A imagem vem do figurino da ópera de Wagner, de 1876. Você achava que eles usavam? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 215 | Cabelo e unha não crescem depois da morte | Virais | 0:32 | `5-virais/215-cabelo-e-unha-nao-crescem-depois-da-morte` | Cabelo e unha não crescem depois da morte 💅 Sem sangue levando oxigênio e glicose, as células param de se dividir. A pele desidrata e encolhe, e isso expõe mais unha e pelo que já existiam. Você já tinha ouvido esse mito? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 226 | Cenoura não melhora a visão no escuro | Virais | 0:37 | `5-virais/226-cenoura-nao-melhora-a-visao-no-escuro` | Comer cenoura não melhora sua visão no escuro 🥕 A cenoura tem betacaroteno, que vira vitamina A, importante para a visão, mas comer mais não dá visão de super-herói. O mito ganhou força na Segunda Guerra, para esconder o novo radar britânico. Você acreditava nisso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 228 | Einstein não era ruim em matemática | Virais | 0:44 | `5-virais/228-einstein-nao-era-ruim-em-matematica` | Einstein não era ruim em matemática 🧠 O boato vem de um recorte de 1935 da coluna Ripley's Believe It or Not. Einstein respondeu que nunca foi mal na matéria e que antes dos 15 anos já dominava o cálculo. O que ele não passou, aos 16, foi na parte de letras da prova de admissão de Zurique. Você achava que o gênio era ruim em matemática? Comenta sim ou não, curte e segue o @curiosidade.min! |

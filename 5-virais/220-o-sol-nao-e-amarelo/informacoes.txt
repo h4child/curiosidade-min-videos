@@ -1,0 +1,15 @@
+O Sol não é amarelo
+Série: Virais (reels curtos com gancho)  |  Duração: 0:32  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): O Sol emite todas as cores visíveis e visto do espaço é branco; a atmosfera espalha mais a luz azul (espalhamento de Rayleigh), o que o faz parecer amarelado, e laranja ou vermelho perto do horizonte (NASA Space Place; NASA Science; Britannica). Temperatura efetiva da superfície ≈ 5.500 °C (NASA Sun Fact Sheet: 5.772 K).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. O Sol não é amarelo: ele é branco.
+2. Visto do espaço, o Sol emite todas as cores juntas, e a soma delas é a luz branca.
+3. Na superfície, ele está a uns cinco mil e quinhentos graus Celsius.
+4. Mas a atmosfera da Terra espalha mais a luz azul do que a vermelha.
+5. Com o azul desviado para o céu, o que chega até você parece amarelado.
+6. No nascer e no pôr do sol, a luz atravessa mais ar, e o Sol fica alaranjado.
+7. Os astronautas, fora da atmosfera, veem um Sol branco.
+8. Você sabia disso? Comenta sim ou não, curte e segue o curiosidade.min.

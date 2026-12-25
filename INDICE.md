@@ -1,6 +1,6 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **225 vídeos** (001 a 233).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **228 vídeos** (001 a 221).
 
 **Próximo número livre: 234.**
 
@@ -237,3 +237,6 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 231 | A corcova do camelo não guarda água | Virais | 0:37 | `5-virais/231-a-corcova-do-camelo-nao-guarda-agua` | A corcova do camelo não guarda água 🐪 Ela guarda gordura, que vira energia quando falta comida. O camelo aguenta o deserto porque perde pouca água e, quando encontra, bebe uns 100 litros em poucos minutos. Você achava que era um tanque de água? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 232 | A água pura quase não conduz eletricidade | Virais | 0:34 | `5-virais/232-a-agua-pura-quase-nao-conduz-eletricidade` | A água pura quase não conduz eletricidade ⚡💧 Quem conduz são os sais e minerais dissolvidos, os íons. A água da torneira, da chuva e do mar conduz bem, por isso nunca mexa em aparelho ligado perto dela. O DR desliga o circuito quando há fuga de corrente. Você tem DR na sua casa? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 233 | O gelo seco não derrete | Virais | 0:38 | `5-virais/233-o-gelo-seco-nao-derrete` | O gelo seco não derrete 🧊 É dióxido de carbono congelado a cerca de -78 °C e passa direto de sólido para gás, a sublimação. A fumaça branca é vapor de água condensado pelo frio. Nunca toque com a mão nua nem feche em recipiente lacrado. Você já viu gelo seco? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 219 | O touro não ataca por causa da cor vermelha | Virais | 0:37 | `5-virais/219-o-touro-nao-ataca-por-causa-do-vermelho` | O touro não ataca por causa da cor vermelha 🐂 Eles não têm receptores para o vermelho: o que irrita é o movimento do pano. Em 2007, o MythBusters viu o touro atacar bandeiras vermelhas, azuis e brancas. Você achava que era a cor? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 220 | O Sol não é amarelo | Virais | 0:32 | `5-virais/220-o-sol-nao-e-amarelo` | O Sol não é amarelo: ele é branco ☀️ Visto do espaço, o Sol é branco. A atmosfera espalha mais o azul, e o que chega a nós parece amarelado. No nascer e no pôr do sol, fica alaranjado. Você sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 221 | Só a fêmea do mosquito pica | Virais | 0:34 | `5-virais/221-so-a-femea-do-mosquito-pica` | Só a fêmea do mosquito pica 🦟 Os machos se alimentam de néctar. As fêmeas precisam das proteínas do sangue para desenvolver os ovos, que põem em água parada. Você já sabia? Comenta sim ou não, curte e segue o @curiosidade.min! |

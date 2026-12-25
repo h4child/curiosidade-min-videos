@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **202 vídeos** (001 a 202).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **206 vídeos** (001 a 206).
 
-**Próximo número livre: 203.**
+**Próximo número livre: 207.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -214,3 +214,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 200 | O T-rex viveu mais perto de nós do que do Estegossauro | Virais | 0:31 | `5-virais/200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro` | O T-rex viveu mais perto de você do que do Estegossauro 🦖 O Estegossauro viveu há uns 150 milhões de anos, o T-rex há uns 68 a 66 milhões. Entre eles passaram-se mais de 70 milhões de anos, e do último T-rex até hoje, só 66 milhões. Qual é o seu dinossauro favorito? Comenta o nome, curte e segue o @curiosidade.min! |
 | 201 | Martelo e pena caem juntos na Lua | Virais | 0:33 | `5-virais/201-martelo-e-pena-caem-juntos-na-lua` | Martelo ou pena: qual cai primeiro? Na Lua, a resposta surpreendeu 🔨🪶 Em 1971, o astronauta David Scott soltou um martelo e uma pena na Lua, e os dois bateram no chão juntos. Sem ar, a gravidade acelera tudo igual. Você já sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 202 | Estalar os dedos não causa artrite | Virais | 0:32 | `5-virais/202-estalar-os-dedos-nao-causa-artrite` | Estalar os dedos não causa artrite 🖐️ O médico Donald Unger estalou só a mão esquerda por mais de 60 anos e não achou artrite em nenhuma das duas mãos. Ganhou o Ig Nobel de Medicina em 2009. Você estala os dedos? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 203 | Os tubarões são mais antigos que as árvores | Virais | 0:34 | `5-virais/203-os-tubaroes-sao-mais-antigos-que-as-arvores` | Os tubarões são mais antigos que as árvores 🦈🌳 As primeiras árvores surgiram há uns 385 milhões de anos; um tubarão inteiro com dentes aparece nos fósseis de 400 milhões de anos. Mas os tubarões de hoje são bem mais recentes. Você já sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 204 | A Muralha da China não dá para ver do espaço | Virais | 0:35 | `5-virais/204-a-muralha-da-china-nao-se-ve-do-espaco` | A Muralha da China não dá para ver do espaço 🧱 Ela tem uns 6 metros de largura, e a Estação Espacial voa a 400 km de altura. Em 2003, o 1º astronauta chinês, Yang Liwei, disse que não viu a Muralha. Você achava que dava para ver? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 205 | O raio cai duas vezes no mesmo lugar | Virais | 0:31 | `5-virais/205-o-raio-cai-duas-vezes-no-mesmo-lugar` | O raio cai, sim, duas vezes no mesmo lugar ⚡ O Empire State Building leva cerca de 25 raios por ano e já foi atingido 8 vezes em 24 minutos. Altura, ponta e isolamento atraem o raio. Você já viu um raio cair perto? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 206 | O mapa de sabores da língua é um mito | Virais | 0:35 | `5-virais/206-o-mapa-de-sabores-da-lingua-e-um-mito` | O mapa de sabores da língua é um mito 👅 Todos os sabores são sentidos em toda a língua. A confusão vem de um estudo alemão de 1901 (Hänig) que Edwin Boring redesenhou em 1942. Você acreditava no mapa? Comenta sim ou não, curte e segue o @curiosidade.min! |

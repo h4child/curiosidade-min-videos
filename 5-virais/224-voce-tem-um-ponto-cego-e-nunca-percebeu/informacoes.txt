@@ -1,0 +1,15 @@
+Você tem um ponto cego e nunca percebeu
+Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): O disco óptico não tem fotorreceptores (cones e bastonetes), formando o ponto cego; o cérebro preenche a lacuna com informação do entorno e o campo visual do outro olho compensa; o teste do X e do ponto funciona com um olho fechado a uma certa distância (Exploratorium; American Academy of Ophthalmology; Britannica; NCBI/Neuroscience; Scientific American).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. Você tem um ponto cego em cada olho, e nunca percebeu.
+2. Na parte de trás do olho, o nervo óptico sai da retina e ali não existem células sensíveis à luz.
+3. Nesse pedacinho, o olho não enxerga nada.
+4. Seu cérebro preenche essa falha com o que está em volta, e você nem nota.
+5. Dá para testar: tampe o olho esquerdo, olhe o X com o direito e afaste a tela devagar.
+6. A certa distância, o ponto desaparece.
+7. Os dois olhos se ajudam, então o buraco de um é coberto pelo outro.
+8. Você conseguiu ver o ponto sumir? Comenta sim ou não, curte e segue o curiosidade.min.

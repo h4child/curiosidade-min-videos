@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **213 vídeos** (001 a 213).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **216 vídeos** (001 a 226).
 
-**Próximo número livre: 214.**
+**Próximo número livre: 227.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -225,3 +225,6 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 211 | O vidro antigo não escorre | Virais | 0:40 | `5-virais/211-o-vidro-antigo-nao-escorre` | O vidro antigo não escorre 🪟 Janelas medievais são mais grossas embaixo por causa de como o vidro era feito: soprado, girado e cortado em discos. O fluxo calculado é de 1 nanômetro em 1 bilhão de anos. Você acreditava nessa? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 212 | Os dentes de George Washington não eram de madeira | Virais | 0:37 | `5-virais/212-os-dentes-de-washington-nao-eram-de-madeira` | Os dentes de George Washington não eram de madeira 🦷 As dentaduras dele eram de marfim, dentes humanos, de vaca e de cavalo, e metais como chumbo e latão. O marfim manchava e rachava e ficava com cara de madeira. Você já tinha ouvido falar dos dentes de madeira? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 213 | Napoleão não era baixinho | Virais | 0:35 | `5-virais/213-napoleao-nao-era-baixinho` | Napoleão não era baixinho 👑 A altura dele era 5 pés e 2 polegadas em medidas francesas, cerca de 1,69 m, acima da média da época. O mito vem das charges de James Gillray (1803). Você achava que ele era baixinho? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 214 | Os vikings não usavam capacete com chifres | Virais | 0:39 | `5-virais/214-os-vikings-nao-usavam-capacete-com-chifres` | Os vikings não usavam capacete com chifres 🪓 O capacete de Gjermundbu (Noruega, achado em 1943) é redondo e sem chifres. A imagem vem do figurino da ópera de Wagner, de 1876. Você achava que eles usavam? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 215 | Cabelo e unha não crescem depois da morte | Virais | 0:32 | `5-virais/215-cabelo-e-unha-nao-crescem-depois-da-morte` | Cabelo e unha não crescem depois da morte 💅 Sem sangue levando oxigênio e glicose, as células param de se dividir. A pele desidrata e encolhe, e isso expõe mais unha e pelo que já existiam. Você já tinha ouvido esse mito? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 226 | Cenoura não melhora a visão no escuro | Virais | 0:37 | `5-virais/226-cenoura-nao-melhora-a-visao-no-escuro` | Comer cenoura não melhora sua visão no escuro 🥕 A cenoura tem betacaroteno, que vira vitamina A, importante para a visão, mas comer mais não dá visão de super-herói. O mito ganhou força na Segunda Guerra, para esconder o novo radar britânico. Você acreditava nisso? Comenta sim ou não, curte e segue o @curiosidade.min! |

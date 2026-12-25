@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **194 vídeos** (001 a 194).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **198 vídeos** (001 a 198).
 
-**Próximo número livre: 195.**
+**Próximo número livre: 199.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -206,3 +206,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 192 | Por que o fio do fone embola sozinho? | Virais | 0:37 | `5-virais/192-por-que-o-fio-do-fone-embola-sozinho` | Por que o fio do fone embola sozinho? 🎧 Num teste de 2007, um fio de 3 metros deu nó em metade das vezes. Você desembola o fone todo dia? Comenta sim ou não! |
 | 193 | O vombate faz cocô em cubos | Virais | 0:40 | `5-virais/193-o-vombate-faz-coco-em-cubos` | O vombate faz até 100 cubos de cocô por dia 🟫 O formato vem do intestino, e serve para marcar território. Qual bicho esquisito você quer ver? Comenta uma palavra! |
 | 194 | As abelhas dançam para dar o endereço | Virais | 0:37 | `5-virais/194-as-abelhas-dancam-para-dar-o-endereco` | As abelhas dançam para dar o endereço 🐝 O ângulo e a duração do balanço mostram a direção e a distância da flor. Você já viu abelhas dançando assim? Comenta sim ou não! |
+| 195 | Sal na água não apressa a fervura | Virais | 0:35 | `5-virais/195-sal-na-agua-nao-apressa-a-fervura` | Colocar sal na água não faz ela ferver mais rápido 🧂 Até a água do mar (35 g de sal por litro) ferve só cerca de meio grau acima da água pura. Uma colher de sopa em 2 litros sobe a fervura uns 0,15 °C. Você achava que apressava? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 196 | O carvão não vem de dinossauros | Virais | 0:41 | `5-virais/196-o-carvao-nao-vem-de-dinossauros` | O carvão que alimenta uma locomotiva não vem de dinossauros 🚂 Ele vem de florestas pantanosas do Carbonífero, de uns 300 milhões de anos atrás. Os primeiros dinossauros só surgiram mais de 60 milhões de anos depois do fim dessa era. Já sabia disso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 197 | Por que o apito do trem muda de som? | Virais | 0:35 | `5-virais/197-por-que-o-apito-do-trem-muda-de-som` | Por que o apito do trem muda de som quando ele passa por você? 🚆 O apito é o mesmo: as ondas chegam apertadas quando o trem se aproxima (agudo) e esticadas quando se afasta (grave). A 100 km/h, são quase 3 teclas do piano de diferença. Você já reparou nisso? Conta nos comentários, curte e segue o @curiosidade.min! |
+| 198 | SOS não significa Save Our Souls | Virais | 0:39 | `5-virais/198-sos-nao-significa-save-our-souls` | SOS não significa Save Our Souls 🆘 As letras não são sigla de nada: o sinal ···−−−··· foi adotado na Conferência de Berlim (1906, em vigor em 1908) porque é simples e inconfundível. A frase veio depois, só para decorar. Você sabia? Comenta sim ou não, curte e segue o @curiosidade.min! |

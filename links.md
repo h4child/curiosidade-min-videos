@@ -198,3 +198,7 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 192 Por que o fio do fone embola sozinho?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/192-por-que-o-fio-do-fone-embola-sozinho/video.mp4
 - 193 O vombate faz cocô em cubos: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/193-o-vombate-faz-coco-em-cubos/video.mp4
 - 194 As abelhas dançam para dar o endereço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/194-as-abelhas-dancam-para-dar-o-endereco/video.mp4
+- 195 Sal na água não apressa a fervura: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/195-sal-na-agua-nao-apressa-a-fervura/video.mp4
+- 196 O carvão não vem de dinossauros: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/196-o-carvao-nao-vem-de-dinossauros/video.mp4
+- 197 Por que o apito do trem muda de som?: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/197-por-que-o-apito-do-trem-muda-de-som/video.mp4
+- 198 SOS não significa Save Our Souls: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/198-sos-nao-significa-save-our-souls/video.mp4

@@ -235,3 +235,7 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 192 | Por que o fio do fone embola sozinho? | 0:37 | [192-por-que-o-fio-do-fone-embola-sozinho](5-virais/192-por-que-o-fio-do-fone-embola-sozinho/) |
 | 193 | O vombate faz cocô em cubos | 0:40 | [193-o-vombate-faz-coco-em-cubos](5-virais/193-o-vombate-faz-coco-em-cubos/) |
 | 194 | As abelhas dançam para dar o endereço | 0:37 | [194-as-abelhas-dancam-para-dar-o-endereco](5-virais/194-as-abelhas-dancam-para-dar-o-endereco/) |
+| 195 | Sal na água não apressa a fervura | 0:35 | [195-sal-na-agua-nao-apressa-a-fervura](5-virais/195-sal-na-agua-nao-apressa-a-fervura/) |
+| 196 | O carvão não vem de dinossauros | 0:41 | [196-o-carvao-nao-vem-de-dinossauros](5-virais/196-o-carvao-nao-vem-de-dinossauros/) |
+| 197 | Por que o apito do trem muda de som? | 0:35 | [197-por-que-o-apito-do-trem-muda-de-som](5-virais/197-por-que-o-apito-do-trem-muda-de-som/) |
+| 198 | SOS não significa Save Our Souls | 0:39 | [198-sos-nao-significa-save-our-souls](5-virais/198-sos-nao-significa-save-our-souls/) |

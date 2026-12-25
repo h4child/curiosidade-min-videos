@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **206 vídeos** (001 a 206).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **210 vídeos** (001 a 210).
 
-**Próximo número livre: 207.**
+**Próximo número livre: 211.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -218,3 +218,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 204 | A Muralha da China não dá para ver do espaço | Virais | 0:35 | `5-virais/204-a-muralha-da-china-nao-se-ve-do-espaco` | A Muralha da China não dá para ver do espaço 🧱 Ela tem uns 6 metros de largura, e a Estação Espacial voa a 400 km de altura. Em 2003, o 1º astronauta chinês, Yang Liwei, disse que não viu a Muralha. Você achava que dava para ver? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 205 | O raio cai duas vezes no mesmo lugar | Virais | 0:31 | `5-virais/205-o-raio-cai-duas-vezes-no-mesmo-lugar` | O raio cai, sim, duas vezes no mesmo lugar ⚡ O Empire State Building leva cerca de 25 raios por ano e já foi atingido 8 vezes em 24 minutos. Altura, ponta e isolamento atraem o raio. Você já viu um raio cair perto? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 206 | O mapa de sabores da língua é um mito | Virais | 0:35 | `5-virais/206-o-mapa-de-sabores-da-lingua-e-um-mito` | O mapa de sabores da língua é um mito 👅 Todos os sabores são sentidos em toda a língua. A confusão vem de um estudo alemão de 1901 (Hänig) que Edwin Boring redesenhou em 1942. Você acreditava no mapa? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 207 | Água não apaga a pimenta | Virais | 0:30 | `5-virais/207-agua-nao-apaga-a-pimenta` | Beber água não apaga a pimenta 🌶️ O que queima é a capsaicina, que não se mistura com a água. Leite, arroz, pão e iogurte ajudam mais. Você aguenta pimenta? Comenta sim ou não, curte e segue o @curiosidade.min! | (ver roteiro) |
+| 208 | O ralo não gira ao contrário no hemisfério sul | Virais | 0:38 | `5-virais/208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul` | O ralo gira ao contrário no hemisfério sul? Mito 🌀 O efeito Coriolis existe, mas numa pia é pequeno demais: o sentido depende da forma da pia e de como a água foi parada. Só num tanque preparado, como o de Shapiro em 1962, o efeito apareceu. Para que lado gira a sua pia? Comenta horário ou anti-horário, curte e segue o @curiosidade.min! | (ver roteiro) |
+| 209 | O contêiner baixou o custo de carregar um navio | Virais | 0:40 | `5-virais/209-o-conteiner-baixou-o-custo-de-carregar-um-navio` | Carregar um navio custava quase 6 dólares por tonelada. Com contêineres, 16 centavos 🚢 Em 26 de abril de 1956 o navio Ideal X saiu de Newark para Houston com 58 contêineres. Malcom McLean não inventou a caixa: mudou o sistema inteiro de carga. De que país veio a última coisa que você comprou? Comenta, curte e segue o @curiosidade.min! | (ver roteiro) |
+| 210 | A palavra bug não nasceu com uma mariposa | Virais | 0:36 | `5-virais/210-a-palavra-bug-nao-nasceu-com-uma-mariposa` | A palavra "bug" não nasceu com uma mariposa num computador 🦋 Em 9/9/1947 acharam uma mariposa num relé do Harvard Mark II e colaram no diário. A piada só funcionou porque Edison já usava "bug" em 1878. Você já travou por causa de um bug? Comenta sim, curte e segue o @curiosidade.min! | (ver roteiro) |

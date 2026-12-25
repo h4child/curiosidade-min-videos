@@ -206,3 +206,11 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 200 O T-rex viveu mais perto de nós do que do Estegossauro: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro/video.mp4
 - 201 Martelo e pena caem juntos na Lua: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/201-martelo-e-pena-caem-juntos-na-lua/video.mp4
 - 202 Estalar os dedos não causa artrite: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/202-estalar-os-dedos-nao-causa-artrite/video.mp4
+- 203 Os tubarões são mais antigos que as árvores: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/203-os-tubaroes-sao-mais-antigos-que-as-arvores/video.mp4
+- 204 A Muralha da China não dá para ver do espaço: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/204-a-muralha-da-china-nao-se-ve-do-espaco/video.mp4
+- 205 O raio cai duas vezes no mesmo lugar: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/205-o-raio-cai-duas-vezes-no-mesmo-lugar/video.mp4
+- 206 O mapa de sabores da língua é um mito: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/206-o-mapa-de-sabores-da-lingua-e-um-mito/video.mp4
+- 207 Água não apaga a pimenta: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/207-agua-nao-apaga-a-pimenta/video.mp4
+- 208 O ralo não gira ao contrário no hemisfério sul: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul/video.mp4
+- 209 O contêiner baixou o custo de carregar um navio: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/209-o-conteiner-baixou-o-custo-de-carregar-um-navio/video.mp4
+- 210 A palavra bug não nasceu com uma mariposa: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/210-a-palavra-bug-nao-nasceu-com-uma-mariposa/video.mp4

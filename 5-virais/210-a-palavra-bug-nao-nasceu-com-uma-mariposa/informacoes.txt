@@ -1,0 +1,14 @@
+A palavra bug não nasceu com uma mariposa
+Série: Virais (reels curtos com gancho)  |  Área: tecnologia  |  Duração: 0:36  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): 9/9/1947: mariposa presa no relé 70 do Harvard Mark II, colada no diário com a nota "First actual case of bug being found" (Computer History Museum; Smithsonian NMAH; Britannica). O diário provavelmente não era de Grace Hopper, que ajudou a popularizar a história (Smithsonian; Britannica). O termo "bug" para falhas técnicas é anterior: carta de Edison de 1878 a William Orton (IEEE Spectrum; JSTOR Daily).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. A palavra bug não nasceu com uma mariposa num computador.
+2. Em 9 de setembro de 1947, a equipe do Harvard Mark II achou uma mariposa presa num relé.
+3. Colaram o inseto no diário e escreveram: primeiro caso real de bug encontrado.
+4. A piada só funcionou porque o termo já existia. Thomas Edison já falava de bugs numa carta de 1878.
+5. A cientista Grace Hopper ajudou a tornar a história famosa, mas o diário provavelmente não era dela.
+6. O inseto original está hoje no museu Smithsonian.
+7. Você já travou por causa de um bug? Comenta sim, curte e segue o curiosidade.min.

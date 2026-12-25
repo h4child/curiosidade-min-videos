@@ -243,3 +243,11 @@ O link direto do vídeo (para publicar por conector) está em `links.md`.
 | 200 | O T-rex viveu mais perto de nós do que do Estegossauro | 0:31 | [200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro](5-virais/200-o-t-rex-viveu-mais-perto-de-nos-que-do-estegossauro/) |
 | 201 | Martelo e pena caem juntos na Lua | 0:33 | [201-martelo-e-pena-caem-juntos-na-lua](5-virais/201-martelo-e-pena-caem-juntos-na-lua/) |
 | 202 | Estalar os dedos não causa artrite | 0:32 | [202-estalar-os-dedos-nao-causa-artrite](5-virais/202-estalar-os-dedos-nao-causa-artrite/) |
+| 203 | Os tubarões são mais antigos que as árvores | 0:34 | [203-os-tubaroes-sao-mais-antigos-que-as-arvores](5-virais/203-os-tubaroes-sao-mais-antigos-que-as-arvores/) |
+| 204 | A Muralha da China não dá para ver do espaço | 0:35 | [204-a-muralha-da-china-nao-se-ve-do-espaco](5-virais/204-a-muralha-da-china-nao-se-ve-do-espaco/) |
+| 205 | O raio cai duas vezes no mesmo lugar | 0:31 | [205-o-raio-cai-duas-vezes-no-mesmo-lugar](5-virais/205-o-raio-cai-duas-vezes-no-mesmo-lugar/) |
+| 206 | O mapa de sabores da língua é um mito | 0:35 | [206-o-mapa-de-sabores-da-lingua-e-um-mito](5-virais/206-o-mapa-de-sabores-da-lingua-e-um-mito/) |
+| 207 | Água não apaga a pimenta | 0:30 | [207-agua-nao-apaga-a-pimenta](5-virais/207-agua-nao-apaga-a-pimenta/) |
+| 208 | O ralo não gira ao contrário no hemisfério sul | 0:38 | [208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul](5-virais/208-o-ralo-nao-gira-ao-contrario-no-hemisferio-sul/) |
+| 209 | O contêiner baixou o custo de carregar um navio | 0:40 | [209-o-conteiner-baixou-o-custo-de-carregar-um-navio](5-virais/209-o-conteiner-baixou-o-custo-de-carregar-um-navio/) |
+| 210 | A palavra bug não nasceu com uma mariposa | 0:36 | [210-a-palavra-bug-nao-nasceu-com-uma-mariposa](5-virais/210-a-palavra-bug-nao-nasceu-com-uma-mariposa/) |

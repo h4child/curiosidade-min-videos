@@ -1,0 +1,15 @@
+O sangue nas veias não é azul
+Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
+Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
+Fatos e fontes (conferidos em 25/12/2026): O sangue é vermelho com ou sem oxigênio; o sangue pouco oxigenado é vermelho mais escuro (Cleveland Clinic; Scientific American; Harvard Health). Veias parecem azuis por causa da absorção e do espalhamento da luz na pele, e não pela cor do sangue (Scientific American; Smithsonian; estudos de Alwin Kienle et al., 1996, Applied Optics).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Roteiro
+1. O sangue nas suas veias não é azul.
+2. O sangue é sempre vermelho. Sem oxigênio, ele só fica um vermelho mais escuro.
+3. Então, por que as veias parecem azuis?
+4. Por causa da luz: a luz vermelha entra fundo na pele e é absorvida pelo sangue, e a luz azul volta mais para o seu olho.
+5. Por isso a veia, que fica logo abaixo da pele, aparece azulada.
+6. Quando alguém tira sangue, ele sai vermelho escuro, nunca azul.
+7. Os livros de anatomia pintam veia de azul e artéria de vermelho, e isso ajuda a confundir.
+8. Você achava que o sangue era azul? Comenta sim ou não, curte e segue o curiosidade.min.

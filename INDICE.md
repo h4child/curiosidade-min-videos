@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **221 vídeos** (001 a 218).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **222 vídeos** (001 a 230).
 
-**Próximo número livre: 230.**
+**Próximo número livre: 231.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -233,3 +233,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 216 | A gota de chuva não tem forma de gota | Virais | 0:33 | `5-virais/216-a-gota-de-chuva-nao-tem-forma-de-gota` | A gota de chuva não tem forma de gota 🌧️ Gotas pequenas são esferas; as maiores ficam achatadas, como um pão de hambúrguer, e caem a uns 35 km/h. Você imaginava a gota assim? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 217 | Uma moeda jogada do Empire State mata? | Virais | 0:33 | `5-virais/217-uma-moeda-jogada-do-empire-state-mata` | Uma moeda jogada do Empire State Building não mata ninguém 🪙 O ar limita a queda a uns 40 km/h, e a moeda para de acelerar depois de uns 15 m. De qualquer altura acima disso, chega com a mesma velocidade. Você achava que matava? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 218 | O avestruz não enterra a cabeça na areia | Virais | 0:33 | `5-virais/218-o-avestruz-nao-enterra-a-cabeca-na-areia` | O avestruz não enterra a cabeça na areia 🐦 Eles cavam buracos rasos para os ovos e enfiam o bico lá dentro para virá-los. Com perigo, correm a mais de 60 km/h ou deitam o pescoço no chão. Você acreditava nisso? Comenta sim ou não, curte e segue o @curiosidade.min! |
+| 230 | O sangue nas veias não é azul | Virais | 0:35 | `5-virais/230-o-sangue-nas-veias-nao-e-azul` | O sangue nas suas veias não é azul 🩸 Ele é sempre vermelho; sem oxigênio, só fica mais escuro. As veias parecem azuis por causa de como a luz atravessa a pele: o vermelho é absorvido e o azul volta mais para os olhos. Você achava que o sangue era azul? Comenta sim ou não, curte e segue o @curiosidade.min! |

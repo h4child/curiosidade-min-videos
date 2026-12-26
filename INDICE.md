@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **252 vídeos** (001 a 254).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **253 vídeos** (001 a 255).
 
-**Próximo número livre: 255.**
+**Próximo número livre: 256.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -264,3 +264,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 250 | O cérebro não sente dor | Virais | 0:42 | `5-virais/250-o-cerebro-nao-sente-dor` | O cérebro tem 86 bilhões de neurônios, mas o tecido dele não sente dor 🧠 Por isso cirurgiões operam com o paciente acordado. A dor de cabeça vem das meninges, dos vasos, dos músculos e dos nervos ao redor. Dor forte e repentina pede médico. Você já teve dor de cabeça hoje? Comenta sim ou não, curte e segue o @curiosidade.min! |
 | 253 | Apollo 13: o salvamento improvisado | Virais | 0:47 | `5-virais/253-apollo-13-o-salvamento-improvisado` | Eles iam à Lua, mas voltaram graças a um adaptador de fita e capa de manual 🚀 Na Apollo 13, em abril de 1970, um tanque de oxigênio explodiu a caminho da Lua; engenheiros improvisaram um adaptador para os filtros de CO₂ e os três astronautas voltaram vivos. Qual solução improvisada mais te impressiona? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 254 | Titanic: botes para menos da metade | Virais | 0:42 | `5-virais/254-titanic-botes-para-menos-da-metade` | O Titanic tinha botes para menos da metade das pessoas ⚓ O navio bateu num iceberg em 14 de abril de 1912 e afundou em menos de três horas; mais de 1.500 pessoas morreram e cerca de 700 foram salvas pelo Carpathia. Qual história do mar você mais quer conhecer? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 255 | Apollo 13: o ar que quase faltou | Virais | 0:59 | `5-virais/255-apollo-13-o-ar-que-quase-faltou` | O que quase matou os astronautas da Apollo 13 não foi a explosão. Foi o próprio ar. 🚀 Qual improviso você acha mais genial? Comenta aqui, curte e segue @curiosidade.min para mais curiosidades! |

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **257 vídeos** (001 a 259).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **258 vídeos** (001 a 260).
 
-**Próximo número livre: 260.**
+**Próximo número livre: 261.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -269,3 +269,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 257 | Apollo 11: o alarme 1202 | Virais | 1:00 | `5-virais/257-apollo-11-alarme-1202` | Dois minutos antes de pousar na Lua, o computador da nave disparou um alarme que ninguém conhecia 🚀 Qual desses momentos te deixou mais tenso? Comenta uma palavra, curte e segue o curiosidade.min. |
 | 258 | Petrov: o alarme falso | Virais | 1:05 | `5-virais/258-petrov-o-alarme-falso` | Cinco mísseis a caminho da União Soviética, e um homem com poucos minutos para decidir se o mundo ia acabar ☢️ Você teria confiado na máquina ou na sua intuição? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 259 | Gagarin: 10 minutos girando | Virais | 0:56 | `5-virais/259-gagarin-10-minutos-girando` | Yuri Gagarin quase não voltou: durante dez minutos, a cápsula girou sem controle 🚀 Qual desses momentos te deixou mais tenso? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 260 | Arkhipov: o homem que disse não | Virais | 1:07 | `5-virais/260-arkhipov-o-homem-que-disse-nao` | Um submarino soviético cercado, sem contato com Moscou, e um torpedo nuclear pronto para sair ☢️ Você teria tomado a mesma decisão? Comenta uma palavra, curte e segue o @curiosidade.min! |

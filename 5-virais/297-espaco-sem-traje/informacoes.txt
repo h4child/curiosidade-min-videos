@@ -1,0 +1,15 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:54  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D; a Terra usa a foto de satélite Blue Marble da NASA (domínio público). Cena ilustrativa; as falas dos personagens são encenadas. Música de suspense e efeitos sintetizados.
+Fontes:
+- Live Science, quanto tempo alguém sobrevive no espaço sem traje: https://www.livescience.com/space/space-exploration/how-long-could-a-person-survive-in-space-without-a-spacesuit
+- NASA Astrobiology, "Ask an Astrobiologist" (cópia arquivada), soltar o ar e tempo de sobrevivência: https://webarchive.library.unt.edu/eot2008/20090514060415/http://astrobiology.nasa.gov/ask-an-astrobiologist/question/?id=215
+- Space.com, o que acontece com o corpo no vácuo: https://www.space.com/30066-what-happens-to-unprotected-body-in-outer-space.html
+Observações: os tempos (cerca de 15 s até apagar e cerca de 90 s para o socorro) são estimativas aproximadas. O teste citado é o do engenheiro Jim LeBlanc, numa câmara de vácuo, em 14/12/1966. As bolhas e o inchaço foram exagerados para aparecer na tela.
+Créditos de mídia: imagem da Terra da NASA (domínio público).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Live Science, quanto tempo alguém sobrevive no espaço sem traje: https://www.livescience.com/space/space-exploration/how-long-could-a-person-survive-in-space-without-a-spacesuit
+- NASA Astrobiology, "Ask an Astrobiologist" (cópia arquivada), soltar o ar e tempo de sobrevivência: https://webarchive.library.unt.edu/eot2008/20090514060415/http://astrobiology.nasa.gov/ask-an-astrobiologist/question/?id=215
+- Space.com, o que acontece com o corpo no vácuo: https://www.space.com/30066-what-happens-to-unprotected-body-in-outer-space.html

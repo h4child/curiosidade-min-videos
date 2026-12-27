@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **281 vídeos** (001 a 283).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **282 vídeos** (001 a 284).
 
-**Próximo número livre: 284.**
+**Próximo número livre: 285.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -293,3 +293,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 281 | Polo Sul 1911: a corrida Amundsen x Scott | Virais | 1:25 | `5-virais/281-polo-sul-1911-amundsen-e-scott` | Dois homens correram até o ponto mais inóspito da Terra. Um voltou vivo; o outro achou uma bandeira que não era dele 🧭 Você iria ao Polo com cães ou com máquinas? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 282 | Revolta da Chibata: marujos contra os castigos | Virais | 1:21 | `5-virais/282-revolta-da-chibata-1910` | Mais de dois mil marinheiros apontaram canhões para o Rio de Janeiro. Não pediam poder: pediam o fim da chibata ⚓ Você acha que valeu a pena? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 283 | Pompeia: a data da erupção em dúvida | Virais | 1:40 | `5-virais/283-pompeia-a-data-em-duvida` | Um grafite a carvão numa parede de Pompeia colocou em dúvida a data que os livros repetem há séculos 🌋 Qual versão você acha mais convincente? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 284 | A corte portuguesa foge para o Brasil | Virais | 1:27 | `5-virais/284-a-corte-portuguesa-foge-para-o-brasil-1807` | Um príncipe, uma rainha e uma corte inteira fugiram de Lisboa a poucas horas da chegada das tropas de Napoleão 🚢 Você teria embarcado ou ficado em Lisboa? Comenta uma palavra, curte e segue o @curiosidade.min! |

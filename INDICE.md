@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 302.**
+**Próximo número livre: 303.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -318,3 +318,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 299 | A cobra picou… e você NÃO amarra nem chupa o veneno?! | Virais | 0:58 | `5-virais/299-picada-de-cobra` | Sem torniquete, sem corte, sem sucção: lavar e correr pro hospital |
 | 300 | Fio caiu no seu carro… e você NÃO sai correndo?! | Virais | 0:55 | `5-virais/300-fio-no-carro` | Fique dentro do carro; só saia se houver fogo, com os pés juntos |
 | 301 | Sua língua grudou no poste gelado… e você NÃO puxa?! | Virais | 0:52 | `5-virais/301-lingua-no-metal` | Metal gelado: não puxe; sopre quente ou use água morna |
+| 302 | Uma onda de melado vem na sua direção… dá pra fugir andando? | Virais | 0:53 | `5-virais/302-onda-de-melado` | Boston, 1919: a onda de melado que matou 21 pessoas |

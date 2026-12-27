@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **260 vídeos** (001 a 262).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **261 vídeos** (001 a 263).
 
-**Próximo número livre: 263.**
+**Próximo número livre: 264.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -272,3 +272,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 260 | Arkhipov: o homem que disse não | Virais | 1:07 | `5-virais/260-arkhipov-o-homem-que-disse-nao` | Um submarino soviético cercado, sem contato com Moscou, e um torpedo nuclear pronto para sair ☢️ Você teria tomado a mesma decisão? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 261 | Wright: 12 segundos | Virais | 1:05 | `5-virais/261-wright-12-segundos` | O primeiro voo da história durou só 12 segundos, e quase ninguém viu ✈️ Qual voo você queria ter visto ao vivo? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 262 | Bolsa 1929: a grande queda | Virais | 1:18 | `5-virais/262-bolsa-1929-a-grande-queda` | Em 1929 a bolsa de Nova York desabou, e o telégrafo das cotações chegou a ficar horas atrasado 📉 Você sabia que a recuperação levou 25 anos? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 263 | Hindenburg: fogo em 40 segundos | Virais | 0:54 | `5-virais/263-hindenburg-fogo-em-40-segundos` | Um dirigível de mais de 200 metros virou uma bola de fogo em menos de 40 segundos, diante das câmeras 🔥 Você teria embarcado numa viagem dessas? Comenta uma palavra, curte e segue o @curiosidade.min! |

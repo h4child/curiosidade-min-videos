@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **275 vídeos** (001 a 277).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **276 vídeos** (001 a 278).
 
-**Próximo número livre: 278.**
+**Próximo número livre: 279.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -287,3 +287,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 275 | Maratona de 1896: o grego que venceu | Virais | 1:10 | `5-virais/275-maratona-1896-o-grego-que-venceu` | Ele nunca tinha vencido nada importante, e virou herói numa corrida de 40 km 🏃 Você correria 40 km por um país inteiro? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 276 | Primeira volta ao mundo: só 18 voltaram | Virais | 1:10 | `5-virais/276-primeira-volta-ao-mundo-magalhaes-elcano` | De cerca de 250 homens, só 18 voltaram. E o comandante nem estava entre eles ⛵ Você aguentaria três anos no mar? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 277 | Trégua de Natal de 1914 | Virais | 1:17 | `5-virais/277-tregua-de-natal-1914` | No meio de uma guerra, soldados inimigos largaram as armas e cantaram juntos na noite de Natal 🎄 Qual música faria você baixar as armas? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 278 | Tutancâmon: tudo começou com um degrau | Virais | 1:05 | `5-virais/278-tutancamon-um-degrau-1922` | A maior descoberta da arqueologia começou com um único degrau, achado debaixo de uma cabana de operários 🏺 Você entraria numa tumba selada? Comenta uma palavra, curte e segue o @curiosidade.min! |

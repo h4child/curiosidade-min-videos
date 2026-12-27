@@ -1,0 +1,8 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D (cozinha, bonecos com rosto mais realista, celular caindo na água, placa por dentro, arroz). Cena ilustrativa e simplificada; as falas dos personagens são encenadas. Música de suspense e efeitos sintetizados.
+Fontes:
+- Apple, alerta de líquido no iPhone (não usar arroz, calor externo nem ar comprimido; bater com o conector para baixo; até um dia): https://support.apple.com/en-us/102643
+- iFixit, arroz não salva celular molhado e a corrosão começa logo: https://www.ifixit.com/News/30047
+Observações: a orientação da Apple é para iPhone; desligar, não carregar e levar à assistência são cuidados gerais. O celular e a placa do vídeo são genéricos, sem marca.
+Créditos de mídia: nenhuma mídia de terceiros.

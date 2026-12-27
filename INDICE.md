@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 292.**
+**Próximo número livre: 293.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -301,3 +301,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 289 | A areia movediça te pegou… e você deita?! | Virais | 0:50 | `5-virais/289-areia-movedica-voce-deita` | Não puxe com força: deite, espalhe o peso, mexa as pernas devagar e saia rolando. |
 | 290 | Tem um furo na janela do seu avião… e você fica tranquilo?! | Virais | 0:56 | `5-virais/290-furo-na-janela-do-aviao` | A janela tem três vidros e o furinho é de propósito: o de fora segura a pressão, o do meio fica de reserva. |
 | 291 | Seu elevador despencou… e você não pula?! | Virais | 0:51 | `5-virais/291-elevador-despencando` | elevador em queda, pulo, freio de segurança e Otis em 1854 |
+| 292 | Seu celular caiu na água… e você não põe no arroz?! | Virais | 0:48 | `5-virais/292-celular-no-arroz` | celular molhado: arroz não salva, o que fazer |

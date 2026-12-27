@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 309.**
+**Próximo número livre: 310.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -325,3 +325,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 306 | Caiu um raio e você corre pra debaixo da ÁRVORE?! | Virais | 0:49 | `5-virais/306-raio-e-a-arvore` | Raio: árvore não protege; entre em casa ou carro |
 | 307 | Buraco até o outro lado do mundo | Virais | 0:51 | `5-virais/307-buraco-ate-o-japao` | De São Paulo você sairia no mar, ao sul do Japão |
 | 308 | Jacaré: correr em zigue-zague? | Virais | 0:48 | `5-virais/308-jacare-zigue-zague` | Zigue-zague é mito: corra reto e longe da água |
+| 309 | Ferroada de abelha: como tirar o ferrão | Virais | 0:47 | `5-virais/309-ferroada-de-abelha` | Tire o ferrão depressa; a demora é o que mais pesa |

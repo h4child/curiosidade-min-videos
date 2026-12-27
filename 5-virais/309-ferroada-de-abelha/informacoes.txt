@@ -1,0 +1,17 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:47  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de um jardim com abelhas e uma vista de perto da pele com o ferrão. Cenas ilustrativas, fora de escala; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Visscher e colegas, "Removing bee stings", The Lancet (cópia na UC Riverside): https://bees.ucr.edu/bee-sting-removal
+- American Family Physician, retirada rápida do ferrão: https://www.aafp.org/afp/2023/0200/letter-bee-stinger-removal
+- American Academy of Dermatology, como tratar a ferroada: https://www.aad.org/public/everyday-care/injured-skin/bites/treat-bee-sting
+- Mayo Clinic, ferroada de abelha: https://www.mayoclinic.org/diseases-conditions/bee-stings/diagnosis-treatment/drc-20353874
+Observações: vários guias recomendam raspar o ferrão para não apertar a bolsa; o estudo citado é pequeno e não achou diferença relevante entre raspar e beliscar. Informação geral, não substitui atendimento médico. No Brasil, o SAMU atende pelo 192.
+Créditos de mídia: fotografia 360° (iluminação) e textura do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Visscher e colegas, "Removing bee stings", The Lancet (cópia na UC Riverside): https://bees.ucr.edu/bee-sting-removal
+- American Family Physician, retirada rápida do ferrão: https://www.aafp.org/afp/2023/0200/letter-bee-stinger-removal
+- American Academy of Dermatology, como tratar a ferroada: https://www.aad.org/public/everyday-care/injured-skin/bites/treat-bee-sting
+- Mayo Clinic, ferroada de abelha: https://www.mayoclinic.org/diseases-conditions/bee-stings/diagnosis-treatment/drc-20353874

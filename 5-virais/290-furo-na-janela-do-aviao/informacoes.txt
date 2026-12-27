@@ -1,0 +1,10 @@
+Tem um furo na janela do seu avião… e você fica tranquilo?!
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:56  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o passageiro. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D (cabine, voo por fora, três vidros com rosto). Cena ilustrativa; as falas do passageiro são encenadas.
+Fontes:
+- TIME, o furo na janela do avião: https://time.com/4725944/tiny-hole-airplane-windows-travel
+- Gizmodo, entrevista com engenheiro da GKN Aerospace: https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371
+- Citi FM, reprodução do texto de Mark Vanhoenacker (vidro do meio assume e o vazamento é reposto): https://citifmonline.com/?p=122650
+Observações: "quase meia tonelada" é conta própria (cerca de 8 psi sobre uma janela de 112 a 140 polegadas quadradas: 400 a 500 kg). A temperatura de -50 °C é a típica de altitude de cruzeiro.
+Créditos de mídia: nenhuma mídia de terceiros; música e efeitos sintetizados.

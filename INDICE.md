@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 290.**
+**Próximo número livre: 291.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -299,3 +299,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 287 | Seu carro caiu no rio… e você abre a janela?! | Virais | 0:56 | `5-virais/287-carro-no-rio-abre-a-janela` | Seu carro caiu no rio. A primeira coisa a fazer é abrir a JANELA 🚗🌊 Você abriria a janela ou fecharia tudo? Comenta "abro" ou "fecho", curte, segue o @curiosidade.min e manda pra quem dirige! |
 | 288 | Sua panela pegou fogo… e você pega uma tampa?! | Virais | 0:50 | `5-virais/288-panela-em-chamas-pega-a-tampa` | Água nunca: ela afunda no óleo, vira vapor e joga o fogo para cima. Tampa de metal, de lado, e gás desligado. |
 | 289 | A areia movediça te pegou… e você deita?! | Virais | 0:50 | `5-virais/289-areia-movedica-voce-deita` | Não puxe com força: deite, espalhe o peso, mexa as pernas devagar e saia rolando. |
+| 290 | Tem um furo na janela do seu avião… e você fica tranquilo?! | Virais | 0:56 | `5-virais/290-furo-na-janela-do-aviao` | A janela tem três vidros e o furinho é de propósito: o de fora segura a pressão, o do meio fica de reserva. |

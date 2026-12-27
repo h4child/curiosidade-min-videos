@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **268 vídeos** (001 a 270).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **269 vídeos** (001 a 271).
 
-**Próximo número livre: 271.**
+**Próximo número livre: 272.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -280,3 +280,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 268 | Eclipse de 1919: a luz curvou | Virais | 1:11 | `5-virais/268-eclipse-1919-a-luz-curvou` | Um eclipse de poucos minutos, numa cidade do Ceará, ajudou a provar que Einstein tinha razão 🌑 Você cruzaria o oceano para fotografar um eclipse? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 269 | Lei Áurea: a lei de duas linhas | Virais | 0:59 | `5-virais/269-lei-aurea-duas-linhas` | Uma lei de duas linhas encerrou mais de 300 anos de escravidão no Brasil 📜 Você sabia que a lei tinha só dois artigos? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 270 | Machu Picchu: a cidade que não estava perdida | Virais | 1:01 | `5-virais/270-machu-picchu-nao-estava-perdida` | Machu Picchu nunca esteve realmente perdida 🏔️ Você sabia que moradores já viviam lá? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 271 | Nona Sinfonia: o maestro que não ouviu os aplausos | Virais | 0:52 | `5-virais/271-nona-sinfonia-o-maestro-surdo` | O compositor mais famoso do mundo não ouviu os aplausos da própria obra-prima 🎼 Você já ouviu essa música sem saber de onde vinha? Comenta uma palavra, curte e segue o @curiosidade.min! |

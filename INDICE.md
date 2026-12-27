@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **279 vídeos** (001 a 281).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **280 vídeos** (001 a 282).
 
-**Próximo número livre: 282.**
+**Próximo número livre: 283.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -291,3 +291,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 279 | Muro de Berlim: um erro na TV o derrubou | Virais | 1:07 | `5-virais/279-muro-de-berlim-um-erro-na-tv` | Em 9 de novembro de 1989, uma resposta atrapalhada numa coletiva de imprensa abriu o Muro de Berlim 🧱 Que queda de muro você gostaria de ver hoje? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 280 | Jenner e a primeira vacina | Virais | 1:20 | `5-virais/280-jenner-a-primeira-vacina-1796` | O começo do fim da varíola foi uma ordenhadeira com feridas na mão 🐄 Qual doença você gostaria de ver desaparecer? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 281 | Polo Sul 1911: a corrida Amundsen x Scott | Virais | 1:25 | `5-virais/281-polo-sul-1911-amundsen-e-scott` | Dois homens correram até o ponto mais inóspito da Terra. Um voltou vivo; o outro achou uma bandeira que não era dele 🧭 Você iria ao Polo com cães ou com máquinas? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 282 | Revolta da Chibata: marujos contra os castigos | Virais | 1:21 | `5-virais/282-revolta-da-chibata-1910` | Mais de dois mil marinheiros apontaram canhões para o Rio de Janeiro. Não pediam poder: pediam o fim da chibata ⚓ Você acha que valeu a pena? Comenta uma palavra, curte e segue o @curiosidade.min! |

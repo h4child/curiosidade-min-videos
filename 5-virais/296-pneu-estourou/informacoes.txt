@@ -1,0 +1,13 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some em 2,5 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com estrada, céu, asfalto e grama fotografados, carro em movimento, pneu estourando com faíscas e fumaça. Cena encenada; a rodada do carro é uma ilustração do risco. Música de suspense e efeitos sintetizados.
+Fontes:
+- NHTSA (agência de segurança no trânsito dos EUA), pneus e o que fazer num estouro: https://www.nhtsa.gov/vehicle-safety/tires
+- Travelers, como controlar o carro num estouro de pneu: https://www.travelers.com/resources/auto/safe-driving/tips-for-handling-a-tire-blowout
+Observações: cada situação é diferente; em curva, pista molhada ou com pouco espaço, priorize manter o controle e sinalizar. No Brasil, use também o triângulo de sinalização.
+Créditos de mídia: céu, estrada, asfalto e grama do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NHTSA (agência de segurança no trânsito dos EUA), pneus e o que fazer num estouro: https://www.nhtsa.gov/vehicle-safety/tires
+- Travelers, como controlar o carro num estouro de pneu: https://www.travelers.com/resources/auto/safe-driving/tips-for-handling-a-tire-blowout

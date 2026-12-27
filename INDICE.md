@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 296.**
+**Próximo número livre: 297.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -312,3 +312,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 |---|---|---|
 | C1 | Rotatória salva vidas (0:46) | `6-comerciais/c1-rotatoria-salva-vidas` |
 | C2 | O prego que erraram (0:42) | `6-comerciais/c2-o-prego-que-erraram` |
+| 296 | O pneu estourou a cem por hora… e você NÃO freia?! | Virais | 0:45 | `5-virais/296-pneu-estourou` | Segure firme, não freie de repente, desacelere e encoste |

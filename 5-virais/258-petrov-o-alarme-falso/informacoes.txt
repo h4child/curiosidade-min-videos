@@ -1,0 +1,6 @@
+Petrov: o alarme falso
+Série: Virais (reels de fatos históricos)  |  Duração: 1:05  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
+Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
+Fontes: The New York Times, BBC, CIA (reconstituição do incidente), American Physical Society, Chatham House (relatório sobre incidentes nucleares), Smithsonian Magazine. Fato: alarme de 26/09/1983 após 00h14, cinco mísseis indicados pelo sistema Oko, Petrov classificou como falso; causa: reflexo do sol em nuvens altas. Cenas e bonecos são ilustrativos; os diálogos não são reproduzidos.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **255 vídeos** (001 a 257).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **257 vídeos** (001 a 259).
 
-**Próximo número livre: 258.**
+**Próximo número livre: 260.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -267,3 +267,5 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 255 | Apollo 13: o ar que quase faltou | Virais | 0:59 | `5-virais/255-apollo-13-o-ar-que-quase-faltou` | O que quase matou os astronautas da Apollo 13 não foi a explosão. Foi o próprio ar. 🚀 Qual improviso você acha mais genial? Comenta aqui, curte e segue @curiosidade.min para mais curiosidades! |
 | 256 | Titanic: 37 segundos | Virais | 0:55 | `5-virais/256-titanic-37-segundos` | 37 segundos: foi o tempo entre o aviso do vigia e a batida do Titanic ⚓ Você teria conseguido desviar a tempo? Comenta uma palavra, curte e segue o curiosidade.min. |
 | 257 | Apollo 11: o alarme 1202 | Virais | 1:00 | `5-virais/257-apollo-11-alarme-1202` | Dois minutos antes de pousar na Lua, o computador da nave disparou um alarme que ninguém conhecia 🚀 Qual desses momentos te deixou mais tenso? Comenta uma palavra, curte e segue o curiosidade.min. |
+| 258 | Petrov: o alarme falso | Virais | 1:05 | `5-virais/258-petrov-o-alarme-falso` | Cinco mísseis a caminho da União Soviética, e um homem com poucos minutos para decidir se o mundo ia acabar ☢️ Você teria confiado na máquina ou na sua intuição? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 259 | Gagarin: 10 minutos girando | Virais | 0:56 | `5-virais/259-gagarin-10-minutos-girando` | Yuri Gagarin quase não voltou: durante dez minutos, a cápsula girou sem controle 🚀 Qual desses momentos te deixou mais tenso? Comenta uma palavra, curte e segue o @curiosidade.min! |

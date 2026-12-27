@@ -1,0 +1,6 @@
+Gagarin: 10 minutos girando
+Série: Virais (reels de fatos históricos)  |  Duração: 0:56  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
+Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
+Fontes: ESA, BBC, FAI (Federação Aeronáutica Internacional), Astronautix. Fato: voo de 12/04/1961, 108 minutos, retrofoguetes cerca de 42 s, separação tardia do módulo de serviço, ejeção a cerca de 7 km. A fala atribuída a Gagarin ao pousar é relato tradicional. Cenas e bonecos são ilustrativos (o traje laranja não aparece).
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).

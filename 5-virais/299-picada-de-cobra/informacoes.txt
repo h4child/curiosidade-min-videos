@@ -1,0 +1,15 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:58  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D numa trilha com fotografia 360° e plantas escaneadas, close na perna e um pronto-socorro. Cena ilustrativa; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Ministério da Saúde, acidentes ofídicos, perguntas frequentes: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/faq/faq
+- Protocolo clínico do SUS para acidentes ofídicos (resumido): https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-resumido/pcdt-resumido-acidentes-ofidicos/@@display-file/file
+- Instituto Butantan, acidentes com animais peçonhentos: https://butantan.gov.br/visitacao-e-servicos/acidentes-com-animais-peconhentos
+Observações: conteúdo informativo, não substitui atendimento médico. O inchaço e a mancha na perna foram simplificados e exagerados para aparecer na tela.
+Créditos de mídia: fotografia 360°, texturas e plantas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Ministério da Saúde, acidentes ofídicos, perguntas frequentes: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-ofidicos/faq/faq
+- Protocolo clínico do SUS para acidentes ofídicos (resumido): https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-resumido/pcdt-resumido-acidentes-ofidicos/@@display-file/file
+- Instituto Butantan, acidentes com animais peçonhentos: https://butantan.gov.br/visitacao-e-servicos/acidentes-com-animais-peconhentos

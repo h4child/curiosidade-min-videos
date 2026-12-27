@@ -1,0 +1,13 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:52  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D num parque com neve (fotografia 360°), close da língua com cristais de gelo e uma bancada de teste. Cena ilustrativa; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Norwegian SciTech News (NTNU, 2026), "Tundra tongue": https://norwegianscitechnews.com/2026/03/tundra-tongue-the-science-behind-a-very-cold-mistake/
+- Cruz Vermelha do Canadá, língua grudada no poste: https://www.redcross.ca/blog/2017/3/winter-first-aid-kissing-a-post
+Observações: os 54% vêm de testes de laboratório com línguas de porco, não de pessoas. A faixa de -5 a -15 °C é a de maior chance de rasgar nesses testes; a explicação para o frio extremo é uma hipótese. A língua e os cristais de gelo foram exagerados para aparecer na tela.
+Créditos de mídia: fotografia 360°, texturas e modelo do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Norwegian SciTech News (NTNU, 2026), "Tundra tongue": https://norwegianscitechnews.com/2026/03/tundra-tongue-the-science-behind-a-very-cold-mistake/
+- Cruz Vermelha do Canadá, língua grudada no poste: https://www.redcross.ca/blog/2017/3/winter-first-aid-kissing-a-post

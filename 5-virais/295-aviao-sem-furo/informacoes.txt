@@ -1,0 +1,15 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:47  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com hangar, céu, concreto e areia fotografados; bombardeiro quadrimotor genérico modelado para o vídeo (não é réplica de um modelo específico). As falas dos personagens e o matemático desenhado são ilustrativos. Música de suspense e efeitos sintetizados.
+Fontes:
+- Abraham Wald, relatório de 1943 reeditado pelo Center for Naval Analyses (CRC 432): https://apps.dtic.mil/sti/pdfs/ADA091073.pdf
+- American Mathematical Society, "The Legend of Abraham Wald" (o que é fato e o que é lenda): https://www.ams.org/samplings/feature-column/fc-2016-06
+- John D. Cook, o viés de seleção nos bombardeiros: https://www.johndcook.com/blog/2008/01/21/selection-bias-and-bombers
+Observações: o núcleo da história é documentado (Wald estudou a vulnerabilidade a partir dos aviões que voltaram). Detalhes populares, como a discussão com os oficiais, têm pouca documentação e não foram usados como fala real. O quadro com pontos vermelhos é um esquema, não os dados originais.
+Créditos de mídia: hangar, céu, texturas e objetos do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Abraham Wald, relatório de 1943 reeditado pelo Center for Naval Analyses (CRC 432): https://apps.dtic.mil/sti/pdfs/ADA091073.pdf
+- American Mathematical Society, "The Legend of Abraham Wald" (o que é fato e o que é lenda): https://www.ams.org/samplings/feature-column/fc-2016-06
+- John D. Cook, o viés de seleção nos bombardeiros: https://www.johndcook.com/blog/2008/01/21/selection-bias-and-bombers

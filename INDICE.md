@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 295.**
+**Próximo número livre: 296.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -304,3 +304,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 292 | Seu celular caiu na água… e você não põe no arroz?! | Virais | 0:48 | `5-virais/292-celular-no-arroz` | celular molhado: arroz não salva, o que fazer |
 | 293 | Essa água nem ferveu… e pode explodir na sua cara?! | Virais | 0:52 | `5-virais/293-agua-no-micro-ondas` | Água superaquecida numa caneca lisa: ela vira vapor de uma vez quando você mexe |
 | 294 | O mar tá te puxando… e você NÃO nada pra praia?! | Virais | 0:49 | `5-virais/294-corrente-de-retorno` | Corrente de retorno: não lute contra ela; boie e nade para o lado |
+| 295 | O avião volta cheio de furo… e você blinda o MOTOR?! | Virais | 0:47 | `5-virais/295-aviao-sem-furo` | Abraham Wald e o viés do sobrevivente |

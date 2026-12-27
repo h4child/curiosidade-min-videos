@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **273 vídeos** (001 a 275).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **274 vídeos** (001 a 276).
 
-**Próximo número livre: 276.**
+**Próximo número livre: 277.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -285,3 +285,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 273 | Rosa Parks: cansada de ceder | Virais | 1:13 | `5-virais/273-rosa-parks-cansada-de-ceder` | Ela não estava cansada do trabalho. Estava cansada de ceder 🚌 Você teria coragem de ficar sentado? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 274 | Marie Curie: os cadernos que ainda brilham | Virais | 1:08 | `5-virais/274-marie-curie-dois-nobels` | Os cadernos dela ainda são radioativos, e vão continuar assim por mais de mil anos ☢️ Que cientista você quer ver num vídeo? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 275 | Maratona de 1896: o grego que venceu | Virais | 1:10 | `5-virais/275-maratona-1896-o-grego-que-venceu` | Ele nunca tinha vencido nada importante, e virou herói numa corrida de 40 km 🏃 Você correria 40 km por um país inteiro? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 276 | Primeira volta ao mundo: só 18 voltaram | Virais | 1:10 | `5-virais/276-primeira-volta-ao-mundo-magalhaes-elcano` | De cerca de 250 homens, só 18 voltaram. E o comandante nem estava entre eles ⛵ Você aguentaria três anos no mar? Comenta uma palavra, curte e segue o @curiosidade.min! |

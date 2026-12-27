@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 288.**
+**Próximo número livre: 289.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -297,3 +297,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 285 | O dia em que a Mona Lisa sumiu do Louvre | Virais | 1:32 | `5-virais/285-mona-lisa-o-roubo-de-1911` | Em 1911, o quadro mais famoso do mundo desapareceu e ninguém notou por quase um dia. Qual obra de arte você mais gostaria de ver de perto? Conta nos comentários. Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 286 | Seis homens e um papagaio cruzaram o Pacífico numa jangada | Virais | 1:28 | `5-virais/286-kon-tiki-1947-101-dias-no-mar` | Em 1947, seis homens e um papagaio atravessaram o Pacífico numa jangada de madeira, sem motor. Você toparia atravessar o oceano numa jangada? Conta nos comentários. Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 287 | Seu carro caiu no rio… e você abre a janela?! | Virais | 0:56 | `5-virais/287-carro-no-rio-abre-a-janela` | Seu carro caiu no rio. A primeira coisa a fazer é abrir a JANELA 🚗🌊 Você abriria a janela ou fecharia tudo? Comenta "abro" ou "fecho", curte, segue o @curiosidade.min e manda pra quem dirige! |
+| 288 | Sua panela pegou fogo… e você pega uma tampa?! | Virais | 0:50 | `5-virais/288-panela-em-chamas-pega-a-tampa` | Água nunca: ela afunda no óleo, vira vapor e joga o fogo para cima. Tampa de metal, de lado, e gás desligado. |

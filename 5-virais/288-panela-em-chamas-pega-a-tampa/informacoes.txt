@@ -1,0 +1,11 @@
+Sua panela pegou fogo… e você pega uma tampa?!
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:50  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o vizinho. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D (câmera contínua, corte da panela por dentro, volta no tempo). Cena ilustrativa; a fala do vizinho é encenada.
+Fontes:
+- Bombeiros de Cambridge (EUA), com orientação da NFPA: desligar o fogo, tampar, não mover a panela: https://www.cambridgema.gov/cfd/News/2023/05/cookingfiresafety
+- Estado de Minas: tampa de metal e nunca água: https://www.em.com.br/emfoco/?p=254696
+- ScienceABC: por que a água piora o fogo no óleo (afunda e expande cerca de 1.700 vezes): https://www.scienceabc.com/eyeopeners/does-water-make-a-grease-fire-worse-why.html
+- Guia do governo de Massachusetts em português: https://www.mass.gov/doc/cooking-fire-and-burn-safety-portuguese/download
+Observações: as temperaturas mostradas na tela são ilustrativas (o ponto em que o óleo pega fogo varia). A bola de fogo é uma cena imaginada, desfeita em seguida. Os Bombeiros de Minas Gerais orientam quem não tem treinamento a sair, isolar o local, não jogar água e ligar 193 (https://tribunademinas.com.br/noticias/regiao/29-12-2025/cozinha-fogo.html?amp=1); por isso o vídeo e a legenda dizem para sair e ligar se o fogo crescer.
+Créditos de mídia: nenhuma mídia de terceiros; música e efeitos sintetizados.

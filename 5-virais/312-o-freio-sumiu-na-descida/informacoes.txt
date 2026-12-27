@@ -1,0 +1,17 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de uma descida de serra com carro, pinheiros, placas e área de escape de brita. Cenas ilustrativas; personagens e falas são encenados; velocidades mostradas são ilustrativas. Música de suspense e efeitos sintetizados.
+Fontes:
+- Agência de Transportes da Nova Zelândia (NZTA), falha nos freios: https://www.nzta.govt.nz/driving-skills/learn-to-drive/roadcode/general-road-code/about-driving/hazards-and-emergencies/tips-for-handling-driving-emergencies
+- Ministério dos Transportes de Ontário, manual do motorista: https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies
+- Departamento de Trânsito da Pensilvânia, emergências ao volante: https://www.pa.gov/agencies/dmv/resources/driver-safety-and-vehicle-maintenance/emergency-driving-tactics
+- RACV (Austrália), o que fazer se o freio falhar: https://www.racv.com.au/royalauto/transport/cars/what-to-do-if-your-brakes-fail.html
+Observações: orientação geral. Em carro com freio de estacionamento eletrônico, o funcionamento em emergência varia: veja o manual. Não desligue o motor nem coloque em ponto morto com o carro andando. Depois de parar, não siga viagem.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Agência de Transportes da Nova Zelândia (NZTA), falha nos freios: https://www.nzta.govt.nz/driving-skills/learn-to-drive/roadcode/general-road-code/about-driving/hazards-and-emergencies/tips-for-handling-driving-emergencies
+- Ministério dos Transportes de Ontário, manual do motorista: https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-emergencies
+- Departamento de Trânsito da Pensilvânia, emergências ao volante: https://www.pa.gov/agencies/dmv/resources/driver-safety-and-vehicle-maintenance/emergency-driving-tactics
+- RACV (Austrália), o que fazer se o freio falhar: https://www.racv.com.au/royalauto/transport/cars/what-to-do-if-your-brakes-fail.html

@@ -1,0 +1,9 @@
+A areia movediça te pegou… e você deita?!
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:50  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D (câmera contínua, chão em corte, água soltando a areia). Cena ilustrativa; as falas do amigo são encenadas.
+Fontes:
+- National Geographic: https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/
+- Wikipedia, Quicksand: https://en.wikipedia.org/wiki/Quicksand
+Observações: puxar um pé a 1 cm/s exige força comparável à de levantar um carro médio; a areia movediça tem cerca de 2 g/ml e o corpo cerca de 1 g/ml.
+Créditos de mídia: nenhuma mídia de terceiros; música e efeitos sintetizados.

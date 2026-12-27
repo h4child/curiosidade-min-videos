@@ -1,0 +1,13 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de uma sala com aquário e do mundo dentro dele (peixinhos, plantas, bolhas, dois botões). Cenas ilustrativas; personagens e falas são encenados; o peixe é desenhado e os experimentos estão simplificados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Live Science, a memória do peixinho dourado (entrevista com o biólogo Culum Brown): https://www.livescience.com/goldfish-memory.html
+- BBC, estudo da Universidade de Oxford (2022) sobre peixinhos que medem distância: https://www.bbc.com/news/uk-england-oxfordshire-63242200
+Observações: a ideia de que o peixe reconhece o dono é baseada principalmente em relatos, não em prova. No estudo de Oxford o peixe aprendeu a nadar cerca de 70 cm para ganhar comida.
+Créditos de mídia: fotografia 360° (iluminação) do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Live Science, a memória do peixinho dourado (entrevista com o biólogo Culum Brown): https://www.livescience.com/goldfish-memory.html
+- BBC, estudo da Universidade de Oxford (2022) sobre peixinhos que medem distância: https://www.bbc.com/news/uk-england-oxfordshire-63242200

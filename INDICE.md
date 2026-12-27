@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 304.**
+**Próximo número livre: 305.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -320,3 +320,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 301 | Sua língua grudou no poste gelado… e você NÃO puxa?! | Virais | 0:52 | `5-virais/301-lingua-no-metal` | Metal gelado: não puxe; sopre quente ou use água morna |
 | 302 | Uma onda de melado vem na sua direção… dá pra fugir andando? | Virais | 0:53 | `5-virais/302-onda-de-melado` | Boston, 1919: a onda de melado que matou 21 pessoas |
 | 303 | Só 23 pessoas… e duas fazem aniversário no MESMO dia?! | Virais | 0:55 | `5-virais/303-mesmo-aniversario` | Aniversário: com 23 pessoas, chance acima de 50% |
+| 304 | Três corações e sangue AZUL: que bicho é esse?! | Virais | 0:48 | `5-virais/304-polvo-tres-coracoes` | Polvo: 3 corações, sangue azul e neurônios nos braços |

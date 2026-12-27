@@ -1,0 +1,15 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de um aquário com polvo, pedras, algas, peixes e bolhas; corações e neurônios mostrados por transparência. Cena ilustrativa; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Museu de História Natural de Londres, sobre polvos: https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html
+- BBC Earth, Octopus facts: https://www.bbcearth.com/factfiles/animals/molluscs/octopus
+- Wikipedia (inglês), "Octopus": https://en.wikipedia.org/wiki/Octopus
+Observações: as posições dos corações e os pontos que representam neurônios são esquemáticos. O braço solto na cena ilustra observações de braços amputados; nenhum animal foi usado.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Museu de História Natural de Londres, sobre polvos: https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html
+- BBC Earth, Octopus facts: https://www.bbcearth.com/factfiles/animals/molluscs/octopus
+- Wikipedia (inglês), "Octopus": https://en.wikipedia.org/wiki/Octopus

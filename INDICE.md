@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **272 vídeos** (001 a 274).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **273 vídeos** (001 a 275).
 
-**Próximo número livre: 275.**
+**Próximo número livre: 276.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -284,3 +284,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 272 | Pedra de Roseta: a chave dos hieróglifos | Virais | 1:15 | `5-virais/272-pedra-de-roseta-a-lingua-perdida` | Uma pedra quebrada, usada como entulho numa parede, destravou uma língua que ninguém lia havia séculos 🏺 Qual é a escrita mais antiga que você já viu? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 273 | Rosa Parks: cansada de ceder | Virais | 1:13 | `5-virais/273-rosa-parks-cansada-de-ceder` | Ela não estava cansada do trabalho. Estava cansada de ceder 🚌 Você teria coragem de ficar sentado? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 274 | Marie Curie: os cadernos que ainda brilham | Virais | 1:08 | `5-virais/274-marie-curie-dois-nobels` | Os cadernos dela ainda são radioativos, e vão continuar assim por mais de mil anos ☢️ Que cientista você quer ver num vídeo? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 275 | Maratona de 1896: o grego que venceu | Virais | 1:10 | `5-virais/275-maratona-1896-o-grego-que-venceu` | Ele nunca tinha vencido nada importante, e virou herói numa corrida de 40 km 🏃 Você correria 40 km por um país inteiro? Comenta uma palavra, curte e segue o @curiosidade.min! |

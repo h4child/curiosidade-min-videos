@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **277 vídeos** (001 a 279).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **278 vídeos** (001 a 280).
 
-**Próximo número livre: 280.**
+**Próximo número livre: 281.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -289,3 +289,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 277 | Trégua de Natal de 1914 | Virais | 1:17 | `5-virais/277-tregua-de-natal-1914` | No meio de uma guerra, soldados inimigos largaram as armas e cantaram juntos na noite de Natal 🎄 Qual música faria você baixar as armas? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 278 | Tutancâmon: tudo começou com um degrau | Virais | 1:05 | `5-virais/278-tutancamon-um-degrau-1922` | A maior descoberta da arqueologia começou com um único degrau, achado debaixo de uma cabana de operários 🏺 Você entraria numa tumba selada? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 279 | Muro de Berlim: um erro na TV o derrubou | Virais | 1:07 | `5-virais/279-muro-de-berlim-um-erro-na-tv` | Em 9 de novembro de 1989, uma resposta atrapalhada numa coletiva de imprensa abriu o Muro de Berlim 🧱 Que queda de muro você gostaria de ver hoje? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 280 | Jenner e a primeira vacina | Virais | 1:20 | `5-virais/280-jenner-a-primeira-vacina-1796` | O começo do fim da varíola foi uma ordenhadeira com feridas na mão 🐄 Qual doença você gostaria de ver desaparecer? Comenta uma palavra, curte e segue o @curiosidade.min! |

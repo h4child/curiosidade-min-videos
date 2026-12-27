@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **253 vídeos** (001 a 255).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **255 vídeos** (001 a 257).
 
-**Próximo número livre: 256.**
+**Próximo número livre: 258.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -265,3 +265,5 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 253 | Apollo 13: o salvamento improvisado | Virais | 0:47 | `5-virais/253-apollo-13-o-salvamento-improvisado` | Eles iam à Lua, mas voltaram graças a um adaptador de fita e capa de manual 🚀 Na Apollo 13, em abril de 1970, um tanque de oxigênio explodiu a caminho da Lua; engenheiros improvisaram um adaptador para os filtros de CO₂ e os três astronautas voltaram vivos. Qual solução improvisada mais te impressiona? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 254 | Titanic: botes para menos da metade | Virais | 0:42 | `5-virais/254-titanic-botes-para-menos-da-metade` | O Titanic tinha botes para menos da metade das pessoas ⚓ O navio bateu num iceberg em 14 de abril de 1912 e afundou em menos de três horas; mais de 1.500 pessoas morreram e cerca de 700 foram salvas pelo Carpathia. Qual história do mar você mais quer conhecer? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 255 | Apollo 13: o ar que quase faltou | Virais | 0:59 | `5-virais/255-apollo-13-o-ar-que-quase-faltou` | O que quase matou os astronautas da Apollo 13 não foi a explosão. Foi o próprio ar. 🚀 Qual improviso você acha mais genial? Comenta aqui, curte e segue @curiosidade.min para mais curiosidades! |
+| 256 | Titanic: 37 segundos | Virais | 0:55 | `5-virais/256-titanic-37-segundos` | 37 segundos: foi o tempo entre o aviso do vigia e a batida do Titanic ⚓ Você teria conseguido desviar a tempo? Comenta uma palavra, curte e segue o curiosidade.min. |
+| 257 | Apollo 11: o alarme 1202 | Virais | 1:00 | `5-virais/257-apollo-11-alarme-1202` | Dois minutos antes de pousar na Lua, o computador da nave disparou um alarme que ninguém conhecia 🚀 Qual desses momentos te deixou mais tenso? Comenta uma palavra, curte e segue o curiosidade.min. |

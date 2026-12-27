@@ -1,0 +1,6 @@
+Apollo 11: o alarme 1202
+Série: Virais (reels de fatos históricos)  |  Duração: 1:00  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
+Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
+Fontes (NASA): Apollo 11 Mission Report, Apollo by the Numbers (SP-4029) e Apollo 11 Lunar Surface Journal. Pontos conferidos: alarmes 1202/1201 e 'GO' de Houston, controle manual a cerca de 600 pés para sobrevoar a cratera de pedras, luz de combustível baixo 72 s antes do pouso, pouso às 20:17:39-40 UT, cerca de 45 s de combustível restante (relatório de missão). Cenas e bonecos são ilustrativos.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).

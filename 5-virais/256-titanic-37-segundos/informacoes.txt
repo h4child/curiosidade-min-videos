@@ -1,0 +1,6 @@
+Titanic: 37 segundos
+Série: Virais (reels de fatos históricos)  |  Duração: 0:55  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
+Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
+Fontes: National Archives dos EUA (They Said It Couldn't Sink), Royal Museums Greenwich (capacidade de 1.178 nos 20 botes), Scientific American (37 s entre o aviso e a batida) e relatório do inquérito britânico. Números de mortos variam entre 1.503 e 1.517 conforme a fonte; a narração diz mais de mil e quinhentos. Fato: aviso do vigia, 3 badaladas, batida pelo lado de estibordo, naufrágio em menos de 3 h. Nada inventado: cenas e bonecos são ilustrativos.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).

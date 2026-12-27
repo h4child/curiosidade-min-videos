@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **271 vídeos** (001 a 273).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **272 vídeos** (001 a 274).
 
-**Próximo número livre: 274.**
+**Próximo número livre: 275.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -283,3 +283,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 271 | Nona Sinfonia: o maestro que não ouviu os aplausos | Virais | 0:52 | `5-virais/271-nona-sinfonia-o-maestro-surdo` | O compositor mais famoso do mundo não ouviu os aplausos da própria obra-prima 🎼 Você já ouviu essa música sem saber de onde vinha? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 272 | Pedra de Roseta: a chave dos hieróglifos | Virais | 1:15 | `5-virais/272-pedra-de-roseta-a-lingua-perdida` | Uma pedra quebrada, usada como entulho numa parede, destravou uma língua que ninguém lia havia séculos 🏺 Qual é a escrita mais antiga que você já viu? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 273 | Rosa Parks: cansada de ceder | Virais | 1:13 | `5-virais/273-rosa-parks-cansada-de-ceder` | Ela não estava cansada do trabalho. Estava cansada de ceder 🚌 Você teria coragem de ficar sentado? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 274 | Marie Curie: os cadernos que ainda brilham | Virais | 1:08 | `5-virais/274-marie-curie-dois-nobels` | Os cadernos dela ainda são radioativos, e vão continuar assim por mais de mil anos ☢️ Que cientista você quer ver num vídeo? Comenta uma palavra, curte e segue o @curiosidade.min! |

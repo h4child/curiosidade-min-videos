@@ -1,0 +1,11 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:55  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de uma festa com convidados, balões, confete e linhas ligando cada par de pessoas. Cena ilustrativa; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Wikipedia (inglês), "Birthday problem": https://en.wikipedia.org/wiki/Birthday_problem
+Observações: a conta considera 365 dias igualmente prováveis e ignora o 29 de fevereiro. Na vida real os nascimentos não são bem distribuídos, o que aumenta um pouco a chance. Valores: 23 pessoas 50,7%; 50 pessoas 97%; 70 pessoas 99,9%. A data "14 MAR" é só um exemplo.
+Créditos de mídia: fotografia 360° e textura do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Wikipedia (inglês), "Birthday problem": https://en.wikipedia.org/wiki/Birthday_problem

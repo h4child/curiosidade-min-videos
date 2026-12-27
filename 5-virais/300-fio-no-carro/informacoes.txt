@@ -1,0 +1,13 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:55  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de uma rua à noite com chuva, carro, poste e fio partido. Cena ilustrativa; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Cemig, dicas de segurança com a eletricidade nas ruas: https://www.cemig.com.br/noticia/dicas-e-orientacoes/12-dicas-de-seguranca-com-a-eletricidade-nas-ruas/
+- Orientações da Equatorial sobre fiação caída em carro (Diário do Pará): https://diariodopara.com.br/para/saiba-o-que-fazer-quando-a-fiacao-eletrica-cair-sobre-o-carro/
+Observações: na vida real o fio pode estar energizado sem soltar faísca nem fazer barulho; os raios e as faíscas são recurso visual. A distância segura varia entre as distribuidoras (10 metros ou mais); quanto mais longe, melhor. Os anéis no chão ilustram a tensão de passo.
+Créditos de mídia: fotografia 360° e textura do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Cemig, dicas de segurança com a eletricidade nas ruas: https://www.cemig.com.br/noticia/dicas-e-orientacoes/12-dicas-de-seguranca-com-a-eletricidade-nas-ruas/
+- Orientações da Equatorial sobre fiação caída em carro (Diário do Pará): https://diariodopara.com.br/para/saiba-o-que-fazer-quando-a-fiacao-eletrica-cair-sobre-o-carro/

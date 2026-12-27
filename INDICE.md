@@ -305,3 +305,10 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 293 | Essa água nem ferveu… e pode explodir na sua cara?! | Virais | 0:52 | `5-virais/293-agua-no-micro-ondas` | Água superaquecida numa caneca lisa: ela vira vapor de uma vez quando você mexe |
 | 294 | O mar tá te puxando… e você NÃO nada pra praia?! | Virais | 0:49 | `5-virais/294-corrente-de-retorno` | Corrente de retorno: não lute contra ela; boie e nade para o lado |
 | 295 | O avião volta cheio de furo… e você blinda o MOTOR?! | Virais | 0:47 | `5-virais/295-aviao-sem-furo` | Abraham Wald e o viés do sobrevivente |
+
+## Comerciais (fora da numeração)
+
+| Código | Título | Pasta |
+|---|---|---|
+| C1 | Rotatória salva vidas (0:46) | `6-comerciais/c1-rotatoria-salva-vidas` |
+| C2 | O prego que erraram (0:42) | `6-comerciais/c2-o-prego-que-erraram` |

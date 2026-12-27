@@ -218,3 +218,5 @@ Formato: `https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/
 - 248 Por que há pedras entre os trilhos do trem: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/248-por-que-ha-pedras-entre-os-trilhos-do-trem/video.mp4
 - 249 Os inuítes não têm 100 palavras para neve: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/249-os-inuites-nao-tem-100-palavras-para-neve/video.mp4
 - 250 O cérebro não sente dor: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/5-virais/250-o-cerebro-nao-sente-dor/video.mp4
+- C1 Rotatória salva vidas: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/6-comerciais/c1-rotatoria-salva-vidas/video.mp4
+- C2 O prego que erraram: https://raw.githubusercontent.com/h4child/curiosidade-min-videos/main/6-comerciais/c2-o-prego-que-erraram/video.mp4

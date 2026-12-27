@@ -1,0 +1,10 @@
+Seu carro caiu no rio… e você abre a janela?!
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:56  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o motorista rival. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D (câmera contínua, linha d'água, tela dividida). Cena ilustrativa; a fala do rival é encenada.
+Fontes:
+- Gordon Giesbrecht (Universidade de Manitoba), testes de carros submersos, NPR/WHYY: https://whyy.org/npr-story/car-submerged-underwater-escape/
+- IFLScience: https://www.iflscience.com/how-common-safety-myths-about-submerged-cars-may-actually-kill-69780
+- JEMS: https://www.jems.com/patient-care/a-tried-and-true-approach-to-escaping-from-sinking-vehicles-and-the-guy-behind-the-testing/
+Observações: o tempo de flutuação varia conforme o carro e a fonte (30 s a 2 min). Os quilos na porta são cálculo próprio (pressão média da água x área, porta de cerca de 1,1 m de largura: 100 kg com 43 cm de água, 200 kg com 60 cm, 500 kg com 95 cm). O martelinho quebra vidro temperado, não o laminado.
+Créditos de mídia: nenhuma mídia de terceiros; música e efeitos sintetizados.

@@ -1,0 +1,17 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:51  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de um quintal com um buraco, o mar, o globo, um corte da Terra e o interior de um túnel. Cenas ilustrativas; personagens e falas são encenados. O corte da Terra não está em escala exata e o túnel é uma experiência imaginária. Música de suspense e efeitos sintetizados.
+Fontes:
+- A. Klotz, "The gravity tunnel in a non-uniform Earth" (cerca de 38 minutos): https://arxiv.org/abs/1308.1342
+- Science (AAAS), queda através da Terra: https://www.science.org/content/article/how-long-would-it-take-you-fall-through-earth
+- NASA, camadas e temperatura da Terra: https://science.nasa.gov/earth/facts
+- Ponto oposto a São Paulo: https://antipode.com/pages/sao-paulo-coordinates
+Observações: os 38 minutos valem para um túnel sem ar, sem atrito e sem a rotação da Terra; o cálculo antigo, com densidade igual em todo o planeta, dá 42 minutos. A temperatura do centro é uma estimativa (entre 5.200 e 6.000 graus, conforme a fonte).
+Créditos de mídia: mapa da Terra NASA Blue Marble (domínio público); fotografia 360° e texturas do Poly Haven (CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- A. Klotz, "The gravity tunnel in a non-uniform Earth" (cerca de 38 minutos): https://arxiv.org/abs/1308.1342
+- Science (AAAS), queda através da Terra: https://www.science.org/content/article/how-long-would-it-take-you-fall-through-earth
+- NASA, camadas e temperatura da Terra: https://science.nasa.gov/earth/facts
+- Ponto oposto a São Paulo: https://antipode.com/pages/sao-paulo-coordinates

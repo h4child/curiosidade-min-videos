@@ -1,19 +1,17 @@
-180 - A bússola não aponta para o Polo Norte de verdade
-Duração: 0:46 | 1080x1920 30 fps | filmagem real (Pexels) com destaques rastreados + 3D onde não há como filmar (núcleo, dois nortes, interferência), jogo de câmeras, voz Narrador (Antonio)
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:51  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Refeito em 27/12/2026 no padrão atual (substitui a versão com filmagem real, que nunca foi ao Instagram). Voz: edge-tts pt-BR-AntonioNeural, com segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; o fim emenda no começo.
+Visual: animação 3D de um campo com bússola de latão, a Terra cortada ao meio (crosta, manto, núcleo externo líquido e núcleo interno), linhas do campo magnético, os dois polos, o ímã e o celular que desviam a agulha. Cena ilustrativa: o ângulo entre os dois polos, a declinação (14°) e o movimento do polo magnético estão exagerados para dar para ver; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- NOAA NCEI, Wandering of the Geomagnetic Poles: https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles
+- NOAA NCEI, Magnetic Declination: https://www.ncei.noaa.gov/products/magnetic-declination
+- USGS, How does the Earth's core generate a magnetic field?: https://www.usgs.gov/faqs/how-does-earths-core-generate-a-magnetic-field
+- USGS, What is declination?: https://www.usgs.gov/faqs/what-declination
+Observações: o polo norte magnético (WMM2025) fica a cerca de 470 km do polo geográfico e se desloca na ordem de dezenas de km por ano (a NOAA cita ~55 km/ano para o levantamento mais recente), por isso "centenas de quilômetros" e "todo ano". A declinação varia com o lugar e o tempo; o valor do desenho é só ilustrativo. Um ímã ou celular perto da bússola pode desviar a agulha.
+Créditos de mídia: fotografia 360° (iluminação) e textura de grama do Poly Haven (domínio público, CC0).
 
-Roteiro:
-A bússola não aponta para o Polo Norte de verdade, e quase ninguém percebe isso.
-Dentro da agulha existe um ímã minúsculo, que gira livre sobre um pino.
-No fundo da Terra, ferro líquido se mexe sem parar e cria um campo magnético gigante.
-As linhas desse campo saem de um polo, dão a volta no planeta e entram no outro.
-A agulha se alinha com essas linhas, e a ponta vermelha aponta para o norte magnético.
-Só que o norte magnético fica a centenas de quilômetros do geográfico, e se move todo ano.
-Esse ângulo se chama declinação, e os mapas trazem o valor para corrigir.
-Por isso um ímã ou um celular por perto pode enganar a agulha.
-Toda bússola conversa com o ferro líquido que gira dentro do planeta.
-Você já usou uma bússola de verdade? Comenta sim ou não, e segue para ver outras máquinas.
-
-Fatos/fontes (conferidos em 23/12/2026): NOAA NCEI 'Wandering of the Geomagnetic Poles' (WMM2025: polo norte magnético a 85,76°N, cerca de 470 km do polo geográfico; desloca-se ~30-55 km por ano); NOAA NCEI 'Magnetic Declination' (declinação = ângulo entre norte magnético e verdadeiro); USGS 'How does the Earth's core generate a magnetic field?' (convecção do ferro líquido do núcleo externo gera o campo).
-Áudio: narração Antonio, música sintetizada e efeitos sonoros (whoosh nas trocas de cena, pings nos rótulos, estrondo do núcleo, clique da agulha, zumbido da interferência).
-
-Filmagens reais (licença Pexels, uso livre): 1793508 (bússola vista de cima, Miguel Á. Padriñán), 37438142 (limalha de ferro sob ímã, Nancy Zjaba), 8028798 (mãos com bússola de latão, Anastasia Shuraeva), 5417203 (mão com bússola junto ao mar, cottonbro studio). As linhas, círculos, N/S e o ângulo sobre a bússola são desenhados sobre a imagem, seguindo a ponta vermelha da agulha quadro a quadro. Não achei filmagem livre de ímã/celular desviando a agulha; essa cena e as do núcleo da Terra e dos dois nortes são animação 3D.
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NOAA NCEI, Wandering of the Geomagnetic Poles: https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles
+- NOAA NCEI, Magnetic Declination: https://www.ncei.noaa.gov/products/magnetic-declination
+- USGS, How does the Earth's core generate a magnetic field?: https://www.usgs.gov/faqs/how-does-earths-core-generate-a-magnetic-field
+- USGS, What is declination?: https://www.usgs.gov/faqs/what-declination

@@ -1,16 +1,17 @@
-A tempestade que deu a volta em Saturno
-Série: Virais (reels curtos com gancho)  |  Duração: 0:35  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 7 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:52  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Refeito em 27/12/2026 no padrão atual (substitui a versão com vídeo da NASA, que nunca foi ao Instagram). Voz: edge-tts pt-BR-AntonioNeural, com segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; o fim emenda no começo.
+Visual: animação 3D de Saturno com anéis, a tempestade que cresce e dá a volta, a sonda Cassini, uma Terra em escala (raio de 6.371 km) e uma cabine com janela. Cena ilustrativa: tamanhos e posições seguem as medidas das fontes, mas a aparência da tempestade é desenhada; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- NASA/JPL, Cassini Chronicles Life of Saturn's Giant Storm (2011): https://www.jpl.nasa.gov/news/cassini-chronicles-life-of-saturns-giant-storm
+- NASA/JPL, Cassini Sees Burp at Saturn After Large Storm (2012): https://www.jpl.nasa.gov/news/nasas-cassini-sees-burp-at-saturn-after-large-storm
+- NASA/JPL, Cassini Watches Storm Choke on Its Own Tail (2013): https://www.jpl.nasa.gov/news/nasas-cassini-watches-storm-choke-on-its-own-tail
+- Sánchez-Lavega et al., Icarus 2012 (a tempestade deu a volta em ~50 dias; ~280.000 km de circunferência): https://www.sciencedirect.com/science/article/abs/pii/S0019103512002151
+Observações: a tempestade surgiu em 5/12/2010. A NASA fala em ~15.000 km de norte a sul e ~300.000 km de circunferência (estudos de solo dão ~280.000 km); "dois meses" vem de estudos que citam 50 a 90 dias. A cabeça da tempestade durou ~200 dias. O aquecimento da estratosfera é citado como ~60 a 83 K conforme o estudo, daí "quase oitenta graus" (valor da NASA); o etileno chegou a ~100 vezes o esperado e a origem ainda é desconhecida. Grandes tempestades assim se repetem a cada ~30 anos terrestres (um ano de Saturno).
+Créditos de mídia: nenhuma imagem de terceiros; tudo desenhado em 3D por código.
 
-Fatos: A 'Grande Mancha Branca' de Saturno surge aproximadamente a cada ano saturniano (~30 anos terrestres); a de dezembro de 2010 foi observada pela Cassini, cercou o planeta em ~6 meses (extensão >300.000 km) e aqueceu a estratosfera em dezenas de graus; detectou-se etileno em quantidade inesperada. Mídia: 'Saturn's Record-Setting Storm' (NASA GSFC, 2012, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Saturn's Record-Setting Storm (NASA, id GSFC_20121025_Saturn_m11038_Storm, domínio público)
-Música: sintetizada (sem direitos).
-Roteiro
-1. Em dois mil e dez, um ponto branco apareceu em Saturno e virou uma das maiores tempestades já vistas.
-2. Em poucos meses ela se esticou até dar a volta completa no planeta, mais de trezentos mil quilômetros.
-3. Perto dela, a Terra seria só uma bolinha.
-4. No infravermelho, dava para ver a tempestade esquentando a atmosfera lá no alto.
-5. Ela esquentou a alta atmosfera em dezenas de graus e até criou um gás que ninguém tinha visto lá, o etileno.
-6. Quem viu tudo de perto foi a sonda Cassini, que já estava em órbita de Saturno.
-7. Tempestades assim aparecem a cada trinta anos, mais ou menos, e essa durou uns seis meses.
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NASA/JPL, Cassini Chronicles Life of Saturn's Giant Storm (2011): https://www.jpl.nasa.gov/news/cassini-chronicles-life-of-saturns-giant-storm
+- NASA/JPL, Cassini Sees Burp at Saturn After Large Storm (2012): https://www.jpl.nasa.gov/news/nasas-cassini-sees-burp-at-saturn-after-large-storm
+- NASA/JPL, Cassini Watches Storm Choke on Its Own Tail (2013): https://www.jpl.nasa.gov/news/nasas-cassini-watches-storm-choke-on-its-own-tail
+- Sánchez-Lavega et al., Icarus 2012 (a tempestade deu a volta em ~50 dias; ~280.000 km de circunferência): https://www.sciencedirect.com/science/article/abs/pii/S0019103512002151

@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **266 vídeos** (001 a 268).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **267 vídeos** (001 a 269).
 
-**Próximo número livre: 269.**
+**Próximo número livre: 270.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -278,3 +278,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 266 | Krakatoa: o som mais alto da história | Virais | 0:58 | `5-virais/266-krakatoa-o-som-mais-alto` | O som mais alto da história foi ouvido a quase 5 mil km de distância 🌋 Você moraria perto de um vulcão? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 267 | Telefone: venha aqui, quero ver o senhor | Virais | 1:11 | `5-virais/267-telefone-venha-aqui` | As primeiras palavras num telefone foram só um pedido para o assistente vir à sala 📞 Você ainda faz ligações de voz? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 268 | Eclipse de 1919: a luz curvou | Virais | 1:11 | `5-virais/268-eclipse-1919-a-luz-curvou` | Um eclipse de poucos minutos, numa cidade do Ceará, ajudou a provar que Einstein tinha razão 🌑 Você cruzaria o oceano para fotografar um eclipse? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 269 | Lei Áurea: a lei de duas linhas | Virais | 0:59 | `5-virais/269-lei-aurea-duas-linhas` | Uma lei de duas linhas encerrou mais de 300 anos de escravidão no Brasil 📜 Você sabia que a lei tinha só dois artigos? Comenta uma palavra, curte e segue o @curiosidade.min! |

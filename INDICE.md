@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **258 vídeos** (001 a 260).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **260 vídeos** (001 a 262).
 
-**Próximo número livre: 261.**
+**Próximo número livre: 263.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -270,3 +270,5 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 258 | Petrov: o alarme falso | Virais | 1:05 | `5-virais/258-petrov-o-alarme-falso` | Cinco mísseis a caminho da União Soviética, e um homem com poucos minutos para decidir se o mundo ia acabar ☢️ Você teria confiado na máquina ou na sua intuição? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 259 | Gagarin: 10 minutos girando | Virais | 0:56 | `5-virais/259-gagarin-10-minutos-girando` | Yuri Gagarin quase não voltou: durante dez minutos, a cápsula girou sem controle 🚀 Qual desses momentos te deixou mais tenso? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 260 | Arkhipov: o homem que disse não | Virais | 1:07 | `5-virais/260-arkhipov-o-homem-que-disse-nao` | Um submarino soviético cercado, sem contato com Moscou, e um torpedo nuclear pronto para sair ☢️ Você teria tomado a mesma decisão? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 261 | Wright: 12 segundos | Virais | 1:05 | `5-virais/261-wright-12-segundos` | O primeiro voo da história durou só 12 segundos, e quase ninguém viu ✈️ Qual voo você queria ter visto ao vivo? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 262 | Bolsa 1929: a grande queda | Virais | 1:18 | `5-virais/262-bolsa-1929-a-grande-queda` | Em 1929 a bolsa de Nova York desabou, e o telégrafo das cotações chegou a ficar horas atrasado 📉 Você sabia que a recuperação levou 25 anos? Comenta uma palavra, curte e segue o @curiosidade.min! |

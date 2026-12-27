@@ -1,0 +1,6 @@
+Telefone: venha aqui, quero ver o senhor
+Série: Virais (reels de fatos históricos)  |  Duração: 1:11  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
+Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
+Fontes: Library of Congress (Alexander Graham Bell Family Papers e Everyday Mysteries), Science Museum (Londres), Britannica, ETHW. Fato: patente 174.465 em 07/03/1876, pedido em 14/02, primeira fala inteligível em 10/03/1876 conforme o caderno de Bell; as palavras exatas são debatidas. A exclamação de Dom Pedro II é relato. Cenas e bonecos são ilustrativos.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).

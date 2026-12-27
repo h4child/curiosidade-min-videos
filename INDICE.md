@@ -1,8 +1,8 @@
 # Índice dos vídeos
 
-Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **264 vídeos** (001 a 266).
+Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **265 vídeos** (001 a 267).
 
-**Próximo número livre: 267.**
+**Próximo número livre: 268.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -276,3 +276,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 264 | Penicilina: o bolor esquecido | Virais | 1:05 | `5-virais/264-penicilina-o-bolor-esquecido` | Uma placa esquecida e um bolor azul-esverdeado mudaram a medicina para sempre 🧫 O que pesou mais: o acaso ou o trabalho em equipe? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 265 | Maracanazo 1950: o silêncio do Maracanã | Virais | 0:59 | `5-virais/265-maracanazo-1950-silencio` | Quase 200 mil pessoas já comemoravam uma vitória que nunca aconteceu ⚽ O excesso de confiança pesou mais do que o talento? Comenta uma palavra, curte e segue o @curiosidade.min! |
 | 266 | Krakatoa: o som mais alto da história | Virais | 0:58 | `5-virais/266-krakatoa-o-som-mais-alto` | O som mais alto da história foi ouvido a quase 5 mil km de distância 🌋 Você moraria perto de um vulcão? Comenta uma palavra, curte e segue o @curiosidade.min! |
+| 267 | Telefone: venha aqui, quero ver o senhor | Virais | 1:11 | `5-virais/267-telefone-venha-aqui` | As primeiras palavras num telefone foram só um pedido para o assistente vir à sala 📞 Você ainda faz ligações de voz? Comenta uma palavra, curte e segue o @curiosidade.min! |

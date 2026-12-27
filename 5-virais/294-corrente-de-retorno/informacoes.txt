@@ -1,0 +1,17 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:49  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some em 2,4 s; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com luz e areia fotografadas, ondas quebrando e corredor da corrente visto de cima. Cena ilustrativa; as falas dos personagens são encenadas. Música de suspense e efeitos sintetizados.
+Fontes:
+- NOAA (EUA), como sobreviver a uma corrente de retorno: https://nhc.noaa.gov/rip-currents/survive.html
+- NOAA, o que é a corrente de retorno: https://oceanservice.noaa.gov/education/tutorial_currents/03coastal3.html
+- Serviço Nacional de Meteorologia dos EUA, ela não puxa para o fundo: https://www.weather.gov/news/211309-7ripcurrent
+- Serviço de Parques dos EUA, velocidade e largura: https://www.nps.gov/guis/planyourvisit/rip-currents.htm
+Observações: a maioria das correntes é bem mais lenta que 2 m/s; esse valor é o das mais fortes. A parte calminha entre as ondas é um sinal comum, mas nem toda corrente é visível. Setas e cores são ilustrativas.
+Créditos de mídia: modelos 3D, texturas e luz do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NOAA (EUA), como sobreviver a uma corrente de retorno: https://nhc.noaa.gov/rip-currents/survive.html
+- NOAA, o que é a corrente de retorno: https://oceanservice.noaa.gov/education/tutorial_currents/03coastal3.html
+- Serviço Nacional de Meteorologia dos EUA, ela não puxa para o fundo: https://www.weather.gov/news/211309-7ripcurrent
+- Serviço de Parques dos EUA, velocidade e largura: https://www.nps.gov/guis/planyourvisit/rip-currents.htm

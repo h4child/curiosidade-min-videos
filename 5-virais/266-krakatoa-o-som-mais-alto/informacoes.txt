@@ -1,0 +1,6 @@
+Krakatoa: o som mais alto da história
+Série: Virais (reels de fatos históricos)  |  Duração: 0:58  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
+Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
+Fontes: Britannica, NOAA/NCEI, Oregon State University (Volcano World), Encyclopedia of Disaster Relief, Royal Society. Fato: eclosão em 26-27/08/1883, explosão de 10h02, som a cerca de 4.800 km, tsunamis acima de 30 m, 36.417 mortos (contagem oficial). Horários e alturas variam entre fontes. Cenas e bonecos são ilustrativos.
+Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).

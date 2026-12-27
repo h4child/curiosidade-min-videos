@@ -1,0 +1,13 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:53  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de um palco de programa de auditório, com portas de madeira, bodes, carro, uma parede de 100 portas e uma mesa com cartas. Cena ilustrativa; personagens, apresentador, página de revista e envelopes são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Wikipedia, problema de Monty Hall (regras e probabilidades): https://en.wikipedia.org/wiki/Monty_Hall_problem
+- Wikipedia, Marilyn vos Savant (coluna de 1990 na revista Parade e as cartas): https://en.wikipedia.org/wiki/Marilyn_vos_Savant
+Observações: o resultado de 2 em 3 vale quando o apresentador sabe onde está o carro, sempre abre um bode e sempre oferece a troca. O número de cartas é aproximado (cerca de 10 mil, segundo as fontes).
+Créditos de mídia: textura de madeira do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Wikipedia, problema de Monty Hall (regras e probabilidades): https://en.wikipedia.org/wiki/Monty_Hall_problem
+- Wikipedia, Marilyn vos Savant (coluna de 1990 na revista Parade e as cartas): https://en.wikipedia.org/wiki/Marilyn_vos_Savant

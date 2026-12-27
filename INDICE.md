@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 306.**
+**Próximo número livre: 307.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -322,3 +322,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 303 | Só 23 pessoas… e duas fazem aniversário no MESMO dia?! | Virais | 0:55 | `5-virais/303-mesmo-aniversario` | Aniversário: com 23 pessoas, chance acima de 50% |
 | 304 | Três corações e sangue AZUL: que bicho é esse?! | Virais | 0:48 | `5-virais/304-polvo-tres-coracoes` | Polvo: 3 corações, sangue azul e neurônios nos braços |
 | 305 | Diga a COR, não a palavra: você consegue? | Virais | 0:50 | `5-virais/305-diga-a-cor` | Efeito Stroop: desafio das cores |
+| 306 | Caiu um raio e você corre pra debaixo da ÁRVORE?! | Virais | 0:49 | `5-virais/306-raio-e-a-arvore` | Raio: árvore não protege; entre em casa ou carro |

@@ -1,0 +1,13 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:50  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de um palco de programa de TV com telão, luzes e uma rodada de desafio. Cena ilustrativa; personagens e falas são encenados. Música de suspense e efeitos sintetizados.
+Fontes:
+- Stroop, J. R. (1935), "Studies of interference in serial verbal reactions", Classics in the History of Psychology: https://psychclassics.yorku.ca/Stroop/
+- Wikipedia (inglês), "Stroop effect": https://en.wikipedia.org/wiki/Stroop_effect
+Observações: as barras "ler" e "ver a cor" são uma ilustração, não dados de um experimento. A palavra em russo na tela significa "verde" e está escrita em vermelho.
+Créditos de mídia: fotografia 360° (iluminação) do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Stroop, J. R. (1935), "Studies of interference in serial verbal reactions", Classics in the History of Psychology: https://psychclassics.yorku.ca/Stroop/
+- Wikipedia (inglês), "Stroop effect": https://en.wikipedia.org/wiki/Stroop_effect

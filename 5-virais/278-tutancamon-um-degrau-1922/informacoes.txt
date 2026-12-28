@@ -1,6 +1,17 @@
 Tutancâmon: tudo começou com um degrau
-Série: Virais (reels de fatos históricos)  |  Duração: 1:05  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Griffith Institute (arquivo Tutankhamun), Smithsonian, National Geographic, Britannica. Fato: degrau em 04/11/1922, primeira espiada em 26/11/1922, morte de Carnarvon em 05/04/1923. A frase de Carter tem versões diferentes. Cenas e bonecos são ilustrativos, sem figurino da época.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:50  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: vale desértico com rochas, degrau escavado na pedra, porta selada, tocha e câmara dourada com baú e máscara dourada em 3D. Música de suspense e efeitos sintetizados.
+Fatos: Em 4/11/1922 a equipe de Howard Carter, com muitos escavadores egípcios e financiada por Lord Carnarvon, achou o topo de uma escada no Vale dos Reis; em 26/11, após abrir uma segunda porta selada, Carter fez um pequeno buraco e espiou à luz de vela; segundo o diário, respondeu "Sim, é maravilhoso"; cerca de 5.400 objetos do jovem rei, morto aos 19 anos, numa tumba pequena e quase intacta; em 5/4/1923 Carnarvon morreu no Cairo de picada de mosquito infectada que evoluiu para septicemia e pneumonia; não há prova confiável de maldição.
+Fontes:
+- Griffith Institute, Tutankhamun: Anatomy of an Excavation
+- Smithsonian Magazine, King Tut
+- Encyclopaedia Britannica, Tutankhamun
+Observações: a frase de Carter tem versões diferentes; ilustrativo, sem figurino da época; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Griffith Institute, Tutankhamun: Anatomy of an Excavation
+- Smithsonian Magazine, King Tut
+- Encyclopaedia Britannica, Tutankhamun

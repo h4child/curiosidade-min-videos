@@ -1,6 +1,19 @@
 Penicilina: o bolor esquecido
-Série: Virais (reels de fatos históricos)  |  Duração: 1:05  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: American Chemical Society (Landmark), Science Museum (Londres), Britannica, National WWII Museum, Oxfordshire Blue Plaques (Dunn School), NobelPrize.org. Fato: 03/09/1928, publicação em 1929, primeiro paciente em 12/02/1941, Nobel 1945. Detalhes de como o bolor chegou à placa são hipóteses. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: laboratório de 1928 com bancada, placa de Petri com bolor em 3D, microscópio, hospital de 1941 e frascos. Música de suspense e efeitos sintetizados.
+Fatos: Em 3/9/1928 Alexander Fleming, no hospital St. Mary's (Londres), viu que bactérias não cresciam em volta de um bolor; a substância era instável e ele não conseguiu purificá-la; publicou em 1929; em 12/2/1941, em Oxford, a equipe de Florey e Chain tratou o policial Albert Alexander, que melhorou mas morreu quando o estoque acabou; produção em massa com ajuda dos EUA por volta de 1944; Nobel de Medicina em 1945 para Fleming, Florey e Chain.
+Fontes:
+- American Chemical Society, Discovery and Development of Penicillin (Landmark)
+- Science Museum, Londres, Alexander Fleming
+- NobelPrize.org, The Nobel Prize in Physiology or Medicine 1945
+- Encyclopaedia Britannica, penicillin
+Observações: os detalhes de como o bolor chegou à placa são hipóteses; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- American Chemical Society, Discovery and Development of Penicillin (Landmark)
+- Science Museum, Londres, Alexander Fleming
+- NobelPrize.org, The Nobel Prize in Physiology or Medicine 1945
+- Encyclopaedia Britannica, penicillin

@@ -1,6 +1,19 @@
 Trégua de Natal de 1914
-Série: Virais (reels de fatos históricos)  |  Duração: 1:17  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Britannica, Imperial War Museums, National Army Museum, National Geographic, HistoryExtra, The Gazette. Fato: trégua não oficial e local, 24 a 26/12/1914, apelo do papa em 07/12/1914. O futebol é contestado pelos historiadores. Cenas e bonecos são ilustrativos, sem uniformes da época.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:56  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: trincheiras congeladas no inverno, arame farpado, pequenas árvores com velas, soldados se encontrando na terra de ninguém; neve e noite. Música de suspense e efeitos sintetizados.
+Fatos: Em dezembro de 1914, cinco meses de guerra e trincheiras congeladas; em 7/12 o papa Bento XV pediu que os canhões se calassem na noite de Natal, e os líderes não aceitaram; na véspera de Natal soldados alemães colocaram pequenas árvores com velas e cantaram Noite Feliz, e os britânicos responderam; no dia de Natal, em alguns pontos, homens saíram das trincheiras, trocaram cigarros e comida e enterraram juntos os mortos; há relatos de partidas de futebol, mas jogos organizados nunca foram bem documentados; foram várias tréguas locais, talvez com 100 mil soldados; os comandos depois proibiram os encontros; a guerra durou até 1918.
+Fontes:
+- Encyclopaedia Britannica, Christmas Truce
+- Imperial War Museums, The Christmas Truce of 1914
+- National Army Museum, Christmas Truce
+- The Gazette, Christmas truce 1914
+Observações: o futebol é contestado pelos historiadores; ilustrativo, sem uniformes da época; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Encyclopaedia Britannica, Christmas Truce
+- Imperial War Museums, The Christmas Truce of 1914
+- National Army Museum, Christmas Truce
+- The Gazette, Christmas truce 1914

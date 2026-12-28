@@ -1,6 +1,17 @@
 Pedra de Roseta: a chave dos hieróglifos
-Série: Virais (reels de fatos históricos)  |  Duração: 1:15  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: British Museum (blog e linha do tempo da decifração), JSTOR Daily, Royal College of Physicians. Fato: achado em julho de 1799 (15/07 é a data mais aceita, relatos vagos), decreto de 196 a.C., Tratado de Alexandria 1801, leitura da Lettre à M. Dacier em 27/09/1822. A frase de Champollion e o desmaio (14/09/1822) são relatos. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:54  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: forte no Egito com areia e soldados, laje de pedra negra com três faixas de escrita, mesa de erudito e letreiros com datas. Música de suspense e efeitos sintetizados.
+Fatos: Em julho de 1799 soldados franceses de Napoleão, num forte perto de Rashid (Roseta), acharam uma laje com hieróglifos, demótico e grego; o grego trazia um decreto de sacerdotes de 196 a.C. em honra de Ptolomeu V; pelo Tratado de Alexandria (1801) a pedra ficou com os britânicos e está no Museu Britânico desde 1802; Thomas Young identificou o nome de Ptolomeu no cartucho; Champollion, comparando com Cleópatra, mostrou que os sinais também representavam sons; apresentou a descoberta à Academia em 27/9/1822.
+Fontes:
+- British Museum, The Rosetta Stone
+- British Museum, linha do tempo da decifração
+- JSTOR Daily, Champollion and the Rosetta Stone
+Observações: a data exata do achado (15/7 é a mais aceita) e a frase e o desmaio de Champollion são relatos; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- British Museum, The Rosetta Stone
+- British Museum, linha do tempo da decifração
+- JSTOR Daily, Champollion and the Rosetta Stone

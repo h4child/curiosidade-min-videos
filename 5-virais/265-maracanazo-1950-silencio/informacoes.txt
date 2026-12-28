@@ -1,6 +1,19 @@
 Maracanazo 1950: o silêncio do Maracanã
-Série: Virais (reels de fatos históricos)  |  Duração: 0:59  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: FIFA (relato do Maracanazo e revisão do torneio), DFB Data Center, AUF, Guinness World Records. Fato: 16/07/1950, Uruguai 2 x 1 Brasil, gols Friaça (47), Schiaffino (66), Ghiggia (79), público oficial 173.850 (estimativas de até 200 mil). A fala atribuída a Ghiggia é relato dele mesmo. Cenas e bonecos são ilustrativos, sem uniformes reais.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: estádio gigante com arquibancadas, campo, bola, placar 2 x 1 e uma multidão em silêncio; figuras de camisa lisa. Música de suspense e efeitos sintetizados.
+Fatos: Em 16/7/1950, no Maracanã, o Brasil precisava de um empate com o Uruguai; Friaça abriu o placar aos 47 minutos do segundo tempo, Schiaffino empatou aos 66 e Ghiggia fez 2 x 1 aos 79; público oficial de 173.850, recorde de uma Copa; o capitão Obdulio Varela reclamou de impedimento para esfriar a torcida (segundo a FIFA).
+Fontes:
+- FIFA, 1950 FIFA World Cup Brazil: Uruguay v Brazil
+- DFB Data Center, Copa de 1950
+- Asociación Uruguaya de Fútbol (AUF)
+- Guinness World Records, largest attendance at a World Cup
+Observações: ilustrativo, sem uniformes reais; a fala atribuída a Ghiggia é relato dele mesmo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- FIFA, 1950 FIFA World Cup Brazil: Uruguay v Brazil
+- DFB Data Center, Copa de 1950
+- Asociación Uruguaya de Fútbol (AUF)
+- Guinness World Records, largest attendance at a World Cup

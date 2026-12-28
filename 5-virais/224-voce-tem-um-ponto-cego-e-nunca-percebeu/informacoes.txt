@@ -1,15 +1,19 @@
 Você tem um ponto cego e nunca percebeu
-Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
-Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
-Fatos e fontes (conferidos em 25/12/2026): O disco óptico não tem fotorreceptores (cones e bastonetes), formando o ponto cego; o cérebro preenche a lacuna com informação do entorno e o campo visual do outro olho compensa; o teste do X e do ponto funciona com um olho fechado a uma certa distância (Exploratorium; American Academy of Ophthalmology; Britannica; NCBI/Neuroscience; Scientific American).
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
-Roteiro
-1. Você tem um ponto cego em cada olho, e nunca percebeu.
-2. Na parte de trás do olho, o nervo óptico sai da retina e ali não existem células sensíveis à luz.
-3. Nesse pedacinho, o olho não enxerga nada.
-4. Seu cérebro preenche essa falha com o que está em volta, e você nem nota.
-5. Dá para testar: tampe o olho esquerdo, olhe o X com o direito e afaste a tela devagar.
-6. A certa distância, o ponto desaparece.
-7. Os dois olhos se ajudam, então o buraco de um é coberto pelo outro.
-8. Você conseguiu ver o ponto sumir? Comenta sim ou não, curte e segue o curiosidade.min.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos num piso de concreto, um olho gigante e um cartão com X e ponto para o teste do ponto cego. Música de suspense e efeitos sintetizados.
+Fatos: O ponto cego corresponde ao disco óptico (cabeça do nervo óptico), região da retina sem fotorreceptores (cones e bastonetes); o cérebro preenche a lacuna com informação do entorno e, com os dois olhos abertos, o campo visual de um olho cobre o ponto cego do outro; no teste do X e do ponto, com um olho fechado, o ponto some a certa distância.
+Fontes:
+- Exploratorium, Blind Spot: https://www.exploratorium.edu/snacks/blind-spot
+- American Academy of Ophthalmology, Blind Spot: https://www.aao.org/eye-health/anatomy/blind-spot
+- Britannica, Blind spot: https://www.britannica.com/science/blind-spot
+- NCBI Bookshelf, Neuroscience, Box A The Blind Spot: http://ncbi.nlm.nih.gov/books/n/neurosci/A816/box/A817?report=objectonly
+Observações: o teste funciona com um olho fechado e a distância certa entre o rosto e a tela; o ponto cego não é uma doença, todo mundo tem. A conversa entre os bonecos é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Exploratorium, Blind Spot: https://www.exploratorium.edu/snacks/blind-spot
+- American Academy of Ophthalmology, Blind Spot: https://www.aao.org/eye-health/anatomy/blind-spot
+- Britannica, Blind spot: https://www.britannica.com/science/blind-spot
+- NCBI Bookshelf, Neuroscience, Box A The Blind Spot: http://ncbi.nlm.nih.gov/books/n/neurosci/A816/box/A817?report=objectonly

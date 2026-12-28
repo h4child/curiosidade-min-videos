@@ -1,15 +1,19 @@
 Cenoura não melhora a visão no escuro
-Série: Virais (reels curtos com gancho)  |  Duração: 0:37  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
-Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
-Fatos e fontes (conferidos em 25/12/2026): O betacaroteno vira vitamina A, necessária para a visão, mas comer além do necessário não dá visão noturna melhor; durante a Segunda Guerra, o Reino Unido espalhou que o sucesso da RAF à noite vinha da cenoura para ocultar o radar aerotransportado, e o governo incentivava o consumo de cenoura (Smithsonian Magazine; Imperial War Museums; BBC; Britannica; Harvard Health).
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
-Roteiro
-1. Comer cenoura não melhora sua visão no escuro.
-2. A cenoura tem betacaroteno, que o corpo transforma em vitamina A, e essa vitamina é importante para a visão.
-3. Mas, se você já tem o suficiente, comer mais cenoura não dá visão de super-herói.
-4. O mito ganhou força na Segunda Guerra Mundial.
-5. A força aérea britânica passou a derrubar bombardeiros alemães à noite com a ajuda de um novo radar, mantido em segredo.
-6. Para esconder isso, espalhou-se que os pilotos enxergavam bem no escuro por comerem muita cenoura.
-7. O governo também incentivava o consumo de cenoura, que era fácil de plantar.
-8. Você acreditava nisso? Comenta sim ou não, curte e segue o curiosidade.min.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos num campo, cenouras em 3D e um radar giratório que aparece quando a narração fala do segredo da guerra. Música de suspense e efeitos sintetizados.
+Fatos: O betacaroteno da cenoura vira vitamina A, necessária para a visão, mas comer além do necessário não dá visão noturna melhor; na Segunda Guerra, o Reino Unido espalhou que o sucesso dos pilotos da RAF à noite vinha da cenoura, para ocultar o radar aerotransportado, e o Ministério da Alimentação incentivava o consumo de cenoura.
+Fontes:
+- Smithsonian Magazine, Carrots Can't Help You See in the Dark: https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484
+- Britannica, One Good Fact about Carrots: https://www.britannica.com/one-good-fact/what-vegetable-was-used-as-propaganda-in-world-war-ii
+- BBC, How Cat's Eyes helped change the world: http://news.bbc.co.uk/2/hi/uk_news/2146171.stm
+- Scientific American, Carrots Improve Your Vision?: https://www.scientificamerican.com/article/fact-or-fiction-carrots-improve-your-vision
+Observações: historiadores discordam sobre quanto a história enganou os alemães (que já conheciam radar); a conversa entre os bonecos é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Smithsonian Magazine, Carrots Can't Help You See in the Dark: https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484
+- Britannica, One Good Fact about Carrots: https://www.britannica.com/one-good-fact/what-vegetable-was-used-as-propaganda-in-world-war-ii
+- BBC, How Cat's Eyes helped change the world: http://news.bbc.co.uk/2/hi/uk_news/2146171.stm
+- Scientific American, Carrots Improve Your Vision?: https://www.scientificamerican.com/article/fact-or-fiction-carrots-improve-your-vision

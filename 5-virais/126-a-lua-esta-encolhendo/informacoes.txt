@@ -1,17 +1,19 @@
 A Lua está encolhendo
-Série: Virais (reels curtos com gancho)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Sem pedido de compartilhar no final.
-Trechos reais: todas as 8 cenas usam vídeo real da NASA como fundo (parte dele são animações/visualizações científicas da própria NASA). Jogo de câmeras: push-in, pull-out e pans variados por cena.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 1:08  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos numa paisagem lunar à noite, uma Lua gigante no céu, uma uva que vira passa e um degrau de falha no chão. Música de suspense e efeitos sintetizados.
+Fatos: A Lua perdeu cerca de 50 m (150 pés) de largura nas últimas centenas de milhões de anos, conforme o interior esfria; a crosta quebradiça forma falhas de empurrão e escarpas (a de Lee-Lincoln tem cerca de 80 m de altura e fica no vale Taurus-Littrow, onde pousou a Apollo 17, em 11/12/1972); os sismógrafos da Apollo registraram 28 terremotos lunares rasos entre 1969 e 1977, de cerca de 2 a 5 na escala Richter, e oito deles ficaram a menos de 30 km de falhas visíveis. A cena é ilustrativa: tamanhos fora de escala.
+Fontes:
+- NASA, Shrinking Moon May Be Generating Moonquakes: https://www.nasa.gov/news-release/shrinking-moon-may-be-generating-moonquakes
+- NASA Science, Lee Lincoln Scarp at the Apollo 17 Landing Site: https://science.nasa.gov/svs/lee-lincoln-scarp-at-the-apollo-17-landing-site
+- NASA, Shrinking Moon Causing Moonquakes and Faults Near Lunar South Pole: https://nasa.gov/earth/moon/shrinking-moon-causing-moonquakes-and-faults-near-lunar-south-pole
+- Watters et al., Nature Geoscience (2019): https://www.nature.com/articles/s41561-019-0362-2
+Observações: o encolhimento é pequeno (cerca de 50 m em um corpo de 3.474 km de diâmetro); a conversa entre os bonecos é encenação do canal; a uva e a passa são só uma comparação usada pela própria NASA.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
 
-Fatos: A Lua encolheu ~50 m nas últimas centenas de milhões de anos conforme o interior esfria; a crosta quebradiça forma falhas de empurrão e escarpas lobadas (visíveis pelo LRO), como a Lee-Lincoln perto do pouso da Apollo 17 (dez/1972). Terremotos lunares rasos foram registrados pelos sismógrafos da Apollo e podem estar ligados a essas falhas; tremores profundos/rasos podem durar >10 min. Mídia: 'Lee Lincoln Scarp at the Apollo 17 Landing Site' (NASA GSFC/LRO, 2019, domínio público).
-Créditos de mídia (domínio público, NASA; baixado por ferramentas/midia.py): Lee Lincoln Scarp at the Apollo 17 Landing Site (NASA, id GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover, domínio público)
-Música: sintetizada (sem direitos).
-Roteiro
-1. A Lua está encolhendo, e dá para ver as rugas que isso deixou na superfície.
-2. O interior da Lua ainda esfria, e tudo que esfria encolhe. Ela já diminuiu uns cinquenta metros.
-3. A crosta é quebradiça e não consegue se dobrar, então ela racha, e um pedaço sobe por cima do outro.
-4. Essas falhas viram degraus de dezenas de metros de altura, as escarpas.
-5. Esta fica perto de onde os astronautas da Apollo Dezessete pousaram, em mil novecentos e setenta e dois.
-6. Quando essas falhas se mexem, a Lua treme: são os terremotos lunares.
-7. Os sismógrafos deixados pela Apollo registraram tremores, e alguns duravam mais de dez minutos.
-8. Por isso a NASA estuda onde construir as futuras bases lunares: o chão da Lua não é tão parado quanto parece.
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NASA, Shrinking Moon May Be Generating Moonquakes: https://www.nasa.gov/news-release/shrinking-moon-may-be-generating-moonquakes
+- NASA Science, Lee Lincoln Scarp at the Apollo 17 Landing Site: https://science.nasa.gov/svs/lee-lincoln-scarp-at-the-apollo-17-landing-site
+- NASA, Shrinking Moon Causing Moonquakes and Faults Near Lunar South Pole: https://nasa.gov/earth/moon/shrinking-moon-causing-moonquakes-and-faults-near-lunar-south-pole
+- Watters et al., Nature Geoscience (2019): https://www.nature.com/articles/s41561-019-0362-2

@@ -1,6 +1,19 @@
 Hindenburg: fogo em 40 segundos
-Série: Virais (reels de fatos históricos)  |  Duração: 0:54  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Britannica, National Archives (EUA), Smithsonian Magazine, Smithsonian National Postal Museum, RSC Education. Fato: 06/05/1937, 97 a bordo, 35 mortos mais 1 em terra, incêndio em cerca de 34 a 40 segundos, narração de Herbert Morrison. Causa: hipótese de descarga estática sobre vazamento de hidrogênio (outra hipótese discute o revestimento da pele); sabotagem foi descartada pelos investigadores. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:51  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: dirigível prateado sobre um campo de pouso ao entardecer, mastro de ancoragem, fogo que consome a estrutura, figuras assistindo. Música de suspense e efeitos sintetizados.
+Fatos: Em 6/5/1937, o Hindenburg tentava pousar em Lakehurst (Nova Jersey) quase meio dia atrasado por tempestades; flutuava com hidrogênio; incêndio perto da cauda e estrutura desabou em cerca de 34 a 40 segundos; dos 97 a bordo, 35 morreram, mais um homem da equipe de terra; Herbert Morrison gravou a frase "Oh, a humanidade!"; causa não provada, explicação mais aceita é descarga estática acendendo hidrogênio que vazava; sabotagem foi descartada pelos investigadores.
+Fontes:
+- Encyclopaedia Britannica, Hindenburg disaster
+- National Archives (EUA), Hindenburg disaster
+- Smithsonian Magazine, What really happened to the Hindenburg
+- Smithsonian National Postal Museum
+Observações: ilustrativo; a causa exata não foi provada; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Encyclopaedia Britannica, Hindenburg disaster
+- National Archives (EUA), Hindenburg disaster
+- Smithsonian Magazine, What really happened to the Hindenburg
+- Smithsonian National Postal Museum

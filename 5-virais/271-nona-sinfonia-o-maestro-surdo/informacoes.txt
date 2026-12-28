@@ -1,6 +1,19 @@
 Nona Sinfonia: o maestro que não ouviu os aplausos
-Série: Virais (reels de fatos históricos)  |  Duração: 0:52  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Britannica, Library of Congress, Boston Symphony Orchestra, Filarmônica de Viena, Unesco, União Europeia. Fato: estreia em 7/05/1824, Umlauf regendo com Beethoven no palco, Ode à Alegria de Schiller, Memória do Mundo em 2001, hino da UE adotado em 1985. A cena em que a cantora vira o compositor é relato (versões variam entre Caroline Unger e outros nomes). Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:47  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: teatro de Viena de 1824 com palco, orquestra de figuras, maestro de costas, cortinas vermelhas e letreiros com data. Música de suspense e efeitos sintetizados.
+Fatos: Estreia em 7/5/1824, em Viena, no teatro Kärntnertor; Beethoven, profundamente surdo, subiu ao palco para marcar o ritmo, mas quem regia de fato a orquestra era Michael Umlauf; primeira vez que um coro cantou numa sinfonia, com o poema Ode à Alegria de Schiller; segundo relatos, no fim uma cantora (Caroline Unger) o virou para ver a plateia aplaudindo; manuscrito é Memória do Mundo da Unesco desde 2001; melodia é o hino da União Europeia desde 1985, sem letra.
+Fontes:
+- Encyclopaedia Britannica, Symphony No. 9 (Beethoven)
+- Library of Congress, Beethoven Ninth Symphony
+- Boston Symphony Orchestra, Beethoven Symphony No. 9
+- UNESCO, Memory of the World: Ninth Symphony
+Observações: a cena da cantora é relato, e as versões variam; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Encyclopaedia Britannica, Symphony No. 9 (Beethoven)
+- Library of Congress, Beethoven Ninth Symphony
+- Boston Symphony Orchestra, Beethoven Symphony No. 9
+- UNESCO, Memory of the World: Ninth Symphony

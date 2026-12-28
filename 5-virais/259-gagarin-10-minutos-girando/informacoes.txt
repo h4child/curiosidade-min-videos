@@ -1,6 +1,19 @@
 Gagarin: 10 minutos girando
-Série: Virais (reels de fatos históricos)  |  Duração: 0:56  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: ESA, BBC, FAI (Federação Aeronáutica Internacional), Astronautix. Fato: voo de 12/04/1961, 108 minutos, retrofoguetes cerca de 42 s, separação tardia do módulo de serviço, ejeção a cerca de 7 km. A fala atribuída a Gagarin ao pousar é relato tradicional. Cenas e bonecos são ilustrativos (o traje laranja não aparece).
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D no espaço: cápsula Vostok esférica girando, Terra ao fundo, retrofoguete, queda e paraquedas; figuras com capacete. Música de suspense e efeitos sintetizados.
+Fatos: Voo de 12/4/1961, 108 minutos; retrofoguetes cerca de 42 s; o módulo de serviço demorou a se separar e a cápsula girou por alguns minutos até as ligações se romperem na reentrada; Gagarin ejetou a cerca de 7 km de altitude e desceu de paraquedas.
+Fontes:
+- ESA, Yuri Gagarin, first human in space
+- BBC News, Yuri Gagarin
+- FAI, Federação Aeronáutica Internacional
+- Astronautix, Vostok 1
+Observações: ilustrativo (o traje laranja não aparece); a fala atribuída a Gagarin ao pousar é relato tradicional e ficou de fora.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- ESA, Yuri Gagarin, first human in space
+- BBC News, Yuri Gagarin
+- FAI, Federação Aeronáutica Internacional
+- Astronautix, Vostok 1

@@ -1,15 +1,19 @@
 O raio é mais quente que o Sol
-Série: Virais (reels curtos com gancho)  |  Duração: 0:31  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
-Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
-Fatos e fontes (conferidos em 25/12/2026): O raio aquece o ar a cerca de 30.000 °C (53.000 °F), aproximadamente cinco vezes a temperatura da superfície do Sol (~5.500 °C); o ar se expande rapidamente criando uma onda de choque, o trovão (NOAA National Weather Service; NOAA/NESDIS; NASA).
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
-Roteiro
-1. Um raio é mais quente que a superfície do Sol.
-2. A superfície do Sol está a uns cinco mil e quinhentos graus Celsius.
-3. O canal de um raio chega a cerca de trinta mil graus, quase cinco vezes mais.
-4. Mas ele dura só uma fração de segundo.
-5. Esse calor súbito aquece o ar à sua volta e o faz se expandir violentamente.
-6. Essa expansão é uma onda de choque, e o que a gente ouve é o trovão.
-7. Por isso o relâmpago é visto antes: a luz chega primeiro, o som chega depois.
-8. Você sabia dessa? Comenta sim ou não, curte e segue o curiosidade.min.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:43  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos numa noite de tempestade, um raio caindo no campo, e placas com as temperaturas do Sol e do raio. Música de suspense e efeitos sintetizados.
+Fatos: O ar no canal do raio pode chegar a cerca de 30.000 °C (50.000 a 54.000 °F), aproximadamente cinco vezes a temperatura da superfície do Sol (cerca de 5.500 °C); o aquecimento súbito expande o ar com violência e cria uma onda de choque, o trovão; a luz chega antes do som; quem ouve trovão já está ao alcance da tempestade.
+Fontes:
+- NOAA/NWS, How Hot Is Lightning?: https://www.weather.gov/safety/lightning-temperature
+- NOAA JetStream, The Sound of Thunder: https://www.noaa.gov/jetstream/lightning/sound-of-thunder
+- NOAA NESDIS, What Causes Lightning and Thunder?: https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-causes-lightning-and-thunder
+- NWS, Understanding Lightning: Thunder: https://www.weather.gov/safety/lightning-science-thunder
+Observações: o raio é uma descarga elétrica; a temperatura é a do ar aquecido no canal e dura uma fração de segundo. A conversa entre os bonecos é encenação do canal. Em tempestade, procure abrigo fechado.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NOAA/NWS, How Hot Is Lightning?: https://www.weather.gov/safety/lightning-temperature
+- NOAA JetStream, The Sound of Thunder: https://www.noaa.gov/jetstream/lightning/sound-of-thunder
+- NOAA NESDIS, What Causes Lightning and Thunder?: https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-causes-lightning-and-thunder
+- NWS, Understanding Lightning: Thunder: https://www.weather.gov/safety/lightning-science-thunder

@@ -1,15 +1,17 @@
 Os inuítes não têm 100 palavras para neve
-Série: Virais (reels curtos com gancho)  |  Área: línguas  |  Duração: 0:42  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
-Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
-Fatos e fontes (conferidos em 25/12/2026): Boas (1911, Handbook of American Indian Languages) cita quatro raízes: aput, qana, piqsirpoq, qimuqsuq; o número inflou até 200 em repetições sucessivas (Laura Martin, American Anthropologist, 1986; Krupnik e Müller-Wille, 2010). Geoffrey K. Pullum, The Great Eskimo Vocabulary Hoax (1991). Línguas eskimo-aleútes são polissintéticas: uma raiz com pós-bases gera palavras sem limite (Language Log; Alaska Native Language Center). Dicionário de Schneider (1985) cita cerca de uma dúzia de palavras básicas para neve em inuktitut (Canadian Encyclopedia); Woodbury estima 1 a 2 dúzias no iupique (ANLC). Em 2025 um estudo de 616 idiomas achou vocabulário de neve excepcional em inuktitut (The Conversation). Inuit é o termo preferido no Canadá.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
-Roteiro
-1. Cem palavras para neve? Esse número é um mito.
-2. A ideia vem de 1911, quando o antropólogo Franz Boas citou quatro raízes de palavras para neve.
-3. Com o tempo, o número foi crescendo: virou 25, depois 50, e até 200.
-4. Em 1991, o linguista Geoffrey Pullum chamou isso de a grande farsa do vocabulário esquimó.
-5. As línguas inuítes juntam raízes e sufixos, então uma só raiz gera palavras sem limite.
-6. Os dicionários mostram cerca de uma dúzia de palavras básicas: um vocabulário rico, mas longe de cem.
-7. Aliás, no Canadá o povo prefere ser chamado de inuíte.
-8. Qual palavra de outra língua você mais gosta? Comenta uma palavra, curte e segue o curiosidade.min.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:46  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos numa planície de neve, montes de gelo em 3D e placas com 4 palavras, 100 palavras e uma dúzia. Música de suspense e efeitos sintetizados.
+Fatos: Franz Boas (1911) citou quatro raízes de palavras para neve; o número inflou até 200 em repetições sucessivas (Laura Martin, 1986); Geoffrey Pullum chamou isso de "A Grande Farsa do Vocabulário Esquimó" (1991); as línguas inuítes juntam raízes e sufixos, e os dicionários mostram cerca de uma dúzia de palavras básicas para neve.
+Fontes:
+- Pullum, G. K., The Great Eskimo Vocabulary Hoax (1991)
+- Martin, L., "Eskimo words for snow": a case study in the genesis and decay of an anthropological example (American Anthropologist, 1986)
+- Krupnik e Müller-Wille, Franz Boas and Inuit Knowledge (2010)
+Observações: no Canadá o povo prefere ser chamado de inuíte; o vídeo não retrata pessoas reais. A conversa entre os bonecos é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Pullum, G. K., The Great Eskimo Vocabulary Hoax (1991)
+- Martin, L., "Eskimo words for snow": a case study in the genesis and decay of an anthropological example (American Anthropologist, 1986)
+- Krupnik e Müller-Wille, Franz Boas and Inuit Knowledge (2010)

@@ -1,6 +1,19 @@
 Machu Picchu: a cidade que não estava perdida
-Série: Virais (reels de fatos históricos)  |  Duração: 1:01  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Britannica, Yale (coleção Bingham), National Geographic, Library of Congress, Unesco. Fato: expedição de 24/07/1911, guia Melchor Arteaga, agricultores já no local, inscrição Lizárraga 1902, edição da National Geographic de abril de 1913, Patrimônio Mundial em 1983. O detalhe do menino que conduziu o grupo vem do relato da National Geographic. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:50  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: ruínas incas em terraços entre montanhas verdes com névoa, lhamas, muros de pedra e letreiros com datas. Música de suspense e efeitos sintetizados.
+Fatos: Em 24/7/1911 o professor americano Hiram Bingham chegou às ruínas guiado por Melchor Arteaga e por um menino da região; já viviam ali famílias de agricultores; há inscrição a carvão com o nome Lizárraga e a data de 1902; a cidade foi construída no século XV, provavelmente na época de Pachacuti, e abandonada depois da conquista espanhola; a National Geographic dedicou uma edição inteira a ela em abril de 1913; Patrimônio Mundial da Unesco desde 1983.
+Fontes:
+- Encyclopaedia Britannica, Machu Picchu
+- Yale Peabody Museum, Hiram Bingham collection
+- National Geographic, abril de 1913
+- UNESCO, Historic Sanctuary of Machu Picchu
+Observações: o detalhe do menino vem do relato da National Geographic; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Encyclopaedia Britannica, Machu Picchu
+- Yale Peabody Museum, Hiram Bingham collection
+- National Geographic, abril de 1913
+- UNESCO, Historic Sanctuary of Machu Picchu

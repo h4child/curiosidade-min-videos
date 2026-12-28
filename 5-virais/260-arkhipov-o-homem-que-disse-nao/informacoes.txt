@@ -1,6 +1,17 @@
 Arkhipov: o homem que disse não
-Série: Virais (reels de fatos históricos)  |  Duração: 1:07  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: National Security Archive (George Washington University), U.S. Naval Institute, The Guardian. Fato: B-59, 27/10/1962, cargas de profundidade de treino, torpedo nuclear a bordo, decisão exigia três oficiais, Arkhipov recusou. Os detalhes das conversas internas vêm de relatos de testemunhas e variam entre fontes; cenas e bonecos são ilustrativos e os diálogos não são reproduzidos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:47  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: interior apertado de submarino com luz vermelha, vapor, três oficiais ao redor de um painel, torpedo, e depois o submarino na superfície. Música de suspense e efeitos sintetizados.
+Fatos: Em 27/10/1962, na crise dos mísseis de Cuba, o submarino soviético B-59 foi atacado com cargas de profundidade de treino por destróieres americanos; sem comunicação com Moscou e com o ar ruim, o capitão Savitsky e o oficial político teriam apoiado lançar o torpedo nuclear; a regra exigia acordo dos três oficiais principais; Vasily Arkhipov discordou; o B-59 subiu à superfície.
+Fontes:
+- National Security Archive (George Washington University), Soviet Submarines and the Cuban Missile Crisis
+- U.S. Naval Institute, Proceedings
+- The Guardian, Vasili Arkhipov
+Observações: detalhes das conversas internas vêm de relatos de testemunhas e variam entre fontes; ilustrativo; diálogos não são reproduzidos.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- National Security Archive (George Washington University), Soviet Submarines and the Cuban Missile Crisis
+- U.S. Naval Institute, Proceedings
+- The Guardian, Vasili Arkhipov

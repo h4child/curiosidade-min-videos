@@ -1,6 +1,19 @@
 Wright: 12 segundos
-Série: Virais (reels de fatos históricos)  |  Duração: 1:05  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Smithsonian National Air and Space Museum, National Park Service (Wright Brothers), Library of Congress, NASA, Britannica. Fato: voos de 17/12/1903 (12 s/36 m, 175 ft, 200 ft e 852 ft/59 s), cinco testemunhas, foto de John Daniels, cara ou coroa vencido por Wilbur que falhou em 14/12. Cenas e bonecos são ilustrativos; os diálogos não são reproduzidos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:49  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: praia de dunas em Kitty Hawk, o Flyer de madeira e tela, vento forte, cinco figuras como testemunhas, moeda no ar e letreiros com tempos. Música de suspense e efeitos sintetizados.
+Fatos: Em 17/12/1903, em Kitty Hawk, Orville pilotou o Flyer por 12 s e cerca de 36 m (vento de cerca de 44 km/h); naquele dia foram quatro voos, o último, de Wilbur, de 59 s e mais de 250 m; cinco testemunhas e a foto de John Daniels; uma rajada danificou o avião depois; o cara ou coroa para quem pilotaria foi ganho por Wilbur, que errou a decolagem em 14/12.
+Fontes:
+- Smithsonian National Air and Space Museum, The Wright Brothers
+- National Park Service, Wright Brothers National Memorial
+- Library of Congress, Wright Brothers Collection
+- Encyclopaedia Britannica, Wright brothers
+Observações: ilustrativo; os diálogos não são reproduzidos; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Smithsonian National Air and Space Museum, The Wright Brothers
+- National Park Service, Wright Brothers National Memorial
+- Library of Congress, Wright Brothers Collection
+- Encyclopaedia Britannica, Wright brothers

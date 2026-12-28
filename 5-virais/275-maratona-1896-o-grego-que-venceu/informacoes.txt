@@ -1,6 +1,17 @@
 Maratona de 1896: o grego que venceu
-Série: Virais (reels de fatos históricos)  |  Duração: 1:10  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Olympics.com (COI), World Athletics (Heritage), Britannica, Comitê Olímpico francês. Fato: Jogos de 6 a 15/04/1896, maratona em 10/04/1896, tempo 2:58:50. Número de largadas e a profissão de Louis variam entre as fontes. Cenas e bonecos são ilustrativos, sem figurino da época.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: estádio de mármore em forma de U, pista de terra, corredores, multidão em volta e letreiros com quilômetros e tempo. Música de suspense e efeitos sintetizados.
+Fatos: Em abril de 1896 Atenas reviveu os Jogos Olímpicos, com 241 atletas de 14 países; a maratona, ideia de Michel Bréal, lembrava o mensageiro lendário de Maratona a Atenas; em 10/4, 17 corredores largaram; Albin Lermusiaux liderou e desistiu depois de 32 km; Edwin Flack assumiu e desabou perto do km 37; Spyridon Louis passou à frente a 4 km da chegada e entrou no estádio Panatenaico sob ovação, terminando em 2h58min50s, mais de sete minutos à frente do segundo, também grego.
+Fontes:
+- Olympics.com (COI), Athens 1896
+- World Athletics Heritage, 1896 Olympic marathon
+- Encyclopaedia Britannica, Spyridon Louis
+Observações: o passado de Louis (carregador de água ou pastor) varia entre fontes; o número de largadas também; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Olympics.com (COI), Athens 1896
+- World Athletics Heritage, 1896 Olympic marathon
+- Encyclopaedia Britannica, Spyridon Louis

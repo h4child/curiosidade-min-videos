@@ -1,15 +1,17 @@
 Einstein não era ruim em matemática
-Série: Virais (reels curtos com gancho)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
-Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
-Fatos e fontes (conferidos em 25/12/2026): Em 1935 o rabino Goldstein mostrou a Einstein um recorte do Ripley's Believe It or Not dizendo que ele reprovou em matemática; Einstein respondeu que nunca foi mal na matéria e que dominava o cálculo antes dos 15 anos (Einstein Archives; Alice Calaprice, The Ultimate Quotable Einstein; Snopes). Aos 16 anos, em 1895, passou nas partes de matemática e ciências da prova de admissão do Politécnico de Zurique, mas não na parte de letras e línguas, e completou o curso na escola cantonal de Aarau (Britannica; Einstein Papers Project).
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
-Roteiro
-1. Einstein não era ruim em matemática.
-2. O boato diz que ele repetiu de ano por causa dela, mas isso nunca aconteceu.
-3. Em 1935, um rabino mostrou a ele um recorte de jornal que dizia isso.
-4. Einstein respondeu que nunca foi mal em matemática, e que antes dos quinze anos já dominava o cálculo diferencial e integral.
-5. O recorte vinha de uma coluna de curiosidades, a Ripley's Acredite Se Quiser.
-6. Na escola de Aarau, na Suíça, as notas dele em matemática e física estavam entre as melhores.
-7. O que ele não passou, aos dezesseis anos, foi na parte de letras da prova de admissão de Zurique. Em matemática e física, foi muito bem.
-8. Você achava que o gênio era ruim em matemática? Comenta sim ou não, curte e segue o curiosidade.min.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:45  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos numa sala de estudos com piso de madeira, um quadro-negro com a fórmula de Einstein e um recorte de jornal de 1935. Música de suspense e efeitos sintetizados.
+Fatos: Em 1935 o rabino Goldstein mostrou a Einstein um recorte do Ripley's Believe It or Not dizendo que ele reprovou em matemática; Einstein respondeu que nunca foi mal na matéria e que dominava o cálculo antes dos 15 anos. Em 1895, aos 16 anos, passou nas partes de matemática e ciências da prova de admissão do Politécnico de Zurique, mas não na de letras e línguas.
+Fontes:
+- Britannica, Albert Einstein: https://www.britannica.com/biography/Albert-Einstein
+- Einstein Archives Online (Hebrew University of Jerusalem): https://alberteinstein.info/
+- Alice Calaprice, The Ultimate Quotable Einstein (Princeton University Press, 2011)
+Observações: a frase de Einstein é citada em coletâneas a partir de uma carta de 1935; a conversa entre os bonecos é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Britannica, Albert Einstein: https://www.britannica.com/biography/Albert-Einstein
+- Einstein Archives Online (Hebrew University of Jerusalem): https://alberteinstein.info/
+- Alice Calaprice, The Ultimate Quotable Einstein (Princeton University Press, 2011)

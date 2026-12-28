@@ -1,0 +1,15 @@
+Série: Virais (padrão "vivo e focado", ver RELATORIO-VIDEOS-VIVOS.md)  |  Duração: 0:48  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D de uma praia com mar recuando, peixes no fundo, onda e morro. Cenas ilustrativas e encenadas: os personagens, as falas e a aparência da menina não são retratos das pessoas reais. Música de suspense e efeitos sintetizados.
+Fontes:
+- NOAA, sinais naturais de tsunami: https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis
+- Guia de tsunami do programa dos EUA (NTHMP): https://www.weather.gov/media/itic-car/hawaii_information/nthmptsunamiinfoguide.pdf
+- Escritório da ONU para Redução de Desastres (UNDRR), Tilly Smith: http://www.undrr.org/news/nine-examples-tsunami-readiness-turning-warnings-life-saving-action
+Observações: o mar pode não recuar antes de um tsunami; qualquer um dos sinais já é motivo para sair. Siga também os alertas oficiais. Tilly Smith tinha 10 anos em 26 de dezembro de 2004, na praia de Mai Khao, em Phuket; o número de cerca de 100 pessoas é uma estimativa citada pela ONU.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- NOAA, sinais naturais de tsunami: https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis
+- Guia de tsunami do programa dos EUA (NTHMP): https://www.weather.gov/media/itic-car/hawaii_information/nthmptsunamiinfoguide.pdf
+- Escritório da ONU para Redução de Desastres (UNDRR), Tilly Smith: http://www.undrr.org/news/nine-examples-tsunami-readiness-turning-warnings-life-saving-action

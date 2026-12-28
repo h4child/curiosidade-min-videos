@@ -1,6 +1,19 @@
 Telefone: venha aqui, quero ver o senhor
-Série: Virais (reels de fatos históricos)  |  Duração: 1:11  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Library of Congress (Alexander Graham Bell Family Papers e Everyday Mysteries), Science Museum (Londres), Britannica, ETHW. Fato: patente 174.465 em 07/03/1876, pedido em 14/02, primeira fala inteligível em 10/03/1876 conforme o caderno de Bell; as palavras exatas são debatidas. A exclamação de Dom Pedro II é relato. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:52  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: oficina de 1876 em Boston com bancada de madeira, fios, membrana e frasco de ácido; duas figuras em salas separadas ligadas por fio; letreiros com datas. Música de suspense e efeitos sintetizados.
+Fatos: Bell pediu a patente em 14/2/1876, poucas horas antes de um aviso de invenção parecida de Elisha Gray; a patente 174.465 saiu em 7/3/1876; em 10/3/1876, em Boston, testou um transmissor líquido e anotou no caderno "Sr. Watson, venha aqui, quero ver o senhor"; segundo ele, Watson ouviu e entendeu; em junho, na Exposição do Centenário na Filadélfia, Dom Pedro II ouviu o aparelho e teria exclamado "Meu Deus, ele fala!".
+Fontes:
+- Library of Congress, Alexander Graham Bell Family Papers
+- Science Museum, Londres, Alexander Graham Bell
+- Encyclopaedia Britannica, Alexander Graham Bell
+- ETHW, Alexander Graham Bell
+Observações: as palavras exatas e o relato de Dom Pedro II são debatidos; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Library of Congress, Alexander Graham Bell Family Papers
+- Science Museum, Londres, Alexander Graham Bell
+- Encyclopaedia Britannica, Alexander Graham Bell
+- ETHW, Alexander Graham Bell

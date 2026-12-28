@@ -1,15 +1,19 @@
 A banana é uma baga, o morango não
-Série: Virais (reels curtos com gancho)  |  Duração: 0:34  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: Narrador (edge-tts pt-BR-AntonioNeural, -6Hz, +8%). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; efeitos sonoros (whoosh nas trocas, hits e pings nos eventos); fecho com chamada de comentário, curtir e seguir.
-Visual: animação 3D no padrão StickViral (câmera contínua, cenário 3D com luz, letreiro explicativo no cenário). Ilustrativo: cenas e objetos são representações, sem imagens reais.
-Fatos e fontes (conferidos em 25/12/2026): Pela botânica, baga é um fruto simples e carnoso de um único ovário, com sementes na polpa (banana, tomate, uva); o morango é um fruto acessório cuja parte carnosa é o receptáculo, e os frutos verdadeiros são os aquênios; framboesa e amora são frutos agregados de drupéolas (Britannica; Smithsonian Magazine; Univ. of California; Kew Gardens).
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
-Roteiro
-1. Para a botânica, a banana é uma baga, mas o morango não é.
-2. Baga é um fruto que vem de um só ovário e tem sementes dentro da polpa.
-3. A banana se encaixa: vem de uma única flor e tem sementes minúsculas dentro.
-4. O morango é diferente: a parte vermelha e suculenta nasce do receptáculo da flor.
-5. Os verdadeiros frutos do morango são aquelas pequenas sementinhas por fora, chamadas aquênios.
-6. Framboesa e amora também não são bagas: são frutos agregados, feitos de várias bolinhas.
-7. Já tomate e uva são bagas de verdade.
-8. Você sabia dessa? Comenta sim ou não, curte e segue o curiosidade.min.
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:44  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D com dois bonecos numa mesa de feira ao ar livre, com banana, morango, tomate e uva em 3D que aparecem conforme a narração. Música de suspense e efeitos sintetizados.
+Fatos: Em botânica, baga é um fruto simples e carnoso, formado por um único ovário, com as sementes na polpa (banana, tomate, uva); o morango é um fruto acessório: a parte carnosa é o receptáculo da flor e os frutos verdadeiros são os aquênios na superfície; framboesa e amora são frutos agregados.
+Fontes:
+- Britannica, bananas são bagas e morangos não: http://www.britannica.com/science/Why-are-bananas-classified-as-berries-while-strawberries-are-not
+- Britannica, morango: http://www.britannica.com/plant/strawberry
+- Kew Gardens, Garden strawberry: https://www.kew.org/plants/garden-strawberry
+- McGill, Office for Science and Society: https://www.mcgill.ca/oss/article/did-you-know/bananas-are-berries-raspberries-are-not
+Observações: a classificação é botânica; na culinária e no dia a dia, "baga" e "fruta" têm outros usos. A conversa entre os bonecos é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Britannica, bananas são bagas e morangos não: http://www.britannica.com/science/Why-are-bananas-classified-as-berries-while-strawberries-are-not
+- Britannica, morango: http://www.britannica.com/plant/strawberry
+- Kew Gardens, Garden strawberry: https://www.kew.org/plants/garden-strawberry
+- McGill, Office for Science and Society: https://www.mcgill.ca/oss/article/did-you-know/bananas-are-berries-raspberries-are-not

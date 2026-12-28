@@ -1,6 +1,19 @@
 Krakatoa: o som mais alto da história
-Série: Virais (reels de fatos históricos)  |  Duração: 0:58  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Britannica, NOAA/NCEI, Oregon State University (Volcano World), Encyclopedia of Disaster Relief, Royal Society. Fato: eclosão em 26-27/08/1883, explosão de 10h02, som a cerca de 4.800 km, tsunamis acima de 30 m, 36.417 mortos (contagem oficial). Horários e alturas variam entre fontes. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:51  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: ilha vulcânica entre mar e céu, cone que explode com fumaça e cinzas, ondas gigantes sobre casas de palafita e um navio levado para dentro da terra. Música de suspense e efeitos sintetizados.
+Fatos: Em 26-27/8/1883 o Krakatoa (entre Java e Sumatra) explodiu; a maior explosão, às 10h02 do dia 27, destruiu cerca de dois terços da ilha e foi ouvida na ilha Rodrigues, a cerca de 4.800 km; tsunamis de mais de 30 m em alguns pontos; contagem oficial de 36.417 mortos, quase todos pelas ondas; a onda de pressão circulou o planeta e as cinzas coloriram pores do sol por meses.
+Fontes:
+- Encyclopaedia Britannica, Krakatoa
+- NOAA/NCEI, Krakatau 1883
+- Oregon State University, Volcano World
+- Royal Society, The Eruption of Krakatoa and Subsequent Phenomena (1888)
+Observações: horários e alturas variam entre fontes; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Encyclopaedia Britannica, Krakatoa
+- NOAA/NCEI, Krakatau 1883
+- Oregon State University, Volcano World
+- Royal Society, The Eruption of Krakatoa and Subsequent Phenomena (1888)

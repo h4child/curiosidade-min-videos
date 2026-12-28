@@ -1,6 +1,17 @@
 Lei Áurea: a lei de duas linhas
-Série: Virais (reels de fatos históricos)  |  Duração: 0:59  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
-Voz: edge-tts pt-BR-AntonioNeural (mais intensa). Capa com título centralizado nos 2,4 s iniciais; legendas palavra por palavra; música e efeitos sintetizados; fecho com chamada para comentar, curtir e seguir.
-Visual: animação 3D no padrão StickViral (bonecos atuando, câmera contínua). Ilustrativo: sem imagens reais.
-Fontes: Planalto (Lei nº 3.353/1888), Senado Federal (Anais de 1888, publicações e notícias), Arquivo Nacional. Fato: lei sancionada em 13/05/1888, dois artigos, estimativa de cerca de 700 mil libertados, Memória do Mundo (Unesco) em 2008. As datas exatas da votação na Câmara variam entre as fontes consultadas. Cenas e bonecos são ilustrativos.
-Créditos de mídia: nenhuma mídia de terceiros; animação e música sintetizadas (sem direitos).
+Série: Virais (padrão "vivo e focado", refeito em 28/12/2026)  |  Duração: 0:49  |  Formato: Reels vertical 9:16 (1080x1920, 30 fps, H.264/AAC)
+Voz: edge-tts pt-BR-AntonioNeural, com uma segunda entonação para o amigo. Título centralizado que some nos primeiros segundos; legendas sincronizadas; fim emenda no começo.
+Visual: animação 3D: palácio imperial do século 19, mesa com pergaminho e pena, multidão em frente ao palácio, letreiros com os artigos da lei. Música de suspense e efeitos sintetizados.
+Fatos: Em 13/5/1888 (domingo) a Princesa Isabel, regente, assinou a Lei Áurea; o projeto foi enviado ao Parlamento em 8/5 pelo governo de João Alfredo; na Câmara teve 83 votos a favor e 9 contra; o Senado aprovou em 13/5; dois artigos: o primeiro declara extinta a escravidão, o segundo revoga as disposições em contrário; libertou cerca de 700 mil pessoas, sem terra, trabalho ou escola para os libertos; original no Arquivo Nacional, Memória do Mundo da Unesco desde 2008.
+Fontes:
+- Planalto, Lei nº 3.353, de 13 de maio de 1888
+- Senado Federal, Anais de 1888
+- Arquivo Nacional, Lei Áurea
+Observações: as datas da votação na Câmara variam entre as fontes; ilustrativo; a conversa é encenação do canal.
+Créditos de mídia: fotografia 360° (iluminação) e texturas do Poly Haven (domínio público, CC0).
+
+COMENTÁRIO COM AS FONTES (copiar, colar no post e fixar):
+📚 Fontes deste vídeo:
+- Planalto, Lei nº 3.353, de 13 de maio de 1888
+- Senado Federal, Anais de 1888
+- Arquivo Nacional, Lei Áurea

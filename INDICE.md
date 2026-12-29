@@ -2,7 +2,7 @@
 
 Fonte única de consulta de todos os vídeos publicados neste repositório. Total: **284 vídeos** (001 a 286).
 
-**Próximo número livre: 314.**
+**Próximo número livre: 315.**
 
 > Regra permanente: todo vídeo novo deve ser adicionado a esta tabela ao ser enviado ao GitHub, e o "próximo número livre" atualizado.
 
@@ -330,3 +330,4 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 311 | Peixinho dourado tem memória de 3 segundos? | Virais | 0:48 | `5-virais/311-memoria-do-peixinho-dourado` | Falso: ele lembra por semanas e meses |
 | 312 | O freio sumiu na descida: não desligue o carro | Virais | 0:48 | `5-virais/312-o-freio-sumiu-na-descida` | Falha nos freios: engrenado, marcha baixa, freio de mão aos poucos, área de escape |
 | 313 | O mar sumiu da praia: não vá olhar | Virais | 0:48 | `5-virais/313-o-mar-sumiu-tsunami` | Sinais de tsunami e a história de Tilly Smith, 2004 |
+| 314 | Você é o motorista, e a ponte abre debaixo do seu ônibus! | Virais | 0:58 | `5-virais/314-onibus-que-pulou-tower-bridge` | Ônibus que saltou o vão da Tower Bridge (30/12/1952) |

@@ -348,7 +348,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 329 | POR QUE AS FOLHAS MUDAM DE COR? | Virais | 0:35 | `5-virais/329-folhas-outono` | As folhas não ficam amarelas no outono. Elas sempre foram. ✅ Instagram |
 | 330 | POR QUE AS AVES VOAM EM V? | Virais | 0:35 | `5-virais/330-aves-v` | Quando as aves migram, elas quase sempre voam em formato de V. ✅ Instagram |
 | 331 | DE ONDE VEM O CHEIRO DE CHUVA? | Virais | 0:35 | `5-virais/331-cheiro-chuva` | Aquele cheiro de chuva não vem da água. Vem do chão. ✅ Instagram |
-| 332 | COMO O MICRO-ONDAS ESQUENTA? | Virais | 0:35 | `5-virais/332-microondas` | O micro-ondas não esquenta a comida de dentro para fora. |
+| 332 | COMO O MICRO-ONDAS ESQUENTA? | Virais | 0:35 | `5-virais/332-microondas` | O micro-ondas não esquenta a comida de dentro para fora. ✅ Instagram |
 | 333 | POR QUE A GENTE SENTE ARREPIO? | Virais | 0:35 | `5-virais/333-arrepio` | Por que a pele fica toda arrepiada quando você sente frio ou emoção? |
 | 334 | DE ONDE VEM O VENTO? | Virais | 0:35 | `5-virais/334-vento` | O vento nada mais é do que o ar tentando se acertar. |
 | 335 | COMO A CORUJA GIRA A CABEÇA? | Virais | 0:35 | `5-virais/335-coruja` | A coruja consegue olhar para trás sem mexer o corpo. Como ela não quebra o pescoço? |

@@ -344,7 +344,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 325 | GELO SECO NÃO DERRETE? | Virais | 0:35 | `5-virais/325-gelo-seco` | Existe um gelo que nunca vira água. Ele vira fumaça. ✅ Instagram |
 | 326 | PARA QUE SERVEM AS LISTRAS DA ZEBRA? | Virais | 0:35 | `5-virais/326-zebra` | Por que a zebra tem listras? A resposta mais aceita é inesperada. ✅ Instagram |
 | 327 | POR QUE O FLAMINGO É ROSA? | Virais | 0:35 | `5-virais/327-flamingo-rosa` | O flamingo nasce cinza, e vira rosa por causa do que come. ✅ Instagram |
-| 328 | POR QUE O FLAMINGO FICA NUMA PERNA? | Virais | 0:35 | `5-virais/328-flamingo-perna` | Por que o flamingo dorme em pé, numa perna só? |
+| 328 | POR QUE O FLAMINGO FICA NUMA PERNA? | Virais | 0:35 | `5-virais/328-flamingo-perna` | Por que o flamingo dorme em pé, numa perna só? ✅ Instagram |
 | 329 | POR QUE AS FOLHAS MUDAM DE COR? | Virais | 0:35 | `5-virais/329-folhas-outono` | As folhas não ficam amarelas no outono. Elas sempre foram. |
 | 330 | POR QUE AS AVES VOAM EM V? | Virais | 0:35 | `5-virais/330-aves-v` | Quando as aves migram, elas quase sempre voam em formato de V. |
 | 331 | DE ONDE VEM O CHEIRO DE CHUVA? | Virais | 0:35 | `5-virais/331-cheiro-chuva` | Aquele cheiro de chuva não vem da água. Vem do chão. |

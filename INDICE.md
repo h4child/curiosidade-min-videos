@@ -341,7 +341,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 322 | POR QUE O PÃO CRESCE? | Virais | 0:35 | `5-virais/322-pao` | Por que a massa do pão cresce sozinha? |
 | 323 | POR QUE CEBOLA FAZ CHORAR? | Virais | 0:35 | `5-virais/323-cebola` | Por que cortar cebola faz a gente chorar? ✅ Instagram |
 | 324 | POR QUE O MAR É AZUL? | Virais | 0:35 | `5-virais/324-mar-azul` | Por que o mar é azul, se a água é transparente? ✅ Instagram |
-| 325 | GELO SECO NÃO DERRETE? | Virais | 0:35 | `5-virais/325-gelo-seco` | Existe um gelo que nunca vira água. Ele vira fumaça. |
+| 325 | GELO SECO NÃO DERRETE? | Virais | 0:35 | `5-virais/325-gelo-seco` | Existe um gelo que nunca vira água. Ele vira fumaça. ✅ Instagram |
 | 326 | PARA QUE SERVEM AS LISTRAS DA ZEBRA? | Virais | 0:35 | `5-virais/326-zebra` | Por que a zebra tem listras? A resposta mais aceita é inesperada. |
 | 327 | POR QUE O FLAMINGO É ROSA? | Virais | 0:35 | `5-virais/327-flamingo-rosa` | O flamingo nasce cinza, e vira rosa por causa do que come. |
 | 328 | POR QUE O FLAMINGO FICA NUMA PERNA? | Virais | 0:35 | `5-virais/328-flamingo-perna` | Por que o flamingo dorme em pé, numa perna só? |

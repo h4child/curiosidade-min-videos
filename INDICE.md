@@ -341,3 +341,33 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 322 | POR QUE O PÃO CRESCE? | Virais | 0:35 | `5-virais/322-pao` | Por que a massa do pão cresce sozinha? |
 | 323 | POR QUE CEBOLA FAZ CHORAR? | Virais | 0:35 | `5-virais/323-cebola` | Por que cortar cebola faz a gente chorar? |
 | 324 | POR QUE O MAR É AZUL? | Virais | 0:35 | `5-virais/324-mar-azul` | Por que o mar é azul, se a água é transparente? |
+| 325 | GELO SECO NÃO DERRETE? | Virais | 0:35 | `5-virais/325-gelo-seco` | Existe um gelo que nunca vira água. Ele vira fumaça. |
+| 326 | PARA QUE SERVEM AS LISTRAS DA ZEBRA? | Virais | 0:35 | `5-virais/326-zebra` | Por que a zebra tem listras? A resposta mais aceita é inesperada. |
+| 327 | POR QUE O FLAMINGO É ROSA? | Virais | 0:35 | `5-virais/327-flamingo-rosa` | O flamingo nasce cinza, e vira rosa por causa do que come. |
+| 328 | POR QUE O FLAMINGO FICA NUMA PERNA? | Virais | 0:35 | `5-virais/328-flamingo-perna` | Por que o flamingo dorme em pé, numa perna só? |
+| 329 | POR QUE AS FOLHAS MUDAM DE COR? | Virais | 0:35 | `5-virais/329-folhas-outono` | As folhas não ficam amarelas no outono. Elas sempre foram. |
+| 330 | POR QUE AS AVES VOAM EM V? | Virais | 0:35 | `5-virais/330-aves-v` | Quando as aves migram, elas quase sempre voam em formato de V. |
+| 331 | DE ONDE VEM O CHEIRO DE CHUVA? | Virais | 0:35 | `5-virais/331-cheiro-chuva` | Aquele cheiro de chuva não vem da água. Vem do chão. |
+| 332 | COMO O MICRO-ONDAS ESQUENTA? | Virais | 0:35 | `5-virais/332-microondas` | O micro-ondas não esquenta a comida de dentro para fora. |
+| 333 | POR QUE A GENTE SENTE ARREPIO? | Virais | 0:35 | `5-virais/333-arrepio` | Por que a pele fica toda arrepiada quando você sente frio ou emoção? |
+| 334 | DE ONDE VEM O VENTO? | Virais | 0:35 | `5-virais/334-vento` | O vento nada mais é do que o ar tentando se acertar. |
+| 335 | COMO A CORUJA GIRA A CABEÇA? | Virais | 0:35 | `5-virais/335-coruja` | A coruja consegue olhar para trás sem mexer o corpo. Como ela não quebra o pescoço? |
+| 336 | O GIRASSOL SEGUE O SOL? | Virais | 0:35 | `5-virais/336-girassol` | O girassol segue o Sol durante o dia. Mas só até crescer. |
+| 337 | COMO O CARACOL ANDA DEVAGAR? | Virais | 0:35 | `5-virais/337-caracol` | O caracol é lento, mas existe um motivo para isso, e ele é genial. |
+| 338 | COMO A TARTARUGA ACHA O CAMINHO? | Virais | 0:35 | `5-virais/338-tartaruga` | Uma tartaruga marinha nasce na praia e, anos depois, volta para botar ovos no mesmo lugar. |
+| 339 | POR QUE A CACHOEIRA É BRANCA? | Virais | 0:35 | `5-virais/339-cachoeira` | A água é transparente. Então por que a cachoeira é branca? |
+| 340 | POR QUE O VULCÃO EXPLODE? | Virais | 0:35 | `5-virais/340-vulcao` | Lá embaixo da terra, existe uma rocha derretida esperando para sair. |
+| 341 | A LUA É MAIOR NO HORIZONTE? | Virais | 0:35 | `5-virais/341-lua-horizonte` | Perto do horizonte, a Lua parece enorme. Mas ela não cresceu nada. |
+| 342 | POR QUE A NEVE É BRANCA? | Virais | 0:35 | `5-virais/342-neve-branca` | A neve é feita de gelo transparente. Então de onde vem o branco? |
+| 343 | A TEIA É MAIS FORTE QUE AÇO? | Virais | 0:35 | `5-virais/343-teia` | Um fio de teia de aranha pode ser tão forte quanto o aço. Mas existe um detalhe. |
+| 344 | O PINGUIM TEM JOELHO? | Virais | 0:35 | `5-virais/344-pinguim` | O pinguim tem joelhos. Você só nunca viu. |
+| 345 | COMO O COLIBRI PAIRA NO AR? | Virais | 0:35 | `5-virais/345-colibri` | O colibri é o único pássaro que consegue ficar parado no ar. E até voar de ré. |
+| 346 | COMO O ELEFANTE SE COMUNICA? | Virais | 0:35 | `5-virais/346-elefante` | Elefantes conversam a quilômetros de distância, e a gente quase nunca escuta. |
+| 347 | O CAVALO DORME EM PÉ? | Virais | 0:35 | `5-virais/347-cavalo` | O cavalo dorme em pé. E existe um truque nas pernas dele para isso. |
+| 348 | POR QUE A BOLHA TEM CORES? | Virais | 0:35 | `5-virais/348-bolha-sabao` | Uma bolha de sabão é incolor. Então de onde vêm as cores? |
+| 349 | POR QUE O FOGO É AMARELO? | Virais | 0:35 | `5-virais/349-fogo` | O fogo não é uma coisa. É uma reação, e a chama é luz. |
+| 350 | POR QUE O SORVETE DERRETE RÁPIDO? | Virais | 0:35 | `5-virais/350-sorvete` | Por que o sorvete derrete tão rápido, enquanto o gelo demora? |
+| 351 | POR QUE A AREIA NÃO ACELERA? | Virais | 0:35 | `5-virais/351-ampulheta` | Numa ampulheta, a areia cai sempre no mesmo ritmo, até o fim. |
+| 352 | DE ONDE VÊM AS ONDAS? | Virais | 0:35 | `5-virais/352-ondas` | As ondas do mar começam muito longe da praia. E quase sempre no vento. |
+| 353 | QUANTO A GIRAFA DORME? | Virais | 0:35 | `5-virais/353-girafa` | A girafa é um dos animais que menos dorme. Cochila bem pouco. |
+| 354 | O OLFATO DO CACHORRO É FORTE? | Virais | 0:35 | `5-virais/354-cachorro` | O cachorro sente cheiros que a gente nem imagina que existem. |

@@ -385,3 +385,43 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 366 | Raio antes do trovao | Virais | 0:30 | `5-virais/366-raio-antes-do-trovao` | Vídeo rápido (formato anterior) |
 | 367 | Cafe tira o sono | Virais | 0:30 | `5-virais/367-cafe-tira-o-sono` | Vídeo rápido (formato anterior) |
 | 368 | Danca das abelhas | Virais | 0:30 | `5-virais/368-danca-das-abelhas` | Vídeo rápido (formato anterior) |
+| 369 | CAMALEÃO MUDA DE COR PARA QUÊ? (1ª versão) | Virais | 0:35 | `5-virais/369-camaleao-v1` | Primeira versão; não postar (final em 315-354) |
+| 370 | POR QUE O GELO BOIA? (1ª versão) | Virais | 0:35 | `5-virais/370-gelo-v1` | Primeira versão; não postar (final em 315-354) |
+| 371 | DE ONDE VEM O SAL DO MAR? (1ª versão) | Virais | 0:35 | `5-virais/371-mar-salgado-v1` | Primeira versão; não postar (final em 315-354) |
+| 372 | O ARCO-ÍRIS NÃO EXISTE? (1ª versão) | Virais | 0:35 | `5-virais/372-arco-iris-v1` | Primeira versão; não postar (final em 315-354) |
+| 373 | POR QUE O GATO CAI EM PÉ? (1ª versão) | Virais | 0:35 | `5-virais/373-gato-v1` | Primeira versão; não postar (final em 315-354) |
+| 374 | POR QUE O SAL DERRETE O GELO? (1ª versão) | Virais | 0:35 | `5-virais/374-sal-gelo-v1` | Primeira versão; não postar (final em 315-354) |
+| 375 | O QUE FAZ A PIPOCA ESTOURAR? (1ª versão) | Virais | 0:35 | `5-virais/375-pipoca-v1` | Primeira versão; não postar (final em 315-354) |
+| 376 | POR QUE O PÃO CRESCE? (1ª versão) | Virais | 0:35 | `5-virais/376-pao-v1` | Primeira versão; não postar (final em 315-354) |
+| 377 | POR QUE CEBOLA FAZ CHORAR? (1ª versão) | Virais | 0:35 | `5-virais/377-cebola-v1` | Primeira versão; não postar (final em 315-354) |
+| 378 | POR QUE O MAR É AZUL? (1ª versão) | Virais | 0:35 | `5-virais/378-mar-azul-v1` | Primeira versão; não postar (final em 315-354) |
+| 379 | GELO SECO NÃO DERRETE? (1ª versão) | Virais | 0:35 | `5-virais/379-gelo-seco-v1` | Primeira versão; não postar (final em 315-354) |
+| 380 | PARA QUE SERVEM AS LISTRAS DA ZEBRA? (1ª versão) | Virais | 0:35 | `5-virais/380-zebra-v1` | Primeira versão; não postar (final em 315-354) |
+| 381 | POR QUE O FLAMINGO É ROSA? (1ª versão) | Virais | 0:35 | `5-virais/381-flamingo-rosa-v1` | Primeira versão; não postar (final em 315-354) |
+| 382 | POR QUE O FLAMINGO FICA NUMA PERNA? (1ª versão) | Virais | 0:35 | `5-virais/382-flamingo-perna-v1` | Primeira versão; não postar (final em 315-354) |
+| 383 | POR QUE AS FOLHAS MUDAM DE COR? (1ª versão) | Virais | 0:35 | `5-virais/383-folhas-outono-v1` | Primeira versão; não postar (final em 315-354) |
+| 384 | POR QUE AS AVES VOAM EM V? (1ª versão) | Virais | 0:35 | `5-virais/384-aves-v-v1` | Primeira versão; não postar (final em 315-354) |
+| 385 | DE ONDE VEM O CHEIRO DE CHUVA? (1ª versão) | Virais | 0:35 | `5-virais/385-cheiro-chuva-v1` | Primeira versão; não postar (final em 315-354) |
+| 386 | COMO O MICRO-ONDAS ESQUENTA? (1ª versão) | Virais | 0:35 | `5-virais/386-microondas-v1` | Primeira versão; não postar (final em 315-354) |
+| 387 | POR QUE A GENTE SENTE ARREPIO? (1ª versão) | Virais | 0:35 | `5-virais/387-arrepio-v1` | Primeira versão; não postar (final em 315-354) |
+| 388 | DE ONDE VEM O VENTO? (1ª versão) | Virais | 0:35 | `5-virais/388-vento-v1` | Primeira versão; não postar (final em 315-354) |
+| 389 | COMO A CORUJA GIRA A CABEÇA? (1ª versão) | Virais | 0:35 | `5-virais/389-coruja-v1` | Primeira versão; não postar (final em 315-354) |
+| 390 | O GIRASSOL SEGUE O SOL? (1ª versão) | Virais | 0:35 | `5-virais/390-girassol-v1` | Primeira versão; não postar (final em 315-354) |
+| 391 | COMO O CARACOL ANDA DEVAGAR? (1ª versão) | Virais | 0:35 | `5-virais/391-caracol-v1` | Primeira versão; não postar (final em 315-354) |
+| 392 | COMO A TARTARUGA ACHA O CAMINHO? (1ª versão) | Virais | 0:35 | `5-virais/392-tartaruga-v1` | Primeira versão; não postar (final em 315-354) |
+| 393 | POR QUE A CACHOEIRA É BRANCA? (1ª versão) | Virais | 0:35 | `5-virais/393-cachoeira-v1` | Primeira versão; não postar (final em 315-354) |
+| 394 | POR QUE O VULCÃO EXPLODE? (1ª versão) | Virais | 0:35 | `5-virais/394-vulcao-v1` | Primeira versão; não postar (final em 315-354) |
+| 395 | A LUA É MAIOR NO HORIZONTE? (1ª versão) | Virais | 0:35 | `5-virais/395-lua-horizonte-v1` | Primeira versão; não postar (final em 315-354) |
+| 396 | POR QUE A NEVE É BRANCA? (1ª versão) | Virais | 0:35 | `5-virais/396-neve-branca-v1` | Primeira versão; não postar (final em 315-354) |
+| 397 | A TEIA É MAIS FORTE QUE AÇO? (1ª versão) | Virais | 0:35 | `5-virais/397-teia-v1` | Primeira versão; não postar (final em 315-354) |
+| 398 | O PINGUIM TEM JOELHO? (1ª versão) | Virais | 0:35 | `5-virais/398-pinguim-v1` | Primeira versão; não postar (final em 315-354) |
+| 399 | COMO O COLIBRI PAIRA NO AR? (1ª versão) | Virais | 0:35 | `5-virais/399-colibri-v1` | Primeira versão; não postar (final em 315-354) |
+| 400 | COMO O ELEFANTE SE COMUNICA? (1ª versão) | Virais | 0:35 | `5-virais/400-elefante-v1` | Primeira versão; não postar (final em 315-354) |
+| 401 | O CAVALO DORME EM PÉ? (1ª versão) | Virais | 0:35 | `5-virais/401-cavalo-v1` | Primeira versão; não postar (final em 315-354) |
+| 402 | POR QUE A BOLHA TEM CORES? (1ª versão) | Virais | 0:35 | `5-virais/402-bolha-sabao-v1` | Primeira versão; não postar (final em 315-354) |
+| 403 | POR QUE O FOGO É AMARELO? (1ª versão) | Virais | 0:35 | `5-virais/403-fogo-v1` | Primeira versão; não postar (final em 315-354) |
+| 404 | POR QUE O SORVETE DERRETE RÁPIDO? (1ª versão) | Virais | 0:35 | `5-virais/404-sorvete-v1` | Primeira versão; não postar (final em 315-354) |
+| 405 | POR QUE A AREIA NÃO ACELERA? (1ª versão) | Virais | 0:35 | `5-virais/405-ampulheta-v1` | Primeira versão; não postar (final em 315-354) |
+| 406 | DE ONDE VÊM AS ONDAS? (1ª versão) | Virais | 0:35 | `5-virais/406-ondas-v1` | Primeira versão; não postar (final em 315-354) |
+| 407 | QUANTO A GIRAFA DORME? (1ª versão) | Virais | 0:35 | `5-virais/407-girafa-v1` | Primeira versão; não postar (final em 315-354) |
+| 408 | O OLFATO DO CACHORRO É FORTE? (1ª versão) | Virais | 0:35 | `5-virais/408-cachorro-v1` | Primeira versão; não postar (final em 315-354) |

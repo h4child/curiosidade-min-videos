@@ -331,3 +331,13 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 312 | O freio sumiu na descida: não desligue o carro | Virais | 0:48 | `5-virais/312-o-freio-sumiu-na-descida` | Falha nos freios: engrenado, marcha baixa, freio de mão aos poucos, área de escape |
 | 313 | O mar sumiu da praia: não vá olhar | Virais | 0:48 | `5-virais/313-o-mar-sumiu-tsunami` | Sinais de tsunami e a história de Tilly Smith, 2004 |
 | 314 | Você é o motorista, e a ponte abre debaixo do seu ônibus! | Virais | 0:58 | `5-virais/314-onibus-que-pulou-tower-bridge` | Ônibus que saltou o vão da Tower Bridge (30/12/1952) |
+| 315 | CAMALEÃO MUDA DE COR PARA QUÊ? | Virais | 0:35 | `5-virais/315-camaleao` | Muita gente acha que o camaleão muda de cor para se esconder. |
+| 316 | POR QUE O GELO BOIA? | Virais | 0:35 | `5-virais/316-gelo` | Por que o gelo boia, se quase todo sólido afunda no próprio líquido? |
+| 317 | DE ONDE VEM O SAL DO MAR? | Virais | 0:35 | `5-virais/317-mar-salgado` | De onde vem todo o sal do mar? |
+| 318 | O ARCO-ÍRIS NÃO EXISTE? | Virais | 0:35 | `5-virais/318-arco-iris` | O arco-íris não está em lugar nenhum. E cada pessoa vê um diferente. |
+| 319 | POR QUE O GATO CAI EM PÉ? | Virais | 0:35 | `5-virais/319-gato` | Quando um gato cai de cabeça para baixo, quase sempre ele cai em pé. |
+| 320 | POR QUE O SAL DERRETE O GELO? | Virais | 0:35 | `5-virais/320-sal-gelo` | Por que jogam sal na rua quando neva? |
+| 321 | O QUE FAZ A PIPOCA ESTOURAR? | Virais | 0:35 | `5-virais/321-pipoca` | O que acontece dentro de um grão de milho, segundos antes de virar pipoca? |
+| 322 | POR QUE O PÃO CRESCE? | Virais | 0:35 | `5-virais/322-pao` | Por que a massa do pão cresce sozinha? |
+| 323 | POR QUE CEBOLA FAZ CHORAR? | Virais | 0:35 | `5-virais/323-cebola` | Por que cortar cebola faz a gente chorar? |
+| 324 | POR QUE O MAR É AZUL? | Virais | 0:35 | `5-virais/324-mar-azul` | Por que o mar é azul, se a água é transparente? |

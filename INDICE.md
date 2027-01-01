@@ -360,7 +360,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 341 | A LUA É MAIOR NO HORIZONTE? | Virais | 0:35 | `5-virais/341-lua-horizonte` | Perto do horizonte, a Lua parece enorme. Mas ela não cresceu nada. ✅ Instagram |
 | 342 | POR QUE A NEVE É BRANCA? | Virais | 0:35 | `5-virais/342-neve-branca` | A neve é feita de gelo transparente. Então de onde vem o branco? ✅ Instagram |
 | 343 | A TEIA É MAIS FORTE QUE AÇO? | Virais | 0:35 | `5-virais/343-teia` | Um fio de teia de aranha pode ser tão forte quanto o aço. Mas existe um detalhe. ✅ Instagram |
-| 344 | O PINGUIM TEM JOELHO? | Virais | 0:35 | `5-virais/344-pinguim` | O pinguim tem joelhos. Você só nunca viu. |
+| 344 | O PINGUIM TEM JOELHO? | Virais | 0:35 | `5-virais/344-pinguim` | O pinguim tem joelhos. Você só nunca viu. ✅ Instagram |
 | 345 | COMO O COLIBRI PAIRA NO AR? | Virais | 0:35 | `5-virais/345-colibri` | O colibri é o único pássaro que consegue ficar parado no ar. E até voar de ré. |
 | 346 | COMO O ELEFANTE SE COMUNICA? | Virais | 0:35 | `5-virais/346-elefante` | Elefantes conversam a quilômetros de distância, e a gente quase nunca escuta. |
 | 347 | O CAVALO DORME EM PÉ? | Virais | 0:35 | `5-virais/347-cavalo` | O cavalo dorme em pé. E existe um truque nas pernas dele para isso. |

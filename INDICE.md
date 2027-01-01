@@ -470,3 +470,8 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 451 | QUEM ESCOLHEU 1º DE JANEIRO? | Virais | 0:35 | `5-virais/451-primeiro-de-janeiro` | O ano não começa em primeiro de janeiro por acaso. Foi uma decisão de Roma. |
 | 452 | POR QUE PULAR SETE ONDAS? | Virais | 0:35 | `5-virais/452-sete-ondas` | Na virada, muita gente vai à praia pular sete ondas. |
 | 453 | A BOLA DA TIMES SQUARE | Virais | 0:35 | `5-virais/453-bola-times-square` | Em Nova York, milhões esperam uma bola descer um mastro para começar o ano. |
+| 454 | POR QUE AS PROMESSAS DE ANO NOVO FALHAM? | Virais | 0:35 | `5-virais/454-promessas-ano-novo` | Todo ano a gente promete mudar de vida. E, em poucas semanas, muita gente já desistiu. |
+| 455 | POR QUE A RESSACA DÓI TANTO? | Virais | 0:35 | `5-virais/455-ressaca` | A ressaca não é castigo. É o resultado de vários efeitos do álcool juntos. |
+| 456 | POR QUE ESCREVEMOS O ANO ERRADO? | Virais | 0:35 | `5-virais/456-ano-errado` | Nas primeiras semanas de janeiro, quase todo mundo escreve o ano errado. |
+| 457 | EM JANEIRO A TERRA ESTÁ MAIS PERTO DO SOL? | Virais | 0:35 | `5-virais/457-terra-perto-do-sol` | Em janeiro, a Terra está mais perto do Sol do que em qualquer outro mês. Mesmo assim, é verão no sul. |
+| 458 | POR QUE DÁ SONO DEPOIS DE COMER? | Virais | 0:35 | `5-virais/458-sono-depois-de-comer` | Depois de uma refeição grande, dá aquela vontade de deitar. E tem explicação. |

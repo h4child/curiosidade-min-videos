@@ -351,7 +351,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 332 | COMO O MICRO-ONDAS ESQUENTA? | Virais | 0:35 | `5-virais/332-microondas` | O micro-ondas não esquenta a comida de dentro para fora. ✅ Instagram |
 | 333 | POR QUE A GENTE SENTE ARREPIO? | Virais | 0:35 | `5-virais/333-arrepio` | Por que a pele fica toda arrepiada quando você sente frio ou emoção? ✅ Instagram |
 | 334 | DE ONDE VEM O VENTO? | Virais | 0:35 | `5-virais/334-vento` | O vento nada mais é do que o ar tentando se acertar. ✅ Instagram |
-| 335 | COMO A CORUJA GIRA A CABEÇA? | Virais | 0:35 | `5-virais/335-coruja` | A coruja consegue olhar para trás sem mexer o corpo. Como ela não quebra o pescoço? |
+| 335 | COMO A CORUJA GIRA A CABEÇA? | Virais | 0:35 | `5-virais/335-coruja` | A coruja consegue olhar para trás sem mexer o corpo. Como ela não quebra o pescoço? ✅ Instagram |
 | 336 | O GIRASSOL SEGUE O SOL? | Virais | 0:35 | `5-virais/336-girassol` | O girassol segue o Sol durante o dia. Mas só até crescer. |
 | 337 | COMO O CARACOL ANDA DEVAGAR? | Virais | 0:35 | `5-virais/337-caracol` | O caracol é lento, mas existe um motivo para isso, e ele é genial. |
 | 338 | COMO A TARTARUGA ACHA O CAMINHO? | Virais | 0:35 | `5-virais/338-tartaruga` | Uma tartaruga marinha nasce na praia e, anos depois, volta para botar ovos no mesmo lugar. |

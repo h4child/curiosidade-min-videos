@@ -368,7 +368,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 349 | POR QUE O FOGO É AMARELO? | Virais | 0:35 | `5-virais/349-fogo` | O fogo não é uma coisa. É uma reação, e a chama é luz. ✅ Instagram |
 | 350 | POR QUE O SORVETE DERRETE RÁPIDO? | Virais | 0:35 | `5-virais/350-sorvete` | Por que o sorvete derrete tão rápido, enquanto o gelo demora? ✅ Instagram |
 | 351 | POR QUE A AREIA NÃO ACELERA? | Virais | 0:35 | `5-virais/351-ampulheta` | Numa ampulheta, a areia cai sempre no mesmo ritmo, até o fim. ✅ Instagram |
-| 352 | DE ONDE VÊM AS ONDAS? | Virais | 0:35 | `5-virais/352-ondas` | As ondas do mar começam muito longe da praia. E quase sempre no vento. |
+| 352 | DE ONDE VÊM AS ONDAS? | Virais | 0:35 | `5-virais/352-ondas` | As ondas do mar começam muito longe da praia. E quase sempre no vento. ✅ Instagram |
 | 353 | QUANTO A GIRAFA DORME? | Virais | 0:35 | `5-virais/353-girafa` | A girafa é um dos animais que menos dorme. Cochila bem pouco. |
 | 354 | O OLFATO DO CACHORRO É FORTE? | Virais | 0:35 | `5-virais/354-cachorro` | O cachorro sente cheiros que a gente nem imagina que existem. |
 | 355 | O hit que esperou 25 anos | Virais | 0:30 | `5-virais/355-hit-que-esperou-25-anos` | Vídeo rápido (formato anterior) |

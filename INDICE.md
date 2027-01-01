@@ -475,3 +475,8 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 456 | POR QUE ESCREVEMOS O ANO ERRADO? | Virais | 0:35 | `5-virais/456-ano-errado` | Nas primeiras semanas de janeiro, quase todo mundo escreve o ano errado. |
 | 457 | EM JANEIRO A TERRA ESTÁ MAIS PERTO DO SOL? | Virais | 0:35 | `5-virais/457-terra-perto-do-sol` | Em janeiro, a Terra está mais perto do Sol do que em qualquer outro mês. Mesmo assim, é verão no sul. |
 | 458 | POR QUE DÁ SONO DEPOIS DE COMER? | Virais | 0:35 | `5-virais/458-sono-depois-de-comer` | Depois de uma refeição grande, dá aquela vontade de deitar. E tem explicação. |
+| 459 | O QUE É O DIA DE REIS? | Virais | 0:35 | `5-virais/459-folia-de-reis` | No Brasil, o Natal só termina de verdade no dia seis de janeiro, o Dia de Reis. |
+| 460 | O QUE FOI O DIA DO FICO? | Virais | 0:35 | `5-virais/460-dia-do-fico` | Em nove de janeiro de 1822, um príncipe decidiu desobedecer uma ordem, e isso mudou o Brasil. |
+| 461 | POR QUE CHOVE TODA TARDE NO VERÃO? | Virais | 0:35 | `5-virais/461-chuva-de-verao` | No verão brasileiro, é comum fazer sol de manhã e cair um toró no fim da tarde. |
+| 462 | POR QUE O CARNAVAL MUDA DE DATA? | Virais | 0:35 | `5-virais/462-carnaval-data` | O Carnaval muda de data todos os anos. E quem manda nele é a Páscoa. |
+| 463 | CADÊ O HORÁRIO DE VERÃO? | Virais | 0:35 | `5-virais/463-horario-de-verao` | Durante décadas, o Brasil adiantou os relógios em uma hora todo verão. E isso acabou. |

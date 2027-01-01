@@ -370,7 +370,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 351 | POR QUE A AREIA NÃO ACELERA? | Virais | 0:35 | `5-virais/351-ampulheta` | Numa ampulheta, a areia cai sempre no mesmo ritmo, até o fim. ✅ Instagram |
 | 352 | DE ONDE VÊM AS ONDAS? | Virais | 0:35 | `5-virais/352-ondas` | As ondas do mar começam muito longe da praia. E quase sempre no vento. ✅ Instagram |
 | 353 | QUANTO A GIRAFA DORME? | Virais | 0:35 | `5-virais/353-girafa` | A girafa é um dos animais que menos dorme. Cochila bem pouco. ✅ Instagram |
-| 354 | O OLFATO DO CACHORRO É FORTE? | Virais | 0:35 | `5-virais/354-cachorro` | O cachorro sente cheiros que a gente nem imagina que existem. |
+| 354 | O OLFATO DO CACHORRO É FORTE? | Virais | 0:35 | `5-virais/354-cachorro` | O cachorro sente cheiros que a gente nem imagina que existem. ✅ Instagram |
 | 355 | O hit que esperou 25 anos | Virais | 0:30 | `5-virais/355-hit-que-esperou-25-anos` | Vídeo rápido (formato anterior) |
 | 356 | Por que o floco de neve tem seis pontas | Virais | 0:30 | `5-virais/356-floco-de-neve-seis-pontas` | Vídeo rápido (formato anterior) |
 | 357 | A luz verde da aurora | Virais | 0:30 | `5-virais/357-luz-verde-do-sol-aurora` | Vídeo rápido (formato anterior) |

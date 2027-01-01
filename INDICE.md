@@ -363,7 +363,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 344 | O PINGUIM TEM JOELHO? | Virais | 0:35 | `5-virais/344-pinguim` | O pinguim tem joelhos. Você só nunca viu. ✅ Instagram |
 | 345 | COMO O COLIBRI PAIRA NO AR? | Virais | 0:35 | `5-virais/345-colibri` | O colibri é o único pássaro que consegue ficar parado no ar. E até voar de ré. ✅ Instagram |
 | 346 | COMO O ELEFANTE SE COMUNICA? | Virais | 0:35 | `5-virais/346-elefante` | Elefantes conversam a quilômetros de distância, e a gente quase nunca escuta. ✅ Instagram |
-| 347 | O CAVALO DORME EM PÉ? | Virais | 0:35 | `5-virais/347-cavalo` | O cavalo dorme em pé. E existe um truque nas pernas dele para isso. |
+| 347 | O CAVALO DORME EM PÉ? | Virais | 0:35 | `5-virais/347-cavalo` | O cavalo dorme em pé. E existe um truque nas pernas dele para isso. ✅ Instagram |
 | 348 | POR QUE A BOLHA TEM CORES? | Virais | 0:35 | `5-virais/348-bolha-sabao` | Uma bolha de sabão é incolor. Então de onde vêm as cores? |
 | 349 | POR QUE O FOGO É AMARELO? | Virais | 0:35 | `5-virais/349-fogo` | O fogo não é uma coisa. É uma reação, e a chama é luz. |
 | 350 | POR QUE O SORVETE DERRETE RÁPIDO? | Virais | 0:35 | `5-virais/350-sorvete` | Por que o sorvete derrete tão rápido, enquanto o gelo demora? |

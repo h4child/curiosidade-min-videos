@@ -355,7 +355,7 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 336 | O GIRASSOL SEGUE O SOL? | Virais | 0:35 | `5-virais/336-girassol` | O girassol segue o Sol durante o dia. Mas só até crescer. ✅ Instagram |
 | 337 | COMO O CARACOL ANDA DEVAGAR? | Virais | 0:35 | `5-virais/337-caracol` | O caracol é lento, mas existe um motivo para isso, e ele é genial. ✅ Instagram |
 | 338 | COMO A TARTARUGA ACHA O CAMINHO? | Virais | 0:35 | `5-virais/338-tartaruga` | Uma tartaruga marinha nasce na praia e, anos depois, volta para botar ovos no mesmo lugar. ✅ Instagram |
-| 339 | POR QUE A CACHOEIRA É BRANCA? | Virais | 0:35 | `5-virais/339-cachoeira` | A água é transparente. Então por que a cachoeira é branca? |
+| 339 | POR QUE A CACHOEIRA É BRANCA? | Virais | 0:35 | `5-virais/339-cachoeira` | A água é transparente. Então por que a cachoeira é branca? ✅ Instagram |
 | 340 | POR QUE O VULCÃO EXPLODE? | Virais | 0:35 | `5-virais/340-vulcao` | Lá embaixo da terra, existe uma rocha derretida esperando para sair. |
 | 341 | A LUA É MAIOR NO HORIZONTE? | Virais | 0:35 | `5-virais/341-lua-horizonte` | Perto do horizonte, a Lua parece enorme. Mas ela não cresceu nada. |
 | 342 | POR QUE A NEVE É BRANCA? | Virais | 0:35 | `5-virais/342-neve-branca` | A neve é feita de gelo transparente. Então de onde vem o branco? |

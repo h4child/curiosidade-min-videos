@@ -425,3 +425,43 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 406 | DE ONDE VÊM AS ONDAS? (1ª versão) | Virais | 0:35 | `5-virais/406-ondas-v1` | Primeira versão; não postar (final em 315-354) |
 | 407 | QUANTO A GIRAFA DORME? (1ª versão) | Virais | 0:35 | `5-virais/407-girafa-v1` | Primeira versão; não postar (final em 315-354) |
 | 408 | O OLFATO DO CACHORRO É FORTE? (1ª versão) | Virais | 0:35 | `5-virais/408-cachorro-v1` | Primeira versão; não postar (final em 315-354) |
+| 409 | COMO O GOLFINHO DORME? | Virais | 0:35 | `5-virais/409-golfinho` | O golfinho dorme com metade do cérebro ligada. A outra metade fica de guarda. |
+| 410 | COMO A FORMIGA SE ORIENTA? | Virais | 0:35 | `5-virais/410-formiga` | A formiga não tem mapa, não tem GPS, e mesmo assim sempre volta para casa. |
+| 411 | A BORBOLETA PROVA COM OS PÉS? | Virais | 0:35 | `5-virais/411-borboleta` | A borboleta sente o gosto das coisas com os pés. E não é piada. |
+| 412 | O TUBARÃO NÃO PODE PARAR? | Virais | 0:35 | `5-virais/412-tubarao` | Muita gente acha que o tubarão nunca pode parar de nadar. E, para alguns, é verdade. |
+| 413 | A VISÃO DA ÁGUIA | Virais | 0:35 | `5-virais/413-aguia` | A águia enxerga muito mais longe que a gente, e os olhos dela explicam por quê. |
+| 414 | A PELE DO URSO POLAR É PRETA? | Virais | 0:35 | `5-virais/414-urso-polar` | O urso polar parece branco, mas a pele dele, por baixo, é preta. |
+| 415 | A COBRA DORME DE OLHO ABERTO? | Virais | 0:35 | `5-virais/415-cobra` | A cobra não tem pálpebras. Por isso, ela dorme de olhos abertos. |
+| 416 | O PEIXE-PALHAÇO MUDA DE SEXO? | Virais | 0:35 | `5-virais/416-peixe-palhaco` | Todo peixe-palhaço nasce macho. E alguns viram fêmeas depois. |
+| 417 | QUANTO O LEÃO DORME POR DIA? | Virais | 0:35 | `5-virais/417-leao` | O rei da selva passa a maior parte do dia dormindo, até vinte horas. |
+| 418 | O CANGURU ANDA PARA TRÁS? | Virais | 0:35 | `5-virais/418-canguru` | O canguru não consegue andar para trás. Ele até tenta, mas não dá. |
+| 419 | QUANTO PESA UMA NUVEM? | Virais | 0:35 | `5-virais/419-nuvens` | Uma nuvem comum pode pesar centenas de toneladas. E mesmo assim, ela flutua. |
+| 420 | POR QUE O POR DO SOL É LARANJA? | Virais | 0:35 | `5-virais/420-por-do-sol` | O céu fica azul de dia e laranja no fim da tarde. A razão é a mesma. |
+| 421 | O QUE FAZ A MARÉ SUBIR? | Virais | 0:35 | `5-virais/421-mare` | O mar sobe e desce todos os dias, e quem manda nele está a quase quatrocentos mil quilômetros. |
+| 422 | DE ONDE VEM O ORVALHO? | Virais | 0:35 | `5-virais/422-orvalho` | O orvalho não cai do céu. Ele aparece do nada nas folhas, e tem explicação. |
+| 423 | AS DUNAS ANDAM? | Virais | 0:35 | `5-virais/423-deserto` | As dunas do deserto andam. Devagar, mas andam. |
+| 424 | AS ÁRVORES CONVERSAM? | Virais | 0:35 | `5-virais/424-floresta` | Pesquisadores estudam se as árvores conversam por baixo da terra. |
+| 425 | COMO O CACTO SOBREVIVE? | Virais | 0:35 | `5-virais/425-cacto` | O cacto vive onde quase não chove, e quase não morre de sede. |
+| 426 | POR QUE O GELO DA GELEIRA É AZUL? | Virais | 0:35 | `5-virais/426-geleira` | O gelo das geleiras parece azul, e não é tinta. É física. |
+| 427 | A ÁGUA-VIVA NÃO TEM CÉREBRO? | Virais | 0:35 | `5-virais/427-agua-viva` | A água-viva existe há centenas de milhões de anos, e não tem cérebro. |
+| 428 | O BAMBU CRESCE QUASE 1 METRO POR DIA? | Virais | 0:35 | `5-virais/428-bambu` | Algumas espécies de bambu chegam perto de um metro de crescimento em um dia. |
+| 429 | A ÁGUA FERVE SEMPRE A 100 GRAUS? | Virais | 0:35 | `5-virais/429-agua-fervendo` | A água não ferve sempre na mesma temperatura. Depende de onde você está. |
+| 430 | A BANANA É UMA FRUTINHA? | Virais | 0:35 | `5-virais/430-banana` | Para a botânica, a banana é uma baga. E o morango, não. |
+| 431 | POR QUE O LIMÃO É AZEDO? | Virais | 0:35 | `5-virais/431-limao` | O limão azeda a boca, e quem faz isso é um ácido. |
+| 432 | POR QUE A MAÇÃ BOIA? | Virais | 0:35 | `5-virais/432-maca` | A maçã boia na água, e o motivo está escondido dentro dela. |
+| 433 | POR QUE A CLARA FICA BRANCA? | Virais | 0:35 | `5-virais/433-ovo` | A clara do ovo é transparente e mole. Na frigideira, vira branca e firme. |
+| 434 | QUEM INVENTOU A PIZZA MARGHERITA? | Virais | 0:35 | `5-virais/434-pizza` | A pizza margherita tem as cores da bandeira da Itália. E a tradição conta uma história. |
+| 435 | POR QUE O QUEIJO TEM BURACOS? | Virais | 0:35 | `5-virais/435-queijo` | O queijo suíço tem buracos, e quem faz esses buracos são bactérias. |
+| 436 | A PIMENTA QUEIMA DE VERDADE? | Virais | 0:35 | `5-virais/436-pimenta` | A pimenta arde, mas ela não queima de verdade. Quem engana a gente é o corpo. |
+| 437 | QUANTA ÁGUA TEM NA MELANCIA? | Virais | 0:35 | `5-virais/437-melancia` | A melancia é quase toda feita de água. Mais de noventa por cento. |
+| 438 | POR QUE O SAL EMPEDRA? | Virais | 0:35 | `5-virais/438-sal` | O sal empedra no saleiro quando o dia está úmido. E o motivo é a água do ar. |
+| 439 | POR QUE O RELÓGIO GIRA ASSIM? | Virais | 0:35 | `5-virais/439-relogio` | Os ponteiros do relógio giram para a direita. E a explicação mais aceita vem do sol. |
+| 440 | POR QUE A PONTE TEM FENDAS? | Virais | 0:35 | `5-virais/440-ponte` | Grandes pontes têm fendas no meio do caminho, e elas são de propósito. |
+| 441 | COMO O TREM FAZ CURVA? | Virais | 0:35 | `5-virais/441-trem` | O trem anda sobre trilhos, mas suas rodas não são retas. Elas são levemente inclinadas. |
+| 442 | O QUE É O RASTRO DO AVIÃO? | Virais | 0:35 | `5-virais/442-aviao` | O rastro branco que o avião deixa no céu é feito de nuvem. E ele cria a nuvem. |
+| 443 | POR QUE A BICICLETA NÃO CAI? | Virais | 0:35 | `5-virais/443-bicicleta` | A bicicleta fica em pé andando, e parada ela cai. O segredo é a velocidade. |
+| 444 | O ESPELHO INVERTE DIREITA E ESQUERDA? | Virais | 0:35 | `5-virais/444-espelho` | O espelho não inverte esquerda e direita. Ele inverte a frente com o fundo. |
+| 445 | POR QUE O ELEVADOR NÃO DESPENCA? | Virais | 0:35 | `5-virais/445-elevador` | O elevador tem um freio de segurança que trava sozinho se o cabo romper. |
+| 446 | DO QUE É FEITO O VIDRO? | Virais | 0:35 | `5-virais/446-vidro` | O vidro é feito, principalmente, de areia. Mas com um truque. |
+| 447 | POR QUE AS GOTAS ESCORREM NA JANELA? | Virais | 0:35 | `5-virais/447-chuva-janela` | Na janela, as gotas ficam paradas até de repente escorrerem. E tem um limite para isso. |
+| 448 | COMO SE FORMA A NEBLINA? | Virais | 0:35 | `5-virais/448-neblina` | A neblina é uma nuvem que nasceu no chão. |

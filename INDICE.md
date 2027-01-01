@@ -465,3 +465,8 @@ Link direto do vídeo: `https://raw.githubusercontent.com/h4child/curiosidade-mi
 | 446 | DO QUE É FEITO O VIDRO? | Virais | 0:35 | `5-virais/446-vidro` | O vidro é feito, principalmente, de areia. Mas com um truque. |
 | 447 | POR QUE AS GOTAS ESCORREM NA JANELA? | Virais | 0:35 | `5-virais/447-chuva-janela` | Na janela, as gotas ficam paradas até de repente escorrerem. E tem um limite para isso. |
 | 448 | COMO SE FORMA A NEBLINA? | Virais | 0:35 | `5-virais/448-neblina` | A neblina é uma nuvem que nasceu no chão. |
+| 449 | POR QUE OS FOGOS TÊM CORES? | Virais | 0:35 | `5-virais/449-fogos-cores` | Cada cor dos fogos de artifício vem de um metal diferente. |
+| 450 | POR QUE COMER LENTILHA NA VIRADA? | Virais | 0:35 | `5-virais/450-lentilha` | Na virada do ano, muita gente come lentilha para atrair dinheiro. |
+| 451 | QUEM ESCOLHEU 1º DE JANEIRO? | Virais | 0:35 | `5-virais/451-primeiro-de-janeiro` | O ano não começa em primeiro de janeiro por acaso. Foi uma decisão de Roma. |
+| 452 | POR QUE PULAR SETE ONDAS? | Virais | 0:35 | `5-virais/452-sete-ondas` | Na virada, muita gente vai à praia pular sete ondas. |
+| 453 | A BOLA DA TIMES SQUARE | Virais | 0:35 | `5-virais/453-bola-times-square` | Em Nova York, milhões esperam uma bola descer um mastro para começar o ano. |
